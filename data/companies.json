@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-27T21:58:38.809725+00:00",
+ "updated_at": "2026-11-28T20:55:41.572114+00:00",
  "companies": [
   {
    "name": "Databricks",
@@ -21,9 +21,9 @@
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjdtVVBQRnQ0ZjI2aG5WcEtGR2REOEpHRWtGRm9YTDNRWGdWOU45cmZjdmZmM3VRSWxRWFJOSlZrakhmSjdZNDdIV3lkY0EwYUpIX0xiS2J1YXl4RHZ0enM1Q25ZVzJ1MTJuSG1zcXdzQ2VTd1NIZVRLS1FXN1FTWTZfbnA2RVVvSjVLdkVuOXU1V3dLSjdhVG5xcUxRN01hZHJGTXRucW5qLVd6NEtjaUF3?oc=5",
    "open_roles": 889,
-   "eng_roles": 557,
-   "new_7d": 24,
-   "new_30d": 170,
+   "eng_roles": 558,
+   "new_7d": 23,
+   "new_30d": 160,
    "remote_roles": 80,
    "sample_eng_roles": [
     {
@@ -52,7 +52,7 @@
      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002"
     }
    ],
-   "delta_since_last": 7
+   "delta_since_last": 0
   },
   {
    "name": "OpenAI",
@@ -75,8 +75,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlpNRm5XVy11c3hLY0NRdjh2T3VmOE1LOWQ2LXlvcFhmZlFJYkQya3N3QWxud2UteUZpWVlCTXVHUXZZTjIwRlVQaUhqOGhyM2lDaDJTSGcxMnE5MzhOZ1NHYlJIc1p5bHRxaVZjZDd4MFY2RWMtRkNlYkhSVkdpMlRBWi1PYUNmZGNydXZnOTZFMTFoOHR0azBpUlU1aHpVdFA4dlhCV0dDNm91VE0xSVg0bXZhcF9jaVAzcXYzaldOdw?oc=5",
    "open_roles": 876,
    "eng_roles": 502,
-   "new_7d": 61,
-   "new_30d": 297,
+   "new_7d": 58,
+   "new_30d": 287,
    "remote_roles": 625,
    "sample_eng_roles": [
     {
@@ -128,8 +128,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTVBJTG4td0xyYWJNdUpwM2hqSzNKMVdWZG5QMGxGN184UXU0SXdqY1pORWk1Q2J6YVdRM3dncVRneldLSXhzZ0p0azF2QmsxNGM0YzZxcFBSZ282UGh0MXVPX1dUckI4cWxWNtIBckFVX3lxTFAtcXZnZF9OcHBTcTNMVWVGN1lrVVRORHZCMVFDWFZyQk5PY1ppQVRJajByR0JMT1R4d2hlUURiNUdqZk9mb3EtUzVDSWM1SllIbFg4NmJTTEFUX3hocFMweWFKZW9odmNkaWptOUtabzl1dw?oc=5",
    "open_roles": 634,
    "eng_roles": 330,
-   "new_7d": 16,
-   "new_30d": 151,
+   "new_7d": 13,
+   "new_30d": 144,
    "remote_roles": 55,
    "sample_eng_roles": [
     {
@@ -179,10 +179,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TmhrWTUzRlV0RnRNeVRtOW5xemMweHByLVRvLVlReUhnMzRDSkYyUnNiMTM3X2VNcFQ1RmdxYlhsRkNkZVJ1Skt1MGZhX25xR3RWTFRuUndvOFhKNWNfckVMRjZZRHZHZVlnaE1hNUNBM2l1MFE?oc=5",
-   "open_roles": 533,
-   "eng_roles": 256,
-   "new_7d": 52,
-   "new_30d": 179,
+   "open_roles": 532,
+   "eng_roles": 255,
+   "new_7d": 40,
+   "new_30d": 170,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -211,7 +211,7 @@
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328"
     }
    ],
-   "delta_since_last": 5
+   "delta_since_last": -1
   },
   {
    "name": "Harvey",
@@ -234,8 +234,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oeGh3RjNjY3lBT19GbFhiMmYzb1RPUUVZQVA2OEtDVG1rYTJMRmo3Y012cmp2R2UzaXZqU1RPeUpxVlli?oc=5",
    "open_roles": 387,
    "eng_roles": 163,
-   "new_7d": 36,
-   "new_30d": 153,
+   "new_7d": 27,
+   "new_30d": 146,
    "remote_roles": 323,
    "sample_eng_roles": [
     {
@@ -264,7 +264,7 @@
      "url": "https://jobs.ashbyhq.com/harvey/871d564f-9577-4859-91a2-1aceef50ddf6"
     }
    ],
-   "delta_since_last": -3
+   "delta_since_last": 0
   },
   {
    "name": "Mistral AI",
@@ -288,7 +288,7 @@
    "open_roles": 268,
    "eng_roles": 118,
    "new_7d": 16,
-   "new_30d": 90,
+   "new_30d": 86,
    "remote_roles": 104,
    "sample_eng_roles": [
     {
@@ -317,7 +317,7 @@
      "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Tether",
@@ -363,7 +363,7 @@
      "url": "https://tether.recruitee.com/o/senior-devops-engineer-remote-worldwide"
     }
    ],
-   "delta_since_last": -4
+   "delta_since_last": 0
   },
   {
    "name": "Sierra",
@@ -387,7 +387,7 @@
    "open_roles": 203,
    "eng_roles": 84,
    "new_7d": 10,
-   "new_30d": 31,
+   "new_30d": 30,
    "remote_roles": 21,
    "sample_eng_roles": [
     {
@@ -440,7 +440,7 @@
    "open_roles": 137,
    "eng_roles": 83,
    "new_7d": 0,
-   "new_30d": 54,
+   "new_30d": 52,
    "remote_roles": 137,
    "sample_eng_roles": [
     {
@@ -495,7 +495,7 @@
    "yc_stage": "Growth",
    "open_roles": 158,
    "eng_roles": 80,
-   "new_7d": 3,
+   "new_7d": 2,
    "new_30d": 27,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -548,8 +548,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sZWJzQnVrUjRuMEduYUxTYWxvalFLeWZFTF85eUJ3ZUU5am9GVEZNbFRqUXRMbGtMZzBGYzRuc29PRmp5aXpxeHdvbTJZdmROME82TWRUblFmS29DcHlOdUFUSEZqU092Tks5aVZlNmxSWm9fOTlxcFlB?oc=5",
    "open_roles": 150,
    "eng_roles": 67,
-   "new_7d": 9,
-   "new_30d": 44,
+   "new_7d": 8,
+   "new_30d": 42,
    "remote_roles": 71,
    "sample_eng_roles": [
     {
@@ -627,7 +627,7 @@
      "url": "https://jobs.ashbyhq.com/overview/efda90bb-59f8-4eba-83c0-45e0de01b21d"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Baseten",
@@ -650,8 +650,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmJ5SFp0bDhiRDNSdnNqRTFRd2twbnJVdEIxRm9fLV9nSThiT3RZS0ZRNkJQQ3pIMjlHWEY2QzMyZjhpRllKRlpoc1dkSG5sZlhCYXVfZFVVMER5emw1cmJxNVVTNmZHVmZGQWluazMwbW8xajlvaFJGSnJZOGpIbQ?oc=5",
    "open_roles": 112,
    "eng_roles": 56,
-   "new_7d": 10,
-   "new_30d": 34,
+   "new_7d": 7,
+   "new_30d": 33,
    "remote_roles": 107,
    "sample_eng_roles": [
     {
@@ -756,7 +756,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xR0dUZ1MySThTcy1VNGIxbmdhbWdMMGVSU3JUNllEbHdLLWdQV3VVQ3I2eXlIT3pNSHNybExDQld2VW9CMW1ab2xhT091ZlBPUmtLaG15TnF0WUg5Q25BVElyMHVvdkxpa1dkem1NRE5QSVZFM3k3RkxPSEs?oc=5",
    "open_roles": 80,
    "eng_roles": 51,
-   "new_7d": 9,
+   "new_7d": 6,
    "new_30d": 16,
    "remote_roles": 2,
    "sample_eng_roles": [
@@ -813,7 +813,7 @@
    "open_roles": 121,
    "eng_roles": 44,
    "new_7d": 7,
-   "new_30d": 42,
+   "new_30d": 39,
    "remote_roles": 112,
    "sample_eng_roles": [
     {
@@ -842,60 +842,7 @@
      "url": "https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4"
     }
    ],
-   "delta_since_last": -2
-  },
-  {
-   "name": "Mercor",
-   "website": "",
-   "ats": "ashby",
-   "slug": "mercor",
-   "board_url": "https://jobs.ashbyhq.com/mercor",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "$750M",
-   "funding_date": "2026-11-14",
-   "funding_headline": "Mercor lands $750M funding round, valuing staffing platform at $20B",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTZLX3Z4c3JkblNZVzdlalFBQ1lyU1AwMVJNc0tmTDQtRWxHMEltaUhaSU5CTkp1SkdvN0ZqWnpvRFVEd0pVSE5VUVpqaU5EZWJqRGRoLXBaaUh6M2p1djNsRUNPckUzZzN5dTMzREY0VFVEWFU2b2ZCMUZzcFVWWHRBY3hHVmlMOTloMnlvYnhmeG14ZkttRGRPM2I3X1pYcVB5XzNCc2VMMTBEUEhyM0w3RDVBMkl4U09kLQ?oc=5",
-   "open_roles": 109,
-   "eng_roles": 44,
-   "new_7d": 6,
-   "new_30d": 46,
-   "remote_roles": 1,
-   "sample_eng_roles": [
-    {
-     "title": "Production Engineer, Infrastructure",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383"
-    },
-    {
-     "title": "Backend Software Engineer, Infrastructure",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d"
-    },
-    {
-     "title": "Product Engineer, Talent Experience",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/mercor/03662092-4f6b-4c82-8d6d-5e7e839c31d7"
-    },
-    {
-     "title": "Engineering Manager, Fraud & Compliance",
-     "location": "New York City",
-     "url": "https://jobs.ashbyhq.com/mercor/e4dcca45-05ac-4a3a-beee-9c89384ad085"
-    },
-    {
-     "title": "Software Engineer, Discovery",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/mercor/5ece408b-0741-4917-a3f7-27d5acb25d57"
-    }
-   ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Decagon",
@@ -951,6 +898,59 @@
    "delta_since_last": 0
   },
   {
+   "name": "Mercor",
+   "website": "",
+   "ats": "ashby",
+   "slug": "mercor",
+   "board_url": "https://jobs.ashbyhq.com/mercor",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "$750M",
+   "funding_date": "2026-11-14",
+   "funding_headline": "Mercor lands $750M funding round, valuing staffing platform at $20B",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTZLX3Z4c3JkblNZVzdlalFBQ1lyU1AwMVJNc0tmTDQtRWxHMEltaUhaSU5CTkp1SkdvN0ZqWnpvRFVEd0pVSE5VUVpqaU5EZWJqRGRoLXBaaUh6M2p1djNsRUNPckUzZzN5dTMzREY0VFVEWFU2b2ZCMUZzcFVWWHRBY3hHVmlMOTloMnlvYnhmeG14ZkttRGRPM2I3X1pYcVB5XzNCc2VMMTBEUEhyM0w3RDVBMkl4U09kLQ?oc=5",
+   "open_roles": 107,
+   "eng_roles": 42,
+   "new_7d": 4,
+   "new_30d": 46,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Production Engineer, Infrastructure",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383"
+    },
+    {
+     "title": "Backend Software Engineer, Infrastructure",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/mercor/9431db0b-904e-4f91-8be7-87fad304db6d"
+    },
+    {
+     "title": "Product Engineer, Talent Experience",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/mercor/03662092-4f6b-4c82-8d6d-5e7e839c31d7"
+    },
+    {
+     "title": "Engineering Manager, Fraud & Compliance",
+     "location": "New York City",
+     "url": "https://jobs.ashbyhq.com/mercor/e4dcca45-05ac-4a3a-beee-9c89384ad085"
+    },
+    {
+     "title": "Software Engineer, Discovery",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/mercor/5ece408b-0741-4917-a3f7-27d5acb25d57"
+    }
+   ],
+   "delta_since_last": -2
+  },
+  {
    "name": "LangChain",
    "website": "https://langchain.com",
    "ats": "ashby",
@@ -972,7 +972,7 @@
    "open_roles": 100,
    "eng_roles": 37,
    "new_7d": 4,
-   "new_30d": 31,
+   "new_30d": 30,
    "remote_roles": 32,
    "sample_eng_roles": [
     {
@@ -1024,8 +1024,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZGbWFRbHV5Q0VzVXdJRHJjS3NraWtueVlFYjQzSGpWeEl1NXFCMnQ1VWtQb0ZDVk5SM0dmVEZ2aW9lQ0JrNlBybVBJc1RXOWVXY2Q2YUJabHBSejFfSDBuSTFNTnNfTlowS2Vsb0RGdEhlUDVxUkQ5Vl9oUnR2VFZyQmVNeGVjV1VB?oc=5",
    "open_roles": 109,
    "eng_roles": 35,
-   "new_7d": 12,
-   "new_30d": 46,
+   "new_7d": 13,
+   "new_30d": 44,
    "remote_roles": 86,
    "sample_eng_roles": [
     {
@@ -1054,7 +1054,7 @@
      "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096"
     }
    ],
-   "delta_since_last": -5
+   "delta_since_last": 0
   },
   {
    "name": "Cognite",
@@ -1078,7 +1078,7 @@
    "open_roles": 62,
    "eng_roles": 35,
    "new_7d": 3,
-   "new_30d": 25,
+   "new_30d": 24,
    "remote_roles": 3,
    "sample_eng_roles": [
     {
@@ -1131,7 +1131,7 @@
    "open_roles": 44,
    "eng_roles": 34,
    "new_7d": 0,
-   "new_30d": 15,
+   "new_30d": 14,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -1160,53 +1160,7 @@
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5026120101"
     }
    ],
-   "delta_since_last": -1
-  },
-  {
-   "name": "CERN",
-   "website": "",
-   "ats": "smartrecruiters",
-   "slug": "CERN",
-   "board_url": "https://jobs.smartrecruiters.com/CERN",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 63,
-   "eng_roles": 29,
-   "new_7d": 16,
-   "new_30d": 60,
-   "remote_roles": 0,
-   "sample_eng_roles": [
-    {
-     "title": "Computing Engineer for DAQ (EP-NU-2026-185-GRAP)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164034475"
-    },
-    {
-     "title": "Software Engineer for Superconducting Magnets (TE-MSC-MQA-2026-266-GRAE)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164033129"
-    },
-    {
-     "title": "Lead Full-Stack Software Engineer (Glance Project) (EP-SFT-2026-227-LD)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000163986581"
-    },
-    {
-     "title": "IT Developer Service Management platform (OSI-SMS-2026-181-GRAP)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000163816411"
-    },
-    {
-     "title": "Superconducting Magnet Engineer (TE-MSC-LMF-2026-179-GRAP)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000163403155"
-    }
-   ],
-   "delta_since_last": 5
+   "delta_since_last": 0
   },
   {
    "name": "Lightning AI",
@@ -1262,6 +1216,52 @@
    "delta_since_last": 0
   },
   {
+   "name": "CERN",
+   "website": "",
+   "ats": "smartrecruiters",
+   "slug": "CERN",
+   "board_url": "https://jobs.smartrecruiters.com/CERN",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 62,
+   "eng_roles": 28,
+   "new_7d": 16,
+   "new_30d": 59,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Computing Engineer for DAQ (EP-NU-2026-185-GRAP)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000164034475"
+    },
+    {
+     "title": "Software Engineer for Superconducting Magnets (TE-MSC-MQA-2026-266-GRAE)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000164033129"
+    },
+    {
+     "title": "Lead Full-Stack Software Engineer (Glance Project) (EP-SFT-2026-227-LD)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000163986581"
+    },
+    {
+     "title": "IT Developer Service Management platform (OSI-SMS-2026-181-GRAP)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000163816411"
+    },
+    {
+     "title": "Superconducting Magnet Engineer (TE-MSC-LMF-2026-179-GRAP)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000163403155"
+    }
+   ],
+   "delta_since_last": -1
+  },
+  {
    "name": "Cursor (Anysphere)",
    "website": "https://cursor.com",
    "ats": "ashby",
@@ -1275,7 +1275,7 @@
    "notes": "",
    "open_roles": 87,
    "eng_roles": 25,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 78,
    "remote_roles": 43,
    "sample_eng_roles": [
@@ -1328,7 +1328,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQlBaY3c1ZVU1STE5b2NielVhXzhqMXdfODE1RWNvNWRDdlBMY05xb0lCRjRRek9OV2VxOF9sUXVQUEUzZUN5UnRCZjlxUGN2RTNFeHJyT28yeDlJYnZ4ZU85RzlReVJmM3pwUDlBc3ZSX1dHaGJHUHI1bXJvaEg5cTlhNjBOVFVDWlkteUJoRXhOWXBwa3d1WTFaTVdzV19sS1JpbExIdw?oc=5",
    "open_roles": 38,
    "eng_roles": 24,
-   "new_7d": 3,
+   "new_7d": 2,
    "new_30d": 17,
    "remote_roles": 38,
    "sample_eng_roles": [
@@ -1460,7 +1460,7 @@
      "url": "https://jobs.ashbyhq.com/aptura/8f4a50aa-5fbe-4337-951e-d8efdfd9e61f"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "fal",
@@ -1639,7 +1639,7 @@
    "open_roles": 70,
    "eng_roles": 20,
    "new_7d": 6,
-   "new_30d": 27,
+   "new_30d": 26,
    "remote_roles": 70,
    "sample_eng_roles": [
     {
@@ -1668,7 +1668,7 @@
      "url": "https://jobs.ashbyhq.com/krakentech/bf54c75c-652a-461a-ace5-adf6d4a79e83"
     }
    ],
-   "delta_since_last": -4
+   "delta_since_last": 0
   },
   {
    "name": "Taktile",
@@ -1797,7 +1797,7 @@
    "open_roles": 24,
    "eng_roles": 17,
    "new_7d": 0,
-   "new_30d": 20,
+   "new_30d": 19,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -1850,7 +1850,7 @@
    "open_roles": 27,
    "eng_roles": 17,
    "new_7d": 0,
-   "new_30d": 9,
+   "new_30d": 8,
    "remote_roles": 11,
    "sample_eng_roles": [
     {
@@ -1903,7 +1903,7 @@
    "open_roles": 49,
    "eng_roles": 16,
    "new_7d": 4,
-   "new_30d": 13,
+   "new_30d": 12,
    "remote_roles": 45,
    "sample_eng_roles": [
     {
@@ -1956,7 +1956,7 @@
    "open_roles": 32,
    "eng_roles": 16,
    "new_7d": 5,
-   "new_30d": 13,
+   "new_30d": 12,
    "remote_roles": 29,
    "sample_eng_roles": [
     {
@@ -2062,7 +2062,7 @@
    "open_roles": 76,
    "eng_roles": 15,
    "new_7d": 5,
-   "new_30d": 18,
+   "new_30d": 17,
    "remote_roles": 12,
    "sample_eng_roles": [
     {
@@ -2266,7 +2266,7 @@
    "open_roles": 24,
    "eng_roles": 14,
    "new_7d": 0,
-   "new_30d": 9,
+   "new_30d": 8,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -2321,7 +2321,7 @@
    "yc_stage": "Growth",
    "open_roles": 33,
    "eng_roles": 14,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 12,
    "remote_roles": 33,
    "sample_eng_roles": [
@@ -2457,6 +2457,59 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "Prior Labs",
+   "website": "",
+   "ats": "ashby",
+   "slug": "prior-labs",
+   "board_url": "https://jobs.ashbyhq.com/prior-labs",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "€9M",
+   "funding_date": "2025-02-05",
+   "funding_headline": "Prior Labs raises €9 million for foundation models for spreadsheets and databases - EU-Startups",
+   "funding_round": "Seed",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUt3WVROLWt6b295NWx1WWZFcDhETHdza0JhSWthcnpJMnRsRGFxZHBKUmd2ZWlQZWpNcUxFaTlhWWVuSWdETGVNNGNwR0NiUUtxVlZGSmNKN3EwVmlMLTloZlNSRV9RaUU4UzJhT2cyUEFqSDQ1R19rNG9SX2VmOXJYQm84NzF5ZzRCX0R4dDJkQjl4bnBGbVI4ZjZ3bWxaTTlWd3Rtc2ZfNmllbWs4MmhHRkZvQk5TQ2c?oc=5",
+   "open_roles": 26,
+   "eng_roles": 13,
+   "new_7d": 3,
+   "new_30d": 9,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Research Scientist Intern (PhD) - Cohort '27",
+     "location": "Berlin; Freiburg",
+     "url": "https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f"
+    },
+    {
+     "title": "Developer Relations Engineer",
+     "location": "New York; Berlin; London",
+     "url": "https://jobs.ashbyhq.com/prior-labs/6fe950ce-b927-4a8a-a670-62084b5380ba"
+    },
+    {
+     "title": "Backend Software Engineer, ML Inference",
+     "location": "Berlin; Freiburg; New York",
+     "url": "https://jobs.ashbyhq.com/prior-labs/8a264570-fc81-4234-9487-f74d27f81601"
+    },
+    {
+     "title": "Infrastructure Engineer, GPU Clusters",
+     "location": "Berlin; Freiburg; New York",
+     "url": "https://jobs.ashbyhq.com/prior-labs/885bf4f6-e68c-4fc5-8385-e8d3615093fe"
+    },
+    {
+     "title": "Security Engineer",
+     "location": "Berlin; Freiburg; New York",
+     "url": "https://jobs.ashbyhq.com/prior-labs/d494833a-3b94-4826-9545-591951a9c1e7"
+    }
+   ],
+   "delta_since_last": 1
   },
   {
    "name": "Confido",
@@ -2781,59 +2834,6 @@
      "url": "https://job-boards.greenhouse.io/podium81/jobs/8197489"
     }
    ],
-   "delta_since_last": 1
-  },
-  {
-   "name": "Prior Labs",
-   "website": "",
-   "ats": "ashby",
-   "slug": "prior-labs",
-   "board_url": "https://jobs.ashbyhq.com/prior-labs",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "€9M",
-   "funding_date": "2025-02-05",
-   "funding_headline": "Prior Labs raises €9 million for foundation models for spreadsheets and databases - EU-Startups",
-   "funding_round": "Seed",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUt3WVROLWt6b295NWx1WWZFcDhETHdza0JhSWthcnpJMnRsRGFxZHBKUmd2ZWlQZWpNcUxFaTlhWWVuSWdETGVNNGNwR0NiUUtxVlZGSmNKN3EwVmlMLTloZlNSRV9RaUU4UzJhT2cyUEFqSDQ1R19rNG9SX2VmOXJYQm84NzF5ZzRCX0R4dDJkQjl4bnBGbVI4ZjZ3bWxaTTlWd3Rtc2ZfNmllbWs4MmhHRkZvQk5TQ2c?oc=5",
-   "open_roles": 25,
-   "eng_roles": 12,
-   "new_7d": 4,
-   "new_30d": 8,
-   "remote_roles": 0,
-   "sample_eng_roles": [
-    {
-     "title": "Research Scientist Intern (PhD) - Cohort '27",
-     "location": "Berlin; Freiburg",
-     "url": "https://jobs.ashbyhq.com/prior-labs/4c1e34d6-b5b9-4b17-94a0-22dc838af20f"
-    },
-    {
-     "title": "Developer Relations Engineer",
-     "location": "New York; Berlin; London",
-     "url": "https://jobs.ashbyhq.com/prior-labs/6fe950ce-b927-4a8a-a670-62084b5380ba"
-    },
-    {
-     "title": "Backend Software Engineer, ML Inference",
-     "location": "Berlin; Freiburg; New York",
-     "url": "https://jobs.ashbyhq.com/prior-labs/8a264570-fc81-4234-9487-f74d27f81601"
-    },
-    {
-     "title": "Infrastructure Engineer, GPU Clusters",
-     "location": "Berlin; Freiburg; New York",
-     "url": "https://jobs.ashbyhq.com/prior-labs/885bf4f6-e68c-4fc5-8385-e8d3615093fe"
-    },
-    {
-     "title": "Infrastructure Engineer",
-     "location": "Berlin; Freiburg; New York",
-     "url": "https://jobs.ashbyhq.com/prior-labs/bd4fe067-0e99-4268-b5ad-d1f8e36c6976"
-    }
-   ],
    "delta_since_last": 0
   },
   {
@@ -2861,7 +2861,7 @@
    "open_roles": 38,
    "eng_roles": 12,
    "new_7d": 0,
-   "new_30d": 11,
+   "new_30d": 10,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -3784,7 +3784,7 @@
    "notes": "via hn",
    "open_roles": 11,
    "eng_roles": 8,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 10,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -3867,7 +3867,7 @@
      "url": "https://liveeo-gmbh.jobs.personio.de/job/2844874"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "xdof",
@@ -4733,7 +4733,7 @@
    "open_roles": 17,
    "eng_roles": 6,
    "new_7d": 1,
-   "new_30d": 7,
+   "new_30d": 6,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -5111,7 +5111,7 @@
    "open_roles": 17,
    "eng_roles": 5,
    "new_7d": 3,
-   "new_30d": 6,
+   "new_30d": 5,
    "remote_roles": 7,
    "sample_eng_roles": [
     {
@@ -6136,7 +6136,7 @@
    "open_roles": 12,
    "eng_roles": 4,
    "new_7d": 1,
-   "new_30d": 9,
+   "new_30d": 8,
    "remote_roles": 11,
    "sample_eng_roles": [
     {
@@ -6160,7 +6160,7 @@
      "url": "https://jobs.ashbyhq.com/akur8/72740fde-1dd7-4ab8-afb0-f2bf1f91be4a"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Fanvue",
@@ -6208,7 +6208,7 @@
      "url": "https://jobs.ashbyhq.com/fanvue.com/c8ea6f95-429c-4e2b-9427-5fdc96a698d9"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Qventus",
@@ -6228,7 +6228,7 @@
    "open_roles": 15,
    "eng_roles": 4,
    "new_7d": 0,
-   "new_30d": 4,
+   "new_30d": 3,
    "remote_roles": 15,
    "sample_eng_roles": [
     {
@@ -6278,7 +6278,7 @@
    "yc_stage": "Growth",
    "open_roles": 14,
    "eng_roles": 4,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 6,
    "remote_roles": 9,
    "sample_eng_roles": [
@@ -6982,7 +6982,7 @@
      "url": "https://jobs.ashbyhq.com/bolna/131e206f-3fd9-4905-9f4c-c3fdc4c32cc9"
     }
    ],
-   "delta_since_last": 3
+   "delta_since_last": 0
   },
   {
    "name": "Short Story",
@@ -8892,7 +8892,7 @@
    "open_roles": 7,
    "eng_roles": 2,
    "new_7d": 1,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 7,
    "sample_eng_roles": [
     {
@@ -9407,14 +9407,14 @@
    "sector": "Healthcare Services",
    "hq": "San Francisco, CA, USA",
    "notes": "via yc",
-   "funding_amount": "$28.5M",
-   "funding_date": "2026-10-28",
-   "funding_headline": "Vera Health Secures $28.5M to Expand AI-Powered Clinical Search Platform",
+   "funding_amount": "$29M",
+   "funding_date": "2026-11-02",
+   "funding_headline": "Vera Health Raises $29M as Clinician Search Tool Tops 800,000 Users",
    "funding_round": "Series A",
    "funding_round_est": true,
    "funding_round_text": "",
    "team_size": 6,
-   "funding_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0dYbk9QRlhqV2Nqd1R5WHkxOWgzaDJ5akp3RlBURGVDTlBIOWRvb0prTkRXTEZDS2ZPNlRWZEJXWFNkQm1BQXdiRFBkQU1FUWVQODd0WmhBZ3I3cFpqQ3MzcGJaaVNIc096X1QtaldYemZjdlpwNTVsR1RrX2tWUkVVMWlkcFpMWEpGMmMwQXo4X2JLR0psSlBwaE42THZxZHdiSQ?oc=5",
+   "funding_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYm1mLWFlUTMyeGg2Y1R6b3doRDFJQ3h0ekp3WXNsd3BWbEJ4REUxQ0JZcU9BSi1MbHczLWlYWVZWbDRSRWpVUndTaUwyYjdhMkZsRVowR0JlZDNnYlFsSXNaeTRnUGs1MF9zT3NveVlVanFNSUlDTkJjdkxDSVpsVF9FTGZ2a2VsdHJHS3FnYUg5LUQ2V2hnQVFwWEp4Y2JOcWtJdm13MA?oc=5",
    "yc_batch": "Summer 2024",
    "yc_stage": "Early",
    "open_roles": 9,
@@ -10154,7 +10154,7 @@
      "url": "https://jobs.ashbyhq.com/codes-health/c7e866ec-6abe-4fcb-a472-47b1b4a7ee18"
     }
    ],
-   "delta_since_last": 3
+   "delta_since_last": 0
   },
   {
    "name": "Innate",
@@ -10361,7 +10361,7 @@
    "new_30d": 3,
    "remote_roles": 6,
    "sample_eng_roles": [],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Ojin",
@@ -10401,7 +10401,7 @@
    "new_30d": 2,
    "remote_roles": 0,
    "sample_eng_roles": [],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "WorkHero",
@@ -10695,7 +10695,7 @@
    "new_30d": 4,
    "remote_roles": 7,
    "sample_eng_roles": [],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Rollstack",
@@ -10957,7 +10957,7 @@
    "open_roles": 5,
    "eng_roles": 0,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 2,
    "sample_eng_roles": [],
    "delta_since_last": 0
