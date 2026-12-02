@@ -555,16 +555,6 @@
   "round_text": "",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFN4WmZuQjNoVnFCTkNxVmNxWGo1dkNRLVM1ZElKRkZZcnZkZGpxZmJTMGlKUjdwODJoZEJFd1M2dlJMaHFfSlR6Rm5rWE1CWnE1M3NPVlp1UjUzZFdUTGtxbno1XzNkQlhtd1ZfbWVPUV9MemlvOUMtYUJZbzFNM3pLcGJLOTFhUkhKSDFHWjJnREVMV29jU0FaYw?oc=5"
  },
- "E2B": {
-  "amount": "$21M",
-  "checked_at": "2026-11-22",
-  "date": "2025-07-28",
-  "headline": "Czech startup E2B raises $21M Series A led by Insight Partners to scale AI agent infrastructure",
-  "round": "Series A",
-  "round_est": false,
-  "round_text": "Series A",
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oTVEwUVY3WkFHUmNYTFQtRXZKVmFWZ3VpZlVzWEc5eS1JMEh5TE1IVGxlU0RxbmJ2NGdEXzRxcV9VWlhfUmNDUHpkRUhOU1luU2RqdnkyMA?oc=5"
- },
  "ElevenLabs": {
   "amount": "$300M",
   "checked_at": "2026-11-22",
@@ -1161,9 +1151,6 @@
   "yc_batch": "Winter 2021",
   "yc_stage": "Growth"
  },
- "Longshot Systems": {
-  "checked_at": "2026-11-22"
- },
  "Lucis": {
   "amount": "€17.3M",
   "checked_at": "2026-11-22",
@@ -1550,6 +1537,16 @@
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
+ "Polaron": {
+  "amount": "€6.7M",
+  "checked_at": "2026-12-02",
+  "date": "2026-02-03",
+  "headline": "London-based AI startup Polaron raises €6.7 million to build the “intelligence layer for materials science” - EU-Startups",
+  "round": "Seed",
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGU5d0M3Mjh3Wk9GbkgwdEtJZkx2SDlGVVNrdTdseS1PeGctSWhieXFSaWUzZWtpVkEzQnd3RGpJMXRENllGa21ISkdPdTB2ZDl5WEFOcEdfdmw0cWg5bG1zcno4WE96c0FuYkdoZXI5WmhicE9nSERDdlRKSWoyUGQycU9ZN015RnUzZlBfZ2RhYUxKbFRvemluLUdmbmF4NVlwTDNRUW5TYjZNclJNcy12MkhJNkZrdkZfVVZoSzZBSU1HczJCYkVlY3BVTWJ4M0dDYmxUa3E3Zw?oc=5"
+ },
  "Popl": {
   "checked_at": "2026-11-22",
   "team_size": 60,
@@ -1607,6 +1604,9 @@
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNF9oRjlrSlhZSnpuRmhmY3N1UW1sSlFUekpoamthbGFNTzdyRE9NUDVOYVlsNVNZSUhJVHB3ZnRuZVdNejVtZW8xTm94MWhIR3Y5Zk9lZDRnaFFaQ2E0ODNaazJuZWFhQ19mZjBfRlFJOVB5Vkp0NkJYRVYyOUZoZEJkdDRDWjVPWWFlYmZRM3RqODlWODFfNVBTVXlzdDlQWU4tTW1oOVgxcEUwR3lwOFpnNA?oc=5",
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
+ },
+ "Provectus": {
+  "checked_at": "2026-12-02"
  },
  "Pump.co": {
   "checked_at": "2026-11-22",
