@@ -278,6 +278,11 @@ const PRESETS = {
   ml:        { label: "Applied AI / ML Eng",    re: /machine learning|\bML\b|applied (?:AI|ML)|\bAI engineer|LLM/i },
   research:  { label: "Research",               re: /research (?:engineer|scientist)|\bresearcher\b|member of technical staff|\bMTS\b/i },
   infra:     { label: "Infra / Platform",       re: /infrastructure|\binfra\b|platform|\bSRE\b|site reliability|devops|inference|distributed systems|\bGPU/i },
+  tpm:       { label: "Technical Program Mgr (TPM)", re: /technical program manag|\bTPM\b|engineering program manag|program manager,? (?:technical|engineering|infrastructure|hardware|AI|ML)\b/i },
+  pm:        { label: "Product Manager (PM)",   re: /product manag|product owner|product lead|head of product|group product|\bAPM\b/i,
+               not: /\b(?:marketing|legal|finance|brand)\b/i },
+  projm:     { label: "Project / Program Mgr",  re: /project manag|\bPMP\b|delivery manag|implementation manag|(?<!technical |engineering )program manag/i,
+               not: /technical program|engineering program|recruit|people|legal|sales|marketing|events?\b|finance|partner program/i },
 };
 // ---- application tracking (signed-in users) ----
 const STATUSES = [["saved", "Saved"], ["applied", "Applied"], ["interviewing", "Interviewing"], ["offer", "Offer"], ["rejected", "Rejected"], ["not_interested", "Not interested"]];
@@ -298,7 +303,7 @@ function statusCtl(url, company, title) {
 const WEEK_AGO = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
 
 function roleMatcher() {
-  if (preset) return (t) => PRESETS[preset].re.test(t);
+  if (preset) { const p = PRESETS[preset]; return (t) => p.re.test(t) && !(p.not && p.not.test(t)); }
   const terms = $("role").value.split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
   if (!terms.length) return null;
   return (t) => { const lt = t.toLowerCase(); return terms.some((x) => lt.includes(x)); };

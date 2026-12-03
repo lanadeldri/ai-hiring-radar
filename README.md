@@ -68,7 +68,7 @@ Finding the slug: open the company's careers page and click any job — the URL 
 
 ## Filter by role
 
-The page has a role filter above the company list: type any job title (comma-separate several, e.g. `forward deployed, solutions engineer`) or click a preset. Presets: Forward Deployed (FDE), Solutions / Sales Eng, Customer / Support Eng, Applied AI / ML Eng, Research, Infra / Platform. Add **Remote only** to narrow further.
+The page has a role filter above the company list: type any job title (comma-separate several, e.g. `forward deployed, solutions engineer`) or click a preset. Presets: Forward Deployed (FDE), Solutions / Sales Eng, Customer / Support Eng, Applied AI / ML Eng, Research, Infra / Platform, Technical Program Mgr (TPM), Product Manager (PM), Project / Program Mgr. The PM and Project / Program presets leave out non-tech titles (marketing, legal, finance, recruiting, sales program managers), and Project / Program leaves out TPM roles, which have their own preset. Add **Remote only** to narrow further.
 
 **Country** and **City** dropdowns narrow roles by location. Their counts follow the current role filter, so with FDE selected you see how many FDE roles each country and city has.
 
