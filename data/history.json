@@ -170,7 +170,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 649
+   "open_roles": 647
   }
  ],
  "OpenAI": [
@@ -344,7 +344,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 877
+   "open_roles": 883
   }
  ],
  "Cursor (Anysphere)": [
@@ -854,7 +854,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 99
+   "open_roles": 98
   }
  ],
  "Cohere": [
@@ -1028,7 +1028,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 118
+   "open_roles": 117
   }
  ],
  "Mistral AI": [
@@ -1202,7 +1202,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 279
+   "open_roles": 278
   }
  ],
  "Scale AI": [
@@ -1550,7 +1550,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 871
+   "open_roles": 857
   }
  ],
  "Glean": [
@@ -1898,7 +1898,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 376
+   "open_roles": 371
   }
  ],
  "Sierra": [
@@ -2420,7 +2420,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 39
+   "open_roles": 38
   }
  ],
  "Modal": [
@@ -2594,7 +2594,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 53
+   "open_roles": 54
   }
  ],
  "Baseten": [
@@ -3290,7 +3290,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 48
+   "open_roles": 47
   }
  ],
  "Bland AI": [
@@ -3464,7 +3464,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 18
+   "open_roles": 17
   }
  ],
  "Shepherd": [
@@ -4544,7 +4544,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 7
+   "open_roles": 8
   }
  ],
  "CoVar": [
@@ -5252,7 +5252,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 69
+   "open_roles": 70
   }
  ],
  "Footprint": [
@@ -7300,7 +7300,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 3
+   "open_roles": 2
   }
  ],
  "Krea": [
@@ -8156,7 +8156,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 47
+   "open_roles": 48
   }
  ],
  "Gauss Labs": [
@@ -8986,7 +8986,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 11
+   "open_roles": 9
   }
  ],
  "fractile.ai": [
@@ -9182,7 +9182,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 148
+   "open_roles": 144
   }
  ],
  "Tabula Bio": [
@@ -11662,7 +11662,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 5
+   "open_roles": 4
   }
  ],
  "Compa.AI": [
@@ -12326,7 +12326,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 546
+   "open_roles": 542
   }
  ],
  "Mercor": [
@@ -12492,7 +12492,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 103
+   "open_roles": 102
   }
  ],
  "fal": [
@@ -12658,7 +12658,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 50
+   "open_roles": 52
   }
  ],
  "AirOps": [
@@ -14204,7 +14204,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 9
+   "open_roles": 10
   }
  ],
  "Prosper AI": [
@@ -15618,7 +15618,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 53
+   "open_roles": 50
   }
  ],
  "xdof": [
@@ -16474,7 +16474,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 27
+   "open_roles": 28
   }
  ],
  "Meticulous AI": [
@@ -20128,7 +20128,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 26
+   "open_roles": 28
   }
  ],
  "Skyways": [
@@ -20792,7 +20792,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 19
+   "open_roles": 17
   }
  ],
  "Spellbrush": [
@@ -22120,7 +22120,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 72
+   "open_roles": 73
   }
  ],
  "Bunkerhill Health": [
@@ -23614,7 +23614,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 30
+   "open_roles": 31
   }
  ],
  "Heron": [
@@ -30054,7 +30054,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 36
+   "open_roles": 35
   }
  ],
  "Decoda Health": [
@@ -33042,7 +33042,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 16
+   "open_roles": 15
   }
  ],
  "Mem0": [
@@ -41546,7 +41546,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 2
+   "open_roles": 3
   }
  ],
  "Kinelo": [
@@ -41948,7 +41948,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 68
+   "open_roles": 69
   }
  ],
  "Weekend (fmr. Volley)": [
@@ -42038,7 +42038,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 16
+   "open_roles": 13
   }
  ],
  "Polaron": [
@@ -42058,7 +42058,7 @@
   },
   {
    "date": "2026-12-03",
-   "open_roles": 55
+   "open_roles": 50
   }
  ],
  "Artificial Analysis": [
@@ -42071,6 +42071,12 @@
   {
    "date": "2026-12-03",
    "open_roles": 1
+  }
+ ],
+ "Somana": [
+  {
+   "date": "2026-12-03",
+   "open_roles": 10
   }
  ]
 }
