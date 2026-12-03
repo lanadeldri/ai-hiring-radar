@@ -27,9 +27,23 @@ def get_json(url, timeout=15):
     return json.loads(get(url, timeout))
 
 
-def _job(title, location, url, posted, remote=False, department="", country_hints=None):
+def _job(title, location, url, posted, remote=False, department="", country_hints=None, desc=""):
+    """desc: the job description as plain text, where the board's API includes it (used to read years of
+    experience; never written to the site's data)."""
     return {"title": (title or "").strip(), "location": location or "", "url": url, "posted": posted,
-            "remote": bool(remote), "department": department or "", "country_hints": country_hints or []}
+            "remote": bool(remote), "department": department or "", "country_hints": country_hints or [],
+            "desc": desc or ""}
+
+
+def text_of(markup):
+    """HTML (possibly entity-escaped, as Greenhouse sends it) -> plain text with line breaks kept."""
+    import html as _h
+    t = _h.unescape(markup or "")
+    if "<" in t:
+        t = re.sub(r"(?i)<\s*(br|/p|/li|/h\d|/div|li|p|h\d)[^>]*>", "\n", t)
+        t = re.sub(r"<[^>]+>", " ", t)
+        t = _h.unescape(t)
+    return re.sub(r"[ \t\xa0]+", " ", t)
 
 
 # ---------------------------------------------------------------- adapters
@@ -46,17 +60,17 @@ def fetch_ashby(slug):
         hints = [((a or {}).get("postalAddress") or {}).get("addressCountry", "") for a in addrs]
         out.append(_job(j.get("title"), "; ".join(l for l in locs if l), j.get("jobUrl"), j.get("publishedAt"),
                         bool(j.get("isRemote")) or j.get("workplaceType") == "Remote", j.get("department"),
-                        [h for h in hints if h]))
+                        [h for h in hints if h], j.get("descriptionPlain") or text_of(j.get("descriptionHtml"))))
     return out
 
 
 def fetch_greenhouse(slug):
-    data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
+    data = get_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true", timeout=60)
     out = []
     for j in data.get("jobs", []):
         loc = (j.get("location") or {}).get("name", "")
         out.append(_job(j.get("title"), loc, j.get("absolute_url"), j.get("first_published") or j.get("updated_at"),
-                        "remote" in loc.lower()))
+                        "remote" in loc.lower(), desc=text_of(j.get("content"))))
     return out
 
 
@@ -67,9 +81,12 @@ def _lever(slug, host):
         cat = j.get("categories") or {}
         loc = "; ".join(cat.get("allLocations") or []) or cat.get("location") or ""
         ts = j.get("createdAt")
+        lists = "\n".join(f"{x.get('text', '')}\n{text_of(x.get('content'))}" for x in j.get("lists") or [])
+        desc = "\n".join(x for x in [j.get("descriptionPlain") or text_of(j.get("description")), lists,
+                                     j.get("additionalPlain") or ""] if x)
         out.append(_job(j.get("text"), loc, j.get("hostedUrl"),
                         datetime.fromtimestamp(ts / 1000, timezone.utc).isoformat() if ts else None,
-                        j.get("workplaceType") == "remote" or "remote" in loc.lower(), cat.get("team")))
+                        j.get("workplaceType") == "remote" or "remote" in loc.lower(), cat.get("team"), desc=desc))
     return out
 
 
@@ -114,7 +131,8 @@ def fetch_recruitee(slug):
             x for x in [j.get("city"), j.get("country")] if x)
         out.append(_job(j.get("title"), loc, j.get("careers_url") or f"https://{slug}.recruitee.com/o/{j.get('slug')}",
                         (j.get("published_at") or "").replace(" UTC", "+00:00").replace(" ", "T"),
-                        j.get("remote"), j.get("department"), [j.get("country")] if j.get("country") else []))
+                        j.get("remote"), j.get("department"), [j.get("country")] if j.get("country") else [],
+                        text_of(f"{j.get('description') or ''}\n{j.get('requirements') or ''}")))
     return out
 
 
@@ -130,9 +148,11 @@ def fetch_personio(slug):
         for p in root.iter("position"):
             offices = [p.findtext("office") or ""] + [o.text or "" for o in p.findall("./additionalOffices/office")]
             pid = p.findtext("id")
+            desc = "\n".join(f"{d.findtext('name') or ''}\n{text_of(d.findtext('value'))}"
+                             for d in p.findall("./jobDescriptions/jobDescription"))
             out.append(_job(p.findtext("name"), "; ".join(o for o in offices if o),
                             f"https://{slug}.jobs.personio.{tld}/job/{pid}", p.findtext("createdAt"),
-                            "remote" in " ".join(offices).lower(), p.findtext("department")))
+                            "remote" in " ".join(offices).lower(), p.findtext("department"), desc=desc))
         return out
     raise last_err or ValueError("no Personio board")
 
@@ -157,7 +177,7 @@ def fetch_breezy(slug):
         country = (loc.get("country") or {}).get("name") if isinstance(loc.get("country"), dict) else loc.get("country")
         text = loc.get("name") or ", ".join(x for x in [loc.get("city"), country] if x)
         out.append(_job(j.get("name"), text, j.get("url"), j.get("published_date"), loc.get("is_remote"),
-                        (j.get("department") or ""), [country] if country else []))
+                        (j.get("department") or ""), [country] if country else [], text_of(j.get("description"))))
     return out
 
 

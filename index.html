@@ -157,6 +157,9 @@ a.stage:hover { text-decoration: underline; }
 .match { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-size: 13.5px; min-width: 0; }
 .match a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .match a:hover { color: var(--accent); text-decoration: underline; }
+.yrs { font-family: var(--mono); font-size: 11.5px; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 0 6px; white-space: nowrap; }
+.yrs.est { color: var(--muted); border-style: dashed; }
 .match .where { color: var(--muted); font-size: 12.5px; }
 .match .new { font-size: 11.5px; padding: 0 6px; }
 .more { font-size: 12.5px; color: var(--accent); text-decoration: none; }
@@ -196,6 +199,16 @@ a.stage:hover { text-decoration: underline; }
     <input id="role" type="search" placeholder="Filter by job title, e.g. forward deployed, solutions engineer" aria-label="Filter by job title">
     <label class="sel" for="country"><span class="lbl">Country</span><select id="country"><option value="">Any country</option></select></label>
     <label class="sel" for="city"><span class="lbl">City</span><select id="city"><option value="">Any city</option></select></label>
+    <label class="sel" for="exp"><span class="lbl">Experience</span><select id="exp">
+      <option value="">Any</option>
+      <option value="0-1">Entry (0–1 yrs)</option>
+      <option value="0-2">Up to 2 yrs</option>
+      <option value="0-3">Up to 3 yrs</option>
+      <option value="0-5">Up to 5 yrs</option>
+      <option value="0-8">Up to 8 yrs</option>
+      <option value="10-99">10+ yrs</option>
+      <option value="none">Not stated</option>
+    </select></label>
     <label class="toggle" for="remote"><input id="remote" type="checkbox"> Remote only</label>
     <label class="sel" for="mine" id="mineWrap" hidden><span class="lbl">Mine</span><select id="mine">
       <option value="">All jobs</option><option value="tracked">Tracked only</option>
@@ -308,7 +321,19 @@ function roleMatcher() {
   if (!terms.length) return null;
   return (t) => { const lt = t.toLowerCase(); return terms.some((x) => lt.includes(x)); };
 }
-const roleFilterOn = () => !!(roleMatcher() || $("remote").checked || $("country").value || $("city").value || mineFilter());
+const roleFilterOn = () => !!(roleMatcher() || $("remote").checked || $("country").value || $("city").value || mineFilter() || $("exp").value);
+// years of experience: j.y (from the description, or estimated from the title's level when j.ye)
+function expOk(j) {
+  const v = $("exp").value;
+  if (!v) return true;
+  if (v === "none") return j.y == null;
+  if (j.y == null) return false;
+  const [lo, hi] = v.split("-").map(Number);
+  return j.y >= lo && j.y <= hi;
+}
+const expText = (j) => j.y == null ? "" : j.ye
+  ? `<span class="yrs est" title="Estimated from the title; the description doesn't state years">≈${j.y === 0 ? "entry" : j.y + "+ yrs"}</span>`
+  : `<span class="yrs" title="Years of experience the description asks for">${j.y === 0 ? "entry" : j.y + "+ yrs"}</span>`;
 
 // role + remote filter; location filter unless skipLoc (used to count jobs per country/city)
 function jobFilter(skipLoc = false) {
@@ -316,7 +341,7 @@ function jobFilter(skipLoc = false) {
   const mineOk = (j) => { const st = MINE.get(j.u)?.status;
     return !mf || (mf === "tracked" ? !!st : mf === "applied" ? APPLIED.has(st) : mf === "saved" ? st === "saved" : mf === "not_interested" ? st === "not_interested"
       : !(APPLIED.has(st) || st === "not_interested")); };
-  return (j) => (!m || m(j.t)) && (!remote || j.r) && mineOk(j) &&
+  return (j) => (!m || m(j.t)) && (!remote || j.r) && mineOk(j) && expOk(j) &&
     (skipLoc || ((!co || (j.co || []).includes(co)) && (!ci || (j.ci || []).includes(ci))));
 }
 // short location label: cities first (selected city first), else countries, else the raw text
@@ -340,7 +365,13 @@ function matchingJobs(company) {
   return list.filter(jobFilter());
 }
 
+function renderExperience() {
+  const has = JOBS && [...JOBS.values()].some((js) => js.some((j) => j.y != null));
+  $("exp").disabled = !has;
+  $("exp").title = has ? "" : "Experience loads after the next data refresh";
+}
 function renderLocations() {
+  renderExperience();
   const cSel = $("country"), tSel = $("city");
   const hasLoc = JOBS && [...JOBS.values()].some((js) => js.some((j) => j.co));
   cSel.disabled = tSel.disabled = !hasLoc;
@@ -503,7 +534,7 @@ function renderRows() {
     const badge = mine ? `<span class="mine-badge" title="Your tracked roles here">${mine.applied ? `Applied ${mine.applied}` : ""}${mine.applied && mine.saved ? " · " : ""}${mine.saved ? `Saved ${mine.saved}` : ""}</span>` : "";
     const matches = roleMode ? c._m.slice(0, LIMIT).map((j) => `<div class="match${MINE.get(j.u)?.status === "not_interested" ? " skip" : ""}">
         <a href="${esc(j.u)}" target="_blank" rel="noopener">${esc(j.t)}</a>
-        <span class="where">${j.closed ? "no longer listed" : esc(placeText(j)) + (j.r ? " · Remote" : "")}</span>${j.p >= WEEK_AGO ? `<span class="new">new</span>` : ""}
+        <span class="where">${j.closed ? "no longer listed" : esc(placeText(j)) + (j.r ? " · Remote" : "")}</span>${j.closed ? "" : expText(j)}${j.p >= WEEK_AGO ? `<span class="new">new</span>` : ""}
         ${statusCtl(j.u, c.name, j.t)}
       </div>`.replace('<div class="match', j.closed ? '<div class="match closed' : '<div class="match')).join("") + (c._match > LIMIT ? `<a class="more" href="${esc(c.board_url)}" target="_blank" rel="noopener">+${c._match - LIMIT} more on their job board →</a>` : "") : "";
     return `<div class="row" role="row">
@@ -651,6 +682,7 @@ $("role").addEventListener("input", () => {
 });
 $("remote").addEventListener("change", () => { limit = PAGE; if ($("remote").checked) track("remote_only"); renderLocations(); renderStatus(); renderRows(); });
 $("country").addEventListener("change", () => { limit = PAGE; $("city").value = ""; if ($("country").value) track("location_filter", { country: $("country").value }); renderLocations(); renderStatus(); renderRows(); });
+$("exp").addEventListener("change", () => { limit = PAGE; if ($("exp").value) track("experience_filter", { range: $("exp").value }); renderLocations(); renderStatus(); renderRows(); });
 $("city").addEventListener("change", () => { limit = PAGE; if ($("city").value) track("location_filter", { country: $("country").value || "(any)", city: $("city").value }); renderLocations(); renderStatus(); renderRows(); });
 // Shareable preset links, e.g. …/ai-hiring-radar/#fde
 const h = (location.hash || "").slice(1).toLowerCase();

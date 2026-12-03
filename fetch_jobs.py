@@ -25,6 +25,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from ats import ADAPTERS, BOARD_URL
+from experience import years_required
 from locations import COUNTRIES, parse_location
 
 ROOT = Path(__file__).parent
@@ -135,10 +136,16 @@ def main():
                 c = COUNTRIES.get(str(h).strip().lower(), str(h).strip())
                 if c and c not in loc["countries"]:
                     loc["countries"].append(c)
-            all_jobs.append({"c": name, "t": j["title"], "l": j["location"], "u": j["url"],
-                             "p": d.date().isoformat() if d else "",
-                             "r": 1 if (j["remote"] or loc["remote"]) else 0,
-                             "ci": loc["cities"], "co": loc["countries"]})
+            row_ = {"c": name, "t": j["title"], "l": j["location"], "u": j["url"],
+                    "p": d.date().isoformat() if d else "",
+                    "r": 1 if (j["remote"] or loc["remote"]) else 0,
+                    "ci": loc["cities"], "co": loc["countries"]}
+            yrs, est = years_required(j.get("desc", ""), j["title"])
+            if yrs is not None:
+                row_["y"] = yrs                    # years of experience required
+                if est:
+                    row_["ye"] = 1                 # estimated from the title's level
+            all_jobs.append(row_)
 
         prev = history.get(name, [])
         prev_count = prev[-1]["open_roles"] if prev else None
@@ -167,6 +174,11 @@ def main():
     HISTORY_PATH.write_text(json.dumps(history, indent=1))
     JOBS_PATH.write_text(json.dumps({"updated_at": now.isoformat(), "jobs": all_jobs},
                                     ensure_ascii=False, separators=(",", ":")))
+    n = len(all_jobs) or 1
+    stated = sum(1 for j in all_jobs if "y" in j and "ye" not in j)
+    est = sum(1 for j in all_jobs if "ye" in j)
+    print(f"\nYears of experience: {stated} from the description ({stated * 100 // n}%), "
+          f"{est} estimated from the title ({est * 100 // n}%), {n - stated - est} unknown")
     print(f"\nWrote {len(results)} companies and {len(all_jobs)} roles → data/  "
           f"({len(failures)} failed, {time.time() - started:.0f}s)")
 

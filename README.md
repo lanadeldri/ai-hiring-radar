@@ -78,6 +78,12 @@ Each preset has its own link, e.g. `…/ai-hiring-radar/#fde`, so you can bookma
 
 The filter reads `data/jobs.json`, which `fetch_jobs.py` writes with every open role.
 
+## Years of experience
+
+`experience.py` reads how many years each role asks for from its job description ("5+ years of experience", "3–5 years building…", "at least four years"). A range counts as its lower end; when a description has required and preferred sections, only the required part is read, and the highest number there wins. Numbers about the company ("founded 10 years ago", equity vesting, runway) are ignored. When no number is stated, the title's level gives an estimate, shown with "≈": intern / new grad / junior → entry, senior → 5+, staff → 8+, principal → 10+.
+
+On the page, the **Experience** filter shows roles for Entry (0–1), Up to 2 / 3 / 5 / 8 years, 10+, or Not stated; each role shows its requirement, such as "3+ yrs". Descriptions come from Ashby, Greenhouse, Lever, Recruitee, Personio and Breezy; Workable, SmartRecruiters and BambooHR list roles without descriptions, so their roles fall back to the title estimate. Descriptions are read during the refresh and are not stored.
+
 ## Funding stage and company size
 
 `enrich.py` adds a funding stage to each company, from free public sources:
