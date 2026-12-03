@@ -130,6 +130,9 @@
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
+ "Artificial Analysis": {
+  "checked_at": "2026-12-03"
+ },
  "AssemblyAI": {
   "amount": "$50M",
   "checked_at": "2026-11-22",
@@ -524,7 +527,7 @@
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "team_size": 115,
+  "team_size": 280,
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BUzUxM2tUb3FNRkNwZFlmZng0OTRldEMxZFQzYTBIZEpsVlJaSUpQNmtRR2lsbU9PRjhfWHhHVFdoU3pvemQ4b0IyUDd6MzdVRm10U2xXZW1ZUDc3Sk5FNVUyUVJ1YTlkV1RveXBJOTU?oc=5",
   "yc_batch": "Winter 2016",
   "yc_stage": "Growth"
@@ -1757,6 +1760,12 @@
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
+ "Revion": {
+  "checked_at": "2026-12-03",
+  "team_size": 10,
+  "yc_batch": "Winter 2026",
+  "yc_stage": "Early"
+ },
  "Roboflow": {
   "amount": "$40M",
   "checked_at": "2026-11-22",
@@ -2021,7 +2030,7 @@
  },
  "Subsets": {
   "checked_at": "2026-11-22",
-  "team_size": 7,
+  "team_size": 18,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
  },
