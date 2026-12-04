@@ -108,6 +108,12 @@
   "yc_batch": "Winter 2017",
   "yc_stage": "Growth"
  },
+ "Ambral": {
+  "checked_at": "2026-12-04",
+  "team_size": 5,
+  "yc_batch": "Summer 2025",
+  "yc_stage": "Early"
+ },
  "Anthropic": {
   "amount": "$93.5B",
   "checked_at": "2026-11-22",
@@ -306,7 +312,7 @@
  },
  "Capy": {
   "checked_at": "2026-11-22",
-  "team_size": 6,
+  "team_size": 7,
   "yc_batch": "Fall 2024",
   "yc_stage": "Early"
  },

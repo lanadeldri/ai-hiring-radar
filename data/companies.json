@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T22:39:51.262342+00:00",
+ "updated_at": "2026-12-04T21:29:27.793295+00:00",
  "companies": [
   {
    "name": "Databricks",
@@ -20,39 +20,39 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjdtVVBQRnQ0ZjI2aG5WcEtGR2REOEpHRWtGRm9YTDNRWGdWOU45cmZjdmZmM3VRSWxRWFJOSlZrakhmSjdZNDdIV3lkY0EwYUpIX0xiS2J1YXl4RHZ0enM1Q25ZVzJ1MTJuSG1zcXdzQ2VTd1NIZVRLS1FXN1FTWTZfbnA2RVVvSjVLdkVuOXU1V3dLSjdhVG5xcUxRN01hZHJGTXRucW5qLVd6NEtjaUF3?oc=5",
-   "open_roles": 857,
-   "eng_roles": 542,
-   "new_7d": 37,
-   "new_30d": 156,
+   "open_roles": 848,
+   "eng_roles": 531,
+   "new_7d": 36,
+   "new_30d": 146,
    "remote_roles": 79,
    "sample_eng_roles": [
+    {
+     "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+     "location": "United States",
+     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002"
+    },
+    {
+     "title": "Senior Solutions Engineer",
+     "location": "Delhi, India",
+     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002"
+    },
+    {
+     "title": "Senior Solutions Engineer",
+     "location": "Mumbai, India",
+     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002"
+    },
+    {
+     "title": "Senior Solutions Engineer",
+     "location": "Bengaluru, India",
+     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918882002"
+    },
     {
      "title": "Associate Forward Deployed Engineer (FDE)",
      "location": "Remote - Brazil; Sao Paulo, Brazil",
      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002"
-    },
-    {
-     "title": "Forward Deployed Engineer",
-     "location": "Remote - Brazil; Sao Paulo, Brazil",
-     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002"
-    },
-    {
-     "title": "Manager, Delivery Solutions Architect - Financial Services",
-     "location": "Illinois; Massachusetts; New York; Texas",
-     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002"
-    },
-    {
-     "title": "Solutions Architect - Agencies",
-     "location": "New York City, New York",
-     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002"
-    },
-    {
-     "title": "Solutions Architect",
-     "location": "Singapore",
-     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002"
     }
    ],
-   "delta_since_last": -14
+   "delta_since_last": -9
   },
   {
    "name": "OpenAI",
@@ -74,38 +74,38 @@
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlpNRm5XVy11c3hLY0NRdjh2T3VmOE1LOWQ2LXlvcFhmZlFJYkQya3N3QWxud2UteUZpWVlCTXVHUXZZTjIwRlVQaUhqOGhyM2lDaDJTSGcxMnE5MzhOZ1NHYlJIc1p5bHRxaVZjZDd4MFY2RWMtRkNlYkhSVkdpMlRBWi1PYUNmZGNydXZnOTZFMTFoOHR0azBpUlU1aHpVdFA4dlhCV0dDNm91VE0xSVg0bXZhcF9jaVAzcXYzaldOdw?oc=5",
    "open_roles": 883,
-   "eng_roles": 498,
-   "new_7d": 70,
-   "new_30d": 314,
-   "remote_roles": 637,
+   "eng_roles": 496,
+   "new_7d": 82,
+   "new_30d": 308,
+   "remote_roles": 636,
    "sample_eng_roles": [
+    {
+     "title": "Forward Deployed Engineer (FDE), Legal-SF",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18"
+    },
+    {
+     "title": "Full-Stack Software Engineer, Child Safety Tools & Systems (London)",
+     "location": "London, UK",
+     "url": "https://jobs.ashbyhq.com/openai/8ddb799f-f0c7-4df8-9665-5016a1f39da3"
+    },
+    {
+     "title": "Full-Stack Software Engineer, Child Safety Tools & Systems",
+     "location": "San Francisco; New York City",
+     "url": "https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47"
+    },
+    {
+     "title": "Hardware Design Engineer, AI for Chip Design",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443"
+    },
     {
      "title": "Value Engineering Lead, West",
      "location": "San Francisco",
      "url": "https://jobs.ashbyhq.com/openai/ab2b7921-1b08-432b-a04b-f6cdc03803ad"
-    },
-    {
-     "title": "Value Engineering Lead, East",
-     "location": "New York City",
-     "url": "https://jobs.ashbyhq.com/openai/2c5a7784-5f89-44f8-bea1-8db56f585fad"
-    },
-    {
-     "title": "Research Engineer / Research Scientist, Life Sciences",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/openai/445b8437-ce19-4344-8cd8-fafab39dda80"
-    },
-    {
-     "title": "Applied Scientist, Life Sciences",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656"
-    },
-    {
-     "title": "Applied AI Engineer, Startups",
-     "location": "Singapore",
-     "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220"
     }
    ],
-   "delta_since_last": 6
+   "delta_since_last": 0
   },
   {
    "name": "Anthropic",
@@ -126,39 +126,39 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTVBJTG4td0xyYWJNdUpwM2hqSzNKMVdWZG5QMGxGN184UXU0SXdqY1pORWk1Q2J6YVdRM3dncVRneldLSXhzZ0p0azF2QmsxNGM0YzZxcFBSZ282UGh0MXVPX1dUckI4cWxWNtIBckFVX3lxTFAtcXZnZF9OcHBTcTNMVWVGN1lrVVRORHZCMVFDWFZyQk5PY1ppQVRJajByR0JMT1R4d2hlUURiNUdqZk9mb3EtUzVDSWM1SllIbFg4NmJTTEFUX3hocFMweWFKZW9odmNkaWptOUtabzl1dw?oc=5",
-   "open_roles": 647,
-   "eng_roles": 327,
-   "new_7d": 45,
-   "new_30d": 152,
+   "open_roles": 658,
+   "eng_roles": 331,
+   "new_7d": 59,
+   "new_30d": 154,
    "remote_roles": 61,
    "sample_eng_roles": [
+    {
+     "title": "Red Team Engineer, Safeguards",
+     "location": "San Francisco, CA | New York City, NY",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501564008"
+    },
+    {
+     "title": "Security Software Engineer, Claude Code",
+     "location": "San Francisco, CA | New York City, NY",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501749008"
+    },
+    {
+     "title": "Applied AI Architect, Industries",
+     "location": "London, UK",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
+    },
+    {
+     "title": "Forward Deployed  Engineer",
+     "location": "Tokyo, Japan",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008"
+    },
     {
      "title": "Data Center Architect, CSA",
      "location": "Sydney, Australia",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447807008"
-    },
-    {
-     "title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
-     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008"
-    },
-    {
-     "title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
-     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008"
-    },
-    {
-     "title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
-     "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008"
-    },
-    {
-     "title": "EHS Lead, Hardware Research Labs",
-     "location": "San Francisco, CA",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497865008"
     }
    ],
-   "delta_since_last": -2
+   "delta_since_last": 11
   },
   {
    "name": "Cloudflare",
@@ -179,36 +179,36 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TmhrWTUzRlV0RnRNeVRtOW5xemMweHByLVRvLVlReUhnMzRDSkYyUnNiMTM3X2VNcFQ1RmdxYlhsRkNkZVJ1Skt1MGZhX25xR3RWTFRuUndvOFhKNWNfckVMRjZZRHZHZVlnaE1hNUNBM2l1MFE?oc=5",
-   "open_roles": 542,
-   "eng_roles": 259,
-   "new_7d": 51,
-   "new_30d": 184,
+   "open_roles": 538,
+   "eng_roles": 264,
+   "new_7d": 54,
+   "new_30d": 189,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
-     "title": "Zero Day Engineer",
-     "location": "Hybrid",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199"
-    },
-    {
-     "title": "Senior Customer Engineer, Digital Natives",
+     "title": "Senior Customer Engineer, Denver/Las Vegas/Utah",
      "location": "Distributed",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875"
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8446858?gh_jid=8446858"
     },
     {
-     "title": "Senior Software Engineer, CockroachDB",
-     "location": "In-Office",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866"
-    },
-    {
-     "title": "Senior Customer Engineer, Central & Eastern Europe - Lithuanian speaking",
+     "title": "Senior Customer Engineer, Enterprise - Philadelphia",
      "location": "Hybrid",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8416989?gh_jid=8416989"
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8447642?gh_jid=8447642"
     },
     {
-     "title": "Senior Customer Engineer, Digital Native Enterprise",
+     "title": "Senior Customer Engineer, Enterprise - NYC Metro",
      "location": "Hybrid",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8430515?gh_jid=8430515"
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8447364?gh_jid=8447364"
+    },
+    {
+     "title": "Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne)",
+     "location": "Hybrid",
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033"
+    },
+    {
+     "title": "Senior Customer Engineer (Pre-sales), Shanghai",
+     "location": "Distributed",
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8413959?gh_jid=8413959"
     }
    ],
    "delta_since_last": -4
@@ -232,12 +232,17 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oeGh3RjNjY3lBT19GbFhiMmYzb1RPUUVZQVA2OEtDVG1rYTJMRmo3Y012cmp2R2UzaXZqU1RPeUpxVlli?oc=5",
-   "open_roles": 371,
+   "open_roles": 366,
    "eng_roles": 154,
-   "new_7d": 19,
-   "new_30d": 124,
-   "remote_roles": 315,
+   "new_7d": 22,
+   "new_30d": 125,
+   "remote_roles": 312,
    "sample_eng_roles": [
+    {
+     "title": "Senior Solutions Architect",
+     "location": "Toronto",
+     "url": "https://jobs.ashbyhq.com/harvey/4bbebfc4-9508-416b-99c3-49198633a2ef"
+    },
     {
      "title": "Legal Engineer",
      "location": "Milan",
@@ -257,11 +262,6 @@
      "title": "Manager, GTM Platform Engineering",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/harvey/5c9f4afc-2758-4852-88dd-698485c23618"
-    },
-    {
-     "title": "Legal Engineer (Asset Management)",
-     "location": "Boston",
-     "url": "https://jobs.ashbyhq.com/harvey/cd88164d-613a-4e99-9f73-edeedcf2cc3a"
     }
    ],
    "delta_since_last": -5
@@ -285,12 +285,17 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnBwa3pVRlJrazdxNmg1aHdRVU16ckRpcHF3S1FweHpVaG93cUxrTm93SHhnTDQ1LWpqa3V2VG9EdFo2WmdLcFNVMExvVmN4U0dRQjAxWlI5cUFOdzNnZ3hDQlZGdFZVZXJCdmtQZmJaWHlmMVZqaWtlSlhGampWVnI4UjNIZEpkbkdnTjRWUDk3Slo4YmE2aktzZ1NlWkxfT2dKNHgyaTRKeE5TbFJr?oc=5",
-   "open_roles": 278,
-   "eng_roles": 126,
-   "new_7d": 28,
-   "new_30d": 97,
-   "remote_roles": 109,
+   "open_roles": 288,
+   "eng_roles": 127,
+   "new_7d": 36,
+   "new_30d": 104,
+   "remote_roles": 111,
    "sample_eng_roles": [
+    {
+     "title": "Applied Scientist - Frontier Post-Training",
+     "location": "Paris; Palo Alto; New York; London",
+     "url": "https://jobs.ashbyhq.com/mistral.ai/86fbdb15-278e-4b3d-a332-27dd6c889ec4"
+    },
     {
      "title": "Senior Technical Support Engineer (L2), Mistral Hosted",
      "location": "Paris",
@@ -310,14 +315,9 @@
      "title": "Defense & Intelligence Support Engineer",
      "location": "Paris",
      "url": "https://jobs.ashbyhq.com/mistral.ai/0f9e239e-d3f0-4f60-9272-a0f1f273f740"
-    },
-    {
-     "title": "Engineering Manager, Serverless Containers",
-     "location": "Paris; Amsterdam; Munich; London; Berlin",
-     "url": "https://jobs.ashbyhq.com/mistral.ai/6eba8817-79a2-4b3b-b1f4-e4a15d445834"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 10
   },
   {
    "name": "Tether",
@@ -331,11 +331,11 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
-   "open_roles": 211,
-   "eng_roles": 99,
-   "new_7d": 20,
-   "new_30d": 52,
-   "remote_roles": 209,
+   "open_roles": 188,
+   "eng_roles": 92,
+   "new_7d": 14,
+   "new_30d": 46,
+   "remote_roles": 186,
    "sample_eng_roles": [
     {
      "title": "AI Research Engineer (Multi-Modal Agents)",
@@ -363,60 +363,7 @@
      "url": "https://tether.recruitee.com/o/senior-devops-engineer-remote-worldwide"
     }
    ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Grafana Labs",
-   "website": "",
-   "ats": "greenhouse",
-   "slug": "grafanalabs",
-   "board_url": "https://job-boards.greenhouse.io/grafanalabs",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "$270M",
-   "funding_date": "2024-08-26",
-   "funding_headline": "Grafana Labs Raises $270M, Boosting Valuation to Over $6B",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHV4THFRYmp3RkNxMHhhOXZMRjRfTUdRLWV5VXJ3ejZWTk83cDN2UE8ya2swWkFXUFRHUHlDZU9ZYjJVYTNhNGlkeWRrM3U1ZlZ1TzRKd3Jmb0U5X3JheHB6Rnp5Q1duRU5haHdONEJJaFg0UXpGX1R0bkJ0WEM2eVdsd2hDODZUT2gxOGR6VlRRal9oM0RhaUVtY2E0ZFpHSGRHWQ?oc=5",
-   "open_roles": 144,
-   "eng_roles": 94,
-   "new_7d": 16,
-   "new_30d": 67,
-   "remote_roles": 144,
-   "sample_eng_roles": [
-    {
-     "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-     "location": "Australia (Remote)",
-     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004"
-    },
-    {
-     "title": "Senior AI Engineer - Grafana AI/ML | Ireland | Remote",
-     "location": "Republic of Ireland (Remote)",
-     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004"
-    },
-    {
-     "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-     "location": "Germany (Remote)",
-     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004"
-    },
-    {
-     "title": "Senior AI Engineer - Grafana AI/ML | Spain | Remote",
-     "location": "Spain (Remote)",
-     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004"
-    },
-    {
-     "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-     "location": "United Kingdom (Remote)",
-     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004"
-    }
-   ],
-   "delta_since_last": -4
+   "delta_since_last": -23
   },
   {
    "name": "Sierra",
@@ -437,11 +384,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTdjZkJuX0RWXzlHbk9FSEJhaTU0UXpCc3ZGVlA2Tk5NNmZ0SlhPZ2hxYlpzZmhjb3VVbzAxbHkzTkNRSmo4WnBTdkZXaVhyMURkUHpoRkRrWFNYQmNEWkstTmhPSlpoWWMxYzM0V3ByblNwWDZELUo2TVFjMEtURWoydDNoVnVMcXBkSTNNZ0M4TE9fakJnNXVUR04wT3pvMXVQc2NqUXk5V2R5M19TQXlVbUprQQ?oc=5",
-   "open_roles": 200,
+   "open_roles": 203,
    "eng_roles": 82,
-   "new_7d": 5,
-   "new_30d": 29,
-   "remote_roles": 20,
+   "new_7d": 8,
+   "new_30d": 31,
+   "remote_roles": 21,
    "sample_eng_roles": [
     {
      "title": "Sales Engineering Manager",
@@ -469,7 +416,60 @@
      "url": "https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 3
+  },
+  {
+   "name": "Grafana Labs",
+   "website": "",
+   "ats": "greenhouse",
+   "slug": "grafanalabs",
+   "board_url": "https://job-boards.greenhouse.io/grafanalabs",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "$270M",
+   "funding_date": "2024-08-26",
+   "funding_headline": "Grafana Labs Raises $270M, Boosting Valuation to Over $6B",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHV4THFRYmp3RkNxMHhhOXZMRjRfTUdRLWV5VXJ3ejZWTk83cDN2UE8ya2swWkFXUFRHUHlDZU9ZYjJVYTNhNGlkeWRrM3U1ZlZ1TzRKd3Jmb0U5X3JheHB6Rnp5Q1duRU5haHdONEJJaFg0UXpGX1R0bkJ0WEM2eVdsd2hDODZUT2gxOGR6VlRRal9oM0RhaUVtY2E0ZFpHSGRHWQ?oc=5",
+   "open_roles": 137,
+   "eng_roles": 81,
+   "new_7d": 16,
+   "new_30d": 58,
+   "remote_roles": 137,
+   "sample_eng_roles": [
+    {
+     "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+     "location": "United Kingdom (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004"
+    },
+    {
+     "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+     "location": "Spain (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004"
+    },
+    {
+     "title": "Staff AI Engineer - Grafana AI/ML | Ireland | Remote",
+     "location": "Republic of Ireland (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004"
+    },
+    {
+     "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+     "location": "Germany (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004"
+    },
+    {
+     "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+     "location": "Sweden (Remote)",
+     "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004"
+    }
+   ],
+   "delta_since_last": -7
   },
   {
    "name": "Scale AI",
@@ -493,10 +493,10 @@
    "funding_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mOHZsUWZqNXhIb0VkZzhMZmZhaVVRS1NsUXlCOUc0RjFLYnhwaFpDUnhTSERwZFJXNUkwSFltcUtFLXpyVjdUUDRfT1Z0X2lGWXg4OXUtZjltUkZNZ2hCaVFqSWNFUUlWd0FLWkVLUE1Uc19pR1ZXc3VSMUQ?oc=5",
    "yc_batch": "Summer 2016",
    "yc_stage": "Growth",
-   "open_roles": 162,
-   "eng_roles": 80,
+   "open_roles": 161,
+   "eng_roles": 79,
    "new_7d": 6,
-   "new_30d": 31,
+   "new_30d": 28,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -525,7 +525,7 @@
      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751645005"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Perplexity",
@@ -546,9 +546,9 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sZWJzQnVrUjRuMEduYUxTYWxvalFLeWZFTF85eUJ3ZUU5am9GVEZNbFRqUXRMbGtMZzBGYzRuc29PRmp5aXpxeHdvbTJZdmROME82TWRUblFmS29DcHlOdUFUSEZqU092Tks5aVZlNmxSWm9fOTlxcFlB?oc=5",
-   "open_roles": 144,
+   "open_roles": 143,
    "eng_roles": 66,
-   "new_7d": 7,
+   "new_7d": 8,
    "new_30d": 38,
    "remote_roles": 68,
    "sample_eng_roles": [
@@ -578,7 +578,60 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
+  },
+  {
+   "name": "Baseten",
+   "website": "https://baseten.co",
+   "ats": "ashby",
+   "slug": "baseten",
+   "board_url": "https://jobs.ashbyhq.com/baseten",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "AI infra",
+   "hq": "San Francisco",
+   "notes": "",
+   "funding_amount": "$300M",
+   "funding_date": "2026-08-04",
+   "funding_headline": "Baseten raises $300M at $5B valuation as AI inference infrastructure becomes venture capital's favorite bet",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmJ5SFp0bDhiRDNSdnNqRTFRd2twbnJVdEIxRm9fLV9nSThiT3RZS0ZRNkJQQ3pIMjlHWEY2QzMyZjhpRllKRlpoc1dkSG5sZlhCYXVfZFVVMER5emw1cmJxNVVTNmZHVmZGQWluazMwbW8xajlvaFJGSnJZOGpIbQ?oc=5",
+   "open_roles": 111,
+   "eng_roles": 60,
+   "new_7d": 7,
+   "new_30d": 34,
+   "remote_roles": 107,
+   "sample_eng_roles": [
+    {
+     "title": "Systems Engineer, Fleet Infrastructure",
+     "location": "San Francisco; Remote; Toronto; New York; Montreal; Seattle",
+     "url": "https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4"
+    },
+    {
+     "title": "Fleet Operations Engineer",
+     "location": "San Francisco; New York; Seattle",
+     "url": "https://jobs.ashbyhq.com/baseten/96cde354-585d-4e6b-87c6-ba8ce86c7a8c"
+    },
+    {
+     "title": "Forward Deployed Engineer",
+     "location": "London",
+     "url": "https://jobs.ashbyhq.com/baseten/f4a37be3-ae24-43ba-9d98-f45e12a4a685"
+    },
+    {
+     "title": "Engineering Manager, Forward Deployed Engineering (LLM)",
+     "location": "New York; New York",
+     "url": "https://jobs.ashbyhq.com/baseten/114188ad-ce2b-4cbf-afd1-c1ce118dd6b9"
+    },
+    {
+     "title": "Partner Solutions Architect",
+     "location": "San Francisco",
+     "url": "https://jobs.ashbyhq.com/baseten/54aab67c-f5c5-492a-be4f-cbc27115eac8"
+    }
+   ],
+   "delta_since_last": 3
   },
   {
    "name": "Overview",
@@ -597,7 +650,7 @@
    "yc_stage": "Growth",
    "open_roles": 73,
    "eng_roles": 58,
-   "new_7d": 5,
+   "new_7d": 4,
    "new_30d": 17,
    "remote_roles": 60,
    "sample_eng_roles": [
@@ -625,59 +678,6 @@
      "title": "Applications Engineer, Nghe An",
      "location": "Nghe An",
      "url": "https://jobs.ashbyhq.com/overview/bce43056-84b4-45b4-a775-443a031afcba"
-    }
-   ],
-   "delta_since_last": 1
-  },
-  {
-   "name": "Baseten",
-   "website": "https://baseten.co",
-   "ats": "ashby",
-   "slug": "baseten",
-   "board_url": "https://jobs.ashbyhq.com/baseten",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "AI infra",
-   "hq": "San Francisco",
-   "notes": "",
-   "funding_amount": "$300M",
-   "funding_date": "2026-08-04",
-   "funding_headline": "Baseten raises $300M at $5B valuation as AI inference infrastructure becomes venture capital's favorite bet",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmJ5SFp0bDhiRDNSdnNqRTFRd2twbnJVdEIxRm9fLV9nSThiT3RZS0ZRNkJQQ3pIMjlHWEY2QzMyZjhpRllKRlpoc1dkSG5sZlhCYXVfZFVVMER5emw1cmJxNVVTNmZHVmZGQWluazMwbW8xajlvaFJGSnJZOGpIbQ?oc=5",
-   "open_roles": 108,
-   "eng_roles": 56,
-   "new_7d": 3,
-   "new_30d": 31,
-   "remote_roles": 104,
-   "sample_eng_roles": [
-    {
-     "title": "Partner Solutions Architect",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/baseten/54aab67c-f5c5-492a-be4f-cbc27115eac8"
-    },
-    {
-     "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1"
-    },
-    {
-     "title": "Software Engineer - Core Platform (Agent Infra)",
-     "location": "San Francisco",
-     "url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c"
-    },
-    {
-     "title": "Base Labs Research Scientist - RL Environments",
-     "location": "San Francisco; New York",
-     "url": "https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3"
-    },
-    {
-     "title": "Web Engineer",
-     "location": "San Francisco; New York",
-     "url": "https://jobs.ashbyhq.com/baseten/8a989ccd-57d6-4015-bf79-2b28444e1e85"
     }
    ],
    "delta_since_last": 0
@@ -754,11 +754,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHlRREx2OFhkTWJVUUxIY0pFM0lDd3RVTFdIRlNWbzBFQ0FPel9kSkg2QW1lRGNNVmF0RjlQN2pMUnQ2MXF1c1ZhLWdMR3hxaE1MVUNsQmZLanZBMzRFQ1UzeE13QmFBaE5qV3gwR0F3dkVidDBCbmxUZlJ1Wk1sRXRleFRjSVZTa3BNcjlCUkhDTXdHQU1V?oc=5",
-   "open_roles": 113,
+   "open_roles": 116,
    "eng_roles": 50,
-   "new_7d": 2,
-   "new_30d": 19,
-   "remote_roles": 25,
+   "new_7d": 6,
+   "new_30d": 21,
+   "remote_roles": 30,
    "sample_eng_roles": [
     {
      "title": "Strategic Solutions Engineer, West",
@@ -786,7 +786,7 @@
      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 3
   },
   {
    "name": "Decagon",
@@ -807,9 +807,9 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFFtWVpQX01KQTU0dDBfdHFzancxMU5wU01tT1NyRnZKZjI4aEtTd2laaUpPQVQyVmVodG41elkzQ2tGT3dFdi1xSmx4dHdVQVRJdWdpNmJMa1NQeHNSdnBYZjFpcTRKcGlVZ3c4ZWdpaDNDRGRxb0dpcjZtX05tVlB5dVd6ZHlheEJGZHBhSXM?oc=5",
-   "open_roles": 92,
+   "open_roles": 91,
    "eng_roles": 42,
-   "new_7d": 0,
+   "new_7d": 1,
    "new_30d": 16,
    "remote_roles": 10,
    "sample_eng_roles": [
@@ -839,7 +839,7 @@
      "url": "https://jobs.ashbyhq.com/decagon/68a779f4-5d46-42c9-ab7b-1c7ad3624939"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Mercor",
@@ -862,7 +862,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTZLX3Z4c3JkblNZVzdlalFBQ1lyU1AwMVJNc0tmTDQtRWxHMEltaUhaSU5CTkp1SkdvN0ZqWnpvRFVEd0pVSE5VUVpqaU5EZWJqRGRoLXBaaUh6M2p1djNsRUNPckUzZzN5dTMzREY0VFVEWFU2b2ZCMUZzcFVWWHRBY3hHVmlMOTloMnlvYnhmeG14ZkttRGRPM2I3X1pYcVB5XzNCc2VMMTBEUEhyM0w3RDVBMkl4U09kLQ?oc=5",
    "open_roles": 102,
    "eng_roles": 42,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 43,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -892,63 +892,7 @@
      "url": "https://jobs.ashbyhq.com/mercor/e4dcca45-05ac-4a3a-beee-9c89384ad085"
     }
    ],
-   "delta_since_last": -1
-  },
-  {
-   "name": "Cohere",
-   "website": "https://cohere.com",
-   "ats": "ashby",
-   "slug": "cohere",
-   "board_url": "https://jobs.ashbyhq.com/cohere",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Foundation models",
-   "hq": "Toronto",
-   "notes": "",
-   "funding_amount": "$5B",
-   "funding_date": "2026-10-29",
-   "funding_headline": "Cohere Raises $5 Billion for Alternative AI Vision",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "team_size": 7,
-   "funding_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3pUV1Zkbk91bnAxV05jTEQwTENodkl3WE5CZmRvTzZLTzBIU1RxM0dpQUdvZFY0VmQtYmphV2FvakpET2NTNXlBZDFLLUEycXJOQjB6enNJMHJ3amtObzVBRXVaRVozOGJjSC1FR3FJY0R5Q1Y3OHB2V3N6ZFEybnRYR3hJTENWc2JfSmh1aURBQzRlOTBOQ2l1V2FyUmpqWnRFS08ycVpBU2xRMjZXbQ?oc=5",
-   "yc_batch": "Summer 2020",
-   "yc_stage": "Early",
-   "open_roles": 117,
-   "eng_roles": 40,
-   "new_7d": 8,
-   "new_30d": 36,
-   "remote_roles": 105,
-   "sample_eng_roles": [
-    {
-     "title": "AI Engineer - Cybersecurity",
-     "location": "Prague",
-     "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0"
-    },
-    {
-     "title": "Staff Software Engineer, Data Infrastructure",
-     "location": "United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal",
-     "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
-    },
-    {
-     "title": "Senior/Staff Software Engineer, Developer Experience",
-     "location": "London; New York; Ottawa; Toronto; Montreal",
-     "url": "https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4"
-    },
-    {
-     "title": "Adoption Specialist - Infrastructure & Agentic",
-     "location": "Toronto; Europe; Canada; London; United States; New York; United Kingdom; Atlanta",
-     "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2"
-    },
-    {
-     "title": "Staff Software Engineer, Agentic Analytics",
-     "location": "United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal",
-     "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64"
-    }
-   ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "LangChain",
@@ -969,11 +913,11 @@
    "funding_round_est": false,
    "funding_round_text": "Series C",
    "funding_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzlFd2U1clJmVzhzdjlUYndsdXI5UzlEMFZ2QUlSZlBnVjZsRDFSOS1qdEh3cGVVbU9FU2ktTnJFTk5sU3NHREx6Nl96aHM1bXJKSEN4c0ZyRDc0VzBNUnBQdDhwU29uVmhwbmRFX0RVSHgzM0J6Z1AyM25tV3NxWFRxUGVVRkM1NElScnlSSnhLQ0c0Rmt2ZVhrcnhFVV81UzRoQlVmZDQ?oc=5",
-   "open_roles": 102,
+   "open_roles": 103,
    "eng_roles": 38,
-   "new_7d": 6,
-   "new_30d": 28,
-   "remote_roles": 32,
+   "new_7d": 9,
+   "new_30d": 29,
+   "remote_roles": 33,
    "sample_eng_roles": [
     {
      "title": "Software Engineering Manager, AI Observability & Evals Platform (SF)",
@@ -1001,7 +945,63 @@
      "url": "https://jobs.ashbyhq.com/langchain/32c6fe13-76e0-49a2-849d-991014416987"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
+  },
+  {
+   "name": "Cohere",
+   "website": "https://cohere.com",
+   "ats": "ashby",
+   "slug": "cohere",
+   "board_url": "https://jobs.ashbyhq.com/cohere",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Foundation models",
+   "hq": "Toronto",
+   "notes": "",
+   "funding_amount": "$5B",
+   "funding_date": "2026-10-29",
+   "funding_headline": "Cohere Raises $5 Billion for Alternative AI Vision",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "team_size": 7,
+   "funding_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3pUV1Zkbk91bnAxV05jTEQwTENodkl3WE5CZmRvTzZLTzBIU1RxM0dpQUdvZFY0VmQtYmphV2FvakpET2NTNXlBZDFLLUEycXJOQjB6enNJMHJ3amtObzVBRXVaRVozOGJjSC1FR3FJY0R5Q1Y3OHB2V3N6ZFEybnRYR3hJTENWc2JfSmh1aURBQzRlOTBOQ2l1V2FyUmpqWnRFS08ycVpBU2xRMjZXbQ?oc=5",
+   "yc_batch": "Summer 2020",
+   "yc_stage": "Early",
+   "open_roles": 114,
+   "eng_roles": 37,
+   "new_7d": 7,
+   "new_30d": 35,
+   "remote_roles": 102,
+   "sample_eng_roles": [
+    {
+     "title": "AI Engineer - Cybersecurity",
+     "location": "Prague",
+     "url": "https://jobs.ashbyhq.com/cohere/6feace09-9785-4f66-92e7-a310dd513cb0"
+    },
+    {
+     "title": "Staff Software Engineer, Data Infrastructure",
+     "location": "United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal",
+     "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
+    },
+    {
+     "title": "Adoption Specialist - Infrastructure & Agentic",
+     "location": "Toronto; Europe; Canada; London; United States; New York; United Kingdom; Atlanta",
+     "url": "https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2"
+    },
+    {
+     "title": "Staff Software Engineer, Agentic Analytics",
+     "location": "United States; San Francisco; Canada; New York; Ottawa; Toronto; Montreal",
+     "url": "https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64"
+    },
+    {
+     "title": "Software Engineer, ML Ops",
+     "location": "London; Europe; Berlin; United Kingdom",
+     "url": "https://jobs.ashbyhq.com/cohere/2a9a9b65-4f1b-4387-aa7f-d58c78e738c4"
+    }
+   ],
+   "delta_since_last": -3
   },
   {
    "name": "PhysicsX",
@@ -1022,10 +1022,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUFqd0hxdlNiVUdyazNPLWMwX1BpUThIeTZXQmpDdjI5NlJpeE8xUmp1TXZiLU93MVN4aFhMMy1WaU80OXVSLUI0dDNGYUgxSjkxYVhndVc0Rlp2NHAydFV5OU9mdTVFYXpjNm44UHFLallMYmdnZjIxc2xaVDQ2ZldsVVlhNUhUVXZyR2JWRnViRTRfSUdwZHVzSmsxenAzR3hiZDlzLVBNaFpicC1ISGtuNFZUR1c5MkViT1VFTWtrMTlxRnUtZlctT3VuOFJOazNZcmhKZw?oc=5",
-   "open_roles": 46,
-   "eng_roles": 36,
+   "open_roles": 45,
+   "eng_roles": 35,
    "new_7d": 2,
-   "new_30d": 10,
+   "new_30d": 8,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -1054,7 +1054,53 @@
      "url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5033133101"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
+  },
+  {
+   "name": "CERN",
+   "website": "",
+   "ats": "smartrecruiters",
+   "slug": "CERN",
+   "board_url": "https://jobs.smartrecruiters.com/CERN",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 64,
+   "eng_roles": 30,
+   "new_7d": 14,
+   "new_30d": 43,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Cooling System Research Engineer (EP-DT-DC-2026-272-GRAE)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000165268629"
+    },
+    {
+     "title": "Electrical Engineer for Einstein Telescope (EN-EL-EPM-2026-170-GRAP)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000165244329"
+    },
+    {
+     "title": "Software Engineer (FAP-BC-DL-2026-236-LD)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000165239285"
+    },
+    {
+     "title": "Senior Civil Engineering Project Manager (SCE-PPM-2026-239-LD)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000165053899"
+    },
+    {
+     "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP)",
+     "location": "Geneva, GENEVA, Switzerland",
+     "url": "https://jobs.smartrecruiters.com/CERN/744000164960189"
+    }
+   ],
+   "delta_since_last": 2
   },
   {
    "name": "Provectus",
@@ -1068,11 +1114,11 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
-   "open_roles": 50,
-   "eng_roles": 31,
-   "new_7d": 19,
+   "open_roles": 49,
+   "eng_roles": 30,
+   "new_7d": 13,
    "new_30d": 27,
-   "remote_roles": 32,
+   "remote_roles": 31,
    "sample_eng_roles": [
     {
      "title": "AI Engineer",
@@ -1100,59 +1146,6 @@
      "url": "https://jobs.lever.co/provectus/cf338d1c-6eff-4d47-af24-d7a784f47b5d"
     }
    ],
-   "delta_since_last": -5
-  },
-  {
-   "name": "ElevenLabs",
-   "website": "https://elevenlabs.io",
-   "ats": "ashby",
-   "slug": "elevenlabs",
-   "board_url": "https://jobs.ashbyhq.com/elevenlabs",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Voice AI",
-   "hq": "New York / London",
-   "notes": "",
-   "funding_amount": "$300M",
-   "funding_date": "2026-09-30",
-   "funding_headline": "ElevenLabs Closes $300M Employee Tender Offer at $22B Valuation",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZGbWFRbHV5Q0VzVXdJRHJjS3NraWtueVlFYjQzSGpWeEl1NXFCMnQ1VWtQb0ZDVk5SM0dmVEZ2aW9lQ0JrNlBybVBJc1RXOWVXY2Q2YUJabHBSejFfSDBuSTFNTnNfTlowS2Vsb0RGdEhlUDVxUkQ5Vl9oUnR2VFZyQmVNeGVjV1VB?oc=5",
-   "open_roles": 98,
-   "eng_roles": 29,
-   "new_7d": 19,
-   "new_30d": 38,
-   "remote_roles": 78,
-   "sample_eng_roles": [
-    {
-     "title": "Developer Advocate",
-     "location": "United Kingdom; Spain; Europe; United States; Germany; Italy; Poland; France",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/969bbf7d-037c-4965-812e-442105ce58c1"
-    },
-    {
-     "title": "Full-Stack Engineer - ElevenMusic",
-     "location": "Remote; Denmark; Poland; United Kingdom; Netherlands; France",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096"
-    },
-    {
-     "title": "Application Security Engineer - Agents platform",
-     "location": "United Kingdom; Dublin; London",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/709b53e4-9db5-47ae-9c4b-a6fb9f33044c"
-    },
-    {
-     "title": "Full-Stack Engineer - ElevenAPI",
-     "location": "Remote; Europe; Switzerland; Poland; United Kingdom; France",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152"
-    },
-    {
-     "title": "Website Growth Engineer",
-     "location": "London; Spain; United States; Poland; United Kingdom",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/71992118-5b37-4a4a-a862-99e82e02916f"
-    }
-   ],
    "delta_since_last": -1
   },
   {
@@ -1169,7 +1162,7 @@
    "notes": "via hn",
    "open_roles": 48,
    "eng_roles": 29,
-   "new_7d": 8,
+   "new_7d": 7,
    "new_30d": 15,
    "remote_roles": 38,
    "sample_eng_roles": [
@@ -1199,7 +1192,60 @@
      "url": "https://jobs.ashbyhq.com/aptura/fd03614c-fa80-412b-ab01-1feaba0f1f38"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
+  },
+  {
+   "name": "ElevenLabs",
+   "website": "https://elevenlabs.io",
+   "ats": "ashby",
+   "slug": "elevenlabs",
+   "board_url": "https://jobs.ashbyhq.com/elevenlabs",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Voice AI",
+   "hq": "New York / London",
+   "notes": "",
+   "funding_amount": "$300M",
+   "funding_date": "2026-09-30",
+   "funding_headline": "ElevenLabs Closes $300M Employee Tender Offer at $22B Valuation",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZGbWFRbHV5Q0VzVXdJRHJjS3NraWtueVlFYjQzSGpWeEl1NXFCMnQ1VWtQb0ZDVk5SM0dmVEZ2aW9lQ0JrNlBybVBJc1RXOWVXY2Q2YUJabHBSejFfSDBuSTFNTnNfTlowS2Vsb0RGdEhlUDVxUkQ5Vl9oUnR2VFZyQmVNeGVjV1VB?oc=5",
+   "open_roles": 95,
+   "eng_roles": 28,
+   "new_7d": 17,
+   "new_30d": 37,
+   "remote_roles": 77,
+   "sample_eng_roles": [
+    {
+     "title": "Full-Stack Engineer - ElevenMusic",
+     "location": "Remote; Denmark; Poland; United Kingdom; Netherlands; France",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/0547cf3a-856f-4db2-8307-73db634c4096"
+    },
+    {
+     "title": "Application Security Engineer - Agents platform",
+     "location": "United Kingdom; Dublin; London",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/709b53e4-9db5-47ae-9c4b-a6fb9f33044c"
+    },
+    {
+     "title": "Full-Stack Engineer - ElevenAPI",
+     "location": "Remote; Europe; Switzerland; Poland; United Kingdom; France",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/108c99e6-ba2b-44a0-b830-7d535e14a152"
+    },
+    {
+     "title": "Website Growth Engineer",
+     "location": "London; Spain; United States; Poland; United Kingdom",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/71992118-5b37-4a4a-a862-99e82e02916f"
+    },
+    {
+     "title": "Full-Stack Engineer (Frontend Leaning) - Studio",
+     "location": "Remote; Europe; Switzerland; Poland; United Kingdom; Netherlands",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/e6924f60-c8cc-42b3-9d05-2442ec30e12d"
+    }
+   ],
+   "delta_since_last": -3
   },
   {
    "name": "Cognite",
@@ -1222,10 +1268,15 @@
    "funding_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnBma1hEeXEwMWctZDV3VlVER1RrWk1lNEhhUlFlN2VpbDBnSmU1Y3BzM1dxNmMzQ2hFd1g4NzVsOHFKM1B4T2xidjI1dTN0ZnFKb3NmbVNBaUxfSndOQTZZS1R3dU50YlZQVVk4TkRNUmxILWFSbTcybmI0UzFsbGQ2MEZVTTJSUDdpZndJMVZNQkE0cllZa21KWExnZ3ZLem5GN1B3?oc=5",
    "open_roles": 53,
    "eng_roles": 28,
-   "new_7d": 2,
-   "new_30d": 22,
+   "new_7d": 4,
+   "new_30d": 19,
    "remote_roles": 2,
    "sample_eng_roles": [
+    {
+     "title": "Director of Engineering- CDF Studio",
+     "location": "India (Bengaluru)",
+     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049006101"
+    },
     {
      "title": "Director of Engineering - Quality",
      "location": "India (Bengaluru)",
@@ -1245,11 +1296,6 @@
      "title": "Frontend Software Engineer, Senior",
      "location": "Norway (Oslo)",
      "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5037088101"
-    },
-    {
-     "title": "Sr Data Engineer - Value Support Engineering",
-     "location": "USA (Houston)",
-     "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/5036203101"
     }
    ],
    "delta_since_last": 0
@@ -1305,52 +1351,6 @@
      "url": "https://job-boards.greenhouse.io/lightningai/jobs/8208545003"
     }
    ],
-   "delta_since_last": -3
-  },
-  {
-   "name": "CERN",
-   "website": "",
-   "ats": "smartrecruiters",
-   "slug": "CERN",
-   "board_url": "https://jobs.smartrecruiters.com/CERN",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 62,
-   "eng_roles": 27,
-   "new_7d": 18,
-   "new_30d": 58,
-   "remote_roles": 0,
-   "sample_eng_roles": [
-    {
-     "title": "Senior Civil Engineering Project Manager (SCE-PPM-2026-239-LD)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000165053899"
-    },
-    {
-     "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164960189"
-    },
-    {
-     "title": "Mechanical Engineer in Cooling (EP-DT-DC-2026-270-GRAE)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164769231"
-    },
-    {
-     "title": "CMMS and Asset Management Engineer (TE-CRG-ML-2026-186-GRAP)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164559344"
-    },
-    {
-     "title": "CO2 Cooling Control System Engineer (EP-DT-DC-2026-268-GRAE)",
-     "location": "Geneva, GENEVA, Switzerland",
-     "url": "https://jobs.smartrecruiters.com/CERN/744000164255789"
-    }
-   ],
    "delta_since_last": 0
   },
   {
@@ -1402,62 +1402,6 @@
      "title": "Forward Deployed Engineer - ML (London)",
      "location": "London",
      "url": "https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6"
-    }
-   ],
-   "delta_since_last": 1
-  },
-  {
-   "name": "May Mobility",
-   "website": "http://maymobility.com",
-   "ats": "greenhouse",
-   "slug": "maymobility",
-   "board_url": "https://job-boards.greenhouse.io/maymobility",
-   "stage": "YC Summer 2017",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Automotive",
-   "hq": "Ann Arbor, MI, USA",
-   "notes": "via yc",
-   "funding_amount": "$50M",
-   "funding_date": "2019-12-04",
-   "funding_headline": "May Mobility raises $50M to develop autonomous shuttles",
-   "funding_round": "Series B",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "team_size": 260,
-   "funding_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBISGJjYVdjRmlKMl95dHJKNzZFRkJ1eWZuMUJJU0dkVy12Tl9JVVJ4R2tOTXdONEt2d2FhN1RJMkpkSnI0dVJMMnJXRUxwQTByNWJFSWY5bFluY3pUTUdFTVZRaUIwNE1McEtNVDZtaVB5bllHLUpV?oc=5",
-   "yc_batch": "Summer 2017",
-   "yc_stage": "Growth",
-   "open_roles": 34,
-   "eng_roles": 23,
-   "new_7d": 2,
-   "new_30d": 6,
-   "remote_roles": 16,
-   "sample_eng_roles": [
-    {
-     "title": "Lead ML Engineer - Mapping",
-     "location": "USA - Remote",
-     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8970665002"
-    },
-    {
-     "title": "Manager, Autonomy Engineering",
-     "location": "Ann Arbor, MI - Remote",
-     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8932570002"
-    },
-    {
-     "title": "Autonomy Controls Engineer",
-     "location": "Ann Arbor, MI - Hybrid",
-     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8919889002"
-    },
-    {
-     "title": "Advanced Engineering Manager",
-     "location": "Ann Arbor, MI - Hybrid",
-     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8941018002"
-    },
-    {
-     "title": "Autonomy Applications Engineer",
-     "location": "Japan - Hybrid",
-     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8922412002"
     }
    ],
    "delta_since_last": 0
@@ -1513,7 +1457,7 @@
      "url": "https://jobs.ashbyhq.com/replit/2b296184-4ef9-4587-98ec-cd20f39e003e"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "fal",
@@ -1534,10 +1478,10 @@
    "funding_round_est": false,
    "funding_round_text": "Series F",
    "funding_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJUTd4bjVyNmhYRWNyamNTSXN2Uy1fOVFyenk4aXFqTllpWnM5TTdRbkFTTmhPRFEtUUZfTG1Lc2JjY1hSb3NYbEtsa1ZNWHR3UTRPWXcwLVhQWi1KMnA5dnZqRnp3VmZZQWktelA0bC00S3IzR1dybklKSXFzQQ?oc=5",
-   "open_roles": 52,
+   "open_roles": 53,
    "eng_roles": 22,
-   "new_7d": 3,
-   "new_30d": 14,
+   "new_7d": 5,
+   "new_30d": 15,
    "remote_roles": 6,
    "sample_eng_roles": [
     {
@@ -1566,7 +1510,7 @@
      "url": "https://jobs.ashbyhq.com/fal-ai/c3442fcd-8679-41a3-ad16-b1e1883d916c"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 1
   },
   {
    "name": "Taktile",
@@ -1590,11 +1534,11 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkkzXzlWdHlmSXNwbGZFTGlyRlY3TTE2a0NTN25QeEkwLXR1SWJRN3RuSVVtTnVEVUpyelZxeDI2YW1IWmtoc3pCdEJsVWdqbElzR0RWV1RUdGlJSGlBX1RxbVhabnlaTVd3X2c3aGlzaTlGVHlnaUF4OENDRE40S0VfS0Y5YllLeG9ILXF0SDZiNmItRUctbTJqanZtNFA4Z1Rza1BjVkdQNkk?oc=5",
    "yc_batch": "Summer 2020",
    "yc_stage": "Early",
-   "open_roles": 41,
+   "open_roles": 45,
    "eng_roles": 22,
-   "new_7d": 3,
-   "new_30d": 12,
-   "remote_roles": 41,
+   "new_7d": 7,
+   "new_30d": 15,
+   "remote_roles": 45,
    "sample_eng_roles": [
     {
      "title": "Engineering Team Lead",
@@ -1622,7 +1566,109 @@
      "url": "https://jobs.ashbyhq.com/taktile/071b2936-1222-47e5-b050-400209ebd406"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 4
+  },
+  {
+   "name": "May Mobility",
+   "website": "http://maymobility.com",
+   "ats": "greenhouse",
+   "slug": "maymobility",
+   "board_url": "https://job-boards.greenhouse.io/maymobility",
+   "stage": "YC Summer 2017",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Automotive",
+   "hq": "Ann Arbor, MI, USA",
+   "notes": "via yc",
+   "funding_amount": "$50M",
+   "funding_date": "2019-12-04",
+   "funding_headline": "May Mobility raises $50M to develop autonomous shuttles",
+   "funding_round": "Series B",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "team_size": 260,
+   "funding_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBISGJjYVdjRmlKMl95dHJKNzZFRkJ1eWZuMUJJU0dkVy12Tl9JVVJ4R2tOTXdONEt2d2FhN1RJMkpkSnI0dVJMMnJXRUxwQTByNWJFSWY5bFluY3pUTUdFTVZRaUIwNE1McEtNVDZtaVB5bllHLUpV?oc=5",
+   "yc_batch": "Summer 2017",
+   "yc_stage": "Growth",
+   "open_roles": 32,
+   "eng_roles": 21,
+   "new_7d": 2,
+   "new_30d": 6,
+   "remote_roles": 14,
+   "sample_eng_roles": [
+    {
+     "title": "Lead ML Engineer - Mapping",
+     "location": "USA - Remote",
+     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8970665002"
+    },
+    {
+     "title": "Manager, Autonomy Engineering",
+     "location": "Ann Arbor, MI - Remote",
+     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8932570002"
+    },
+    {
+     "title": "Autonomy Controls Engineer",
+     "location": "Ann Arbor, MI - Hybrid",
+     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8919889002"
+    },
+    {
+     "title": "Advanced Engineering Manager",
+     "location": "Ann Arbor, MI - Hybrid",
+     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8941018002"
+    },
+    {
+     "title": "Autonomy Applications Engineer",
+     "location": "Japan - Hybrid",
+     "url": "https://job-boards.greenhouse.io/maymobility/jobs/8922412002"
+    }
+   ],
+   "delta_since_last": -2
+  },
+  {
+   "name": "Kraken Tech",
+   "website": "https://kraken.tech",
+   "ats": "ashby",
+   "slug": "krakentech",
+   "board_url": "https://jobs.ashbyhq.com/krakentech",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 71,
+   "eng_roles": 20,
+   "new_7d": 6,
+   "new_30d": 27,
+   "remote_roles": 71,
+   "sample_eng_roles": [
+    {
+     "title": "Senior Software Engineer",
+     "location": "Tokyo, Japan",
+     "url": "https://jobs.ashbyhq.com/krakentech/b3750864-725e-4304-b519-b41b343c016a"
+    },
+    {
+     "title": "Software Engineer (Engineer II/ Senior)",
+     "location": "Manchester, UK",
+     "url": "https://jobs.ashbyhq.com/krakentech/375acd5e-13f3-4532-83a8-6617acc116d9"
+    },
+    {
+     "title": "Senior Software Engineer - Comms",
+     "location": "London, UK",
+     "url": "https://jobs.ashbyhq.com/krakentech/e4006a74-a986-42a1-ab26-3ad7fe36d048"
+    },
+    {
+     "title": "Software Engineer II - Customer Entities",
+     "location": "London, UK",
+     "url": "https://jobs.ashbyhq.com/krakentech/f22fceb6-224d-4c53-aa3a-21109ab3adc0"
+    },
+    {
+     "title": "Forward Deployed Engineer (Client Solutions)",
+     "location": "New York",
+     "url": "https://jobs.ashbyhq.com/krakentech/7d4d0502-3f01-4aaf-b56d-917a67b96da4"
+    }
+   ],
+   "delta_since_last": 1
   },
   {
    "name": "Deepgram",
@@ -1646,11 +1692,11 @@
    "funding_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BUzUxM2tUb3FNRkNwZFlmZng0OTRldEMxZFQzYTBIZEpsVlJaSUpQNmtRR2lsbU9PRjhfWHhHVFdoU3pvemQ4b0IyUDd6MzdVRm10U2xXZW1ZUDc3Sk5FNVUyUVJ1YTlkV1RveXBJOTU?oc=5",
    "yc_batch": "Winter 2016",
    "yc_stage": "Growth",
-   "open_roles": 40,
-   "eng_roles": 20,
+   "open_roles": 39,
+   "eng_roles": 19,
    "new_7d": 4,
    "new_30d": 9,
-   "remote_roles": 35,
+   "remote_roles": 34,
    "sample_eng_roles": [
     {
      "title": "Senior Pre-Sales Solutions Engineer (Singapore)",
@@ -1678,53 +1724,7 @@
      "url": "https://jobs.ashbyhq.com/Deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41"
     }
    ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Kraken Tech",
-   "website": "https://kraken.tech",
-   "ats": "ashby",
-   "slug": "krakentech",
-   "board_url": "https://jobs.ashbyhq.com/krakentech",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 70,
-   "eng_roles": 19,
-   "new_7d": 4,
-   "new_30d": 26,
-   "remote_roles": 70,
-   "sample_eng_roles": [
-    {
-     "title": "Software Engineer (Engineer II/ Senior)",
-     "location": "Manchester, UK",
-     "url": "https://jobs.ashbyhq.com/krakentech/375acd5e-13f3-4532-83a8-6617acc116d9"
-    },
-    {
-     "title": "Senior Software Engineer - Comms",
-     "location": "London, UK",
-     "url": "https://jobs.ashbyhq.com/krakentech/e4006a74-a986-42a1-ab26-3ad7fe36d048"
-    },
-    {
-     "title": "Software Engineer II - Customer Entities",
-     "location": "London, UK",
-     "url": "https://jobs.ashbyhq.com/krakentech/f22fceb6-224d-4c53-aa3a-21109ab3adc0"
-    },
-    {
-     "title": "Forward Deployed Engineer (Client Solutions)",
-     "location": "New York",
-     "url": "https://jobs.ashbyhq.com/krakentech/7d4d0502-3f01-4aaf-b56d-917a67b96da4"
-    },
-    {
-     "title": "Client Deployed Engineer",
-     "location": "New York",
-     "url": "https://jobs.ashbyhq.com/krakentech/bf54c75c-652a-461a-ace5-adf6d4a79e83"
-    }
-   ],
-   "delta_since_last": 1
+   "delta_since_last": -1
   },
   {
    "name": "Robotics and AI Institute",
@@ -1794,7 +1794,7 @@
    "open_roles": 26,
    "eng_roles": 18,
    "new_7d": 2,
-   "new_30d": 8,
+   "new_30d": 7,
    "remote_roles": 13,
    "sample_eng_roles": [
     {
@@ -1900,11 +1900,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeXJtWVZvTHNCRnFpcjJjOG9kRmduUXJ3Z01RU1RZTWdwZWNYeHVKRVlXcmRIZ3NOR084LUxIeTFSOVNaVjdEUnhWcndrcG1VS1VuNU9UdWN5eVpDYkY3RTdjV21Ob0Vsck5zX1BNaEk0dUI3SUhqQTJiQ3BLYnU3U0FmZWxuRlhWRzc2cllxTi1mM0RIaVRtcTVMZmo2c0pvMW9LWFAySnFKSEtXemRDOVFvZFRJOWw2YjlZ?oc=5",
-   "open_roles": 47,
+   "open_roles": 52,
    "eng_roles": 16,
-   "new_7d": 1,
-   "new_30d": 12,
-   "remote_roles": 43,
+   "new_7d": 6,
+   "new_30d": 17,
+   "remote_roles": 48,
    "sample_eng_roles": [
     {
      "title": "Research, Motion Designer",
@@ -1932,7 +1932,7 @@
      "url": "https://jobs.ashbyhq.com/runway-ml/0c750d2f-f894-4c8d-8b47-f03ddbb794a6"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 5
   },
   {
    "name": "Seeq",
@@ -2112,12 +2112,17 @@
    "funding_round_est": false,
    "funding_round_text": "Series B",
    "funding_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRm5mMVVSQ2tZNVVSVERTMy1JMmowUnJNRnBhOXBUOVJJTnZLdXphZ0xDa1B1WkxhcE0tdW5UWlNwZWlQVUEzY2c2a2pONHE1WUI2cC1ucEd2aVBaRFNCdDFwYkxMeENaRGR6YjhwcE91enJEb0VibFQ2Sm5UV1pLbS1tMGwtZHRqN3JldGJMNTd4Ql9aaFE?oc=5",
-   "open_roles": 77,
+   "open_roles": 76,
    "eng_roles": 15,
-   "new_7d": 2,
-   "new_30d": 16,
+   "new_7d": 3,
+   "new_30d": 17,
    "remote_roles": 13,
    "sample_eng_roles": [
+    {
+     "title": "Security & Compliance Engineer",
+     "location": "Stockholm",
+     "url": "https://jobs.ashbyhq.com/tandem-health/b5868258-70a9-4dd3-8d8f-eacc746b841d"
+    },
     {
      "title": "IT Engineer",
      "location": "Stockholm",
@@ -2137,70 +2142,9 @@
      "title": "Site Reliability Engineer",
      "location": "Stockholm",
      "url": "https://jobs.ashbyhq.com/tandem-health/e279b606-bc9e-40ba-bfe3-34ff8083519b"
-    },
-    {
-     "title": "Lead Site Reliability Engineer",
-     "location": "Stockholm",
-     "url": "https://jobs.ashbyhq.com/tandem-health/ffe77b2e-ef01-4a4e-a078-52e168999f52"
     }
    ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Fieldguide",
-   "website": "http://fieldguide.com",
-   "ats": "ashby",
-   "slug": "fieldguide",
-   "board_url": "https://jobs.ashbyhq.com/fieldguide",
-   "stage": "YC Summer 2020",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Productivity",
-   "hq": "San Francisco, CA, USA",
-   "notes": "via yc",
-   "funding_amount": "$75M",
-   "funding_date": "2026-06-20",
-   "funding_headline": "Fieldguide raises $75M at $700M valuation to automate audit work with AI",
-   "funding_round": "Series B",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "team_size": 200,
-   "funding_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1JKeVh4bGttTkxFRTNqUjBYREVlLUUwSHZyTmpJR0xjNGxuaFFaNU41Q1BVdjFEWnNSVTg5V1VzUHpIeWswWFQzRnNjMHNTVDZuSkdYNWp2dDRmZUdPeEFwUTUwQXEyTDZMWTlZTnp2TjU0XzNXMFpoVGlpUkJEQ3JCa0xaNWFaNGZjVDNQNlF4QUVaUEFYTXlwN1E4RnAyYjRmYmRtSQ?oc=5",
-   "yc_batch": "Summer 2020",
-   "yc_stage": "Growth",
-   "open_roles": 31,
-   "eng_roles": 15,
-   "new_7d": 2,
-   "new_30d": 14,
-   "remote_roles": 31,
-   "sample_eng_roles": [
-    {
-     "title": "Software Engineer, Quality & Automation",
-     "location": "San Francisco, CA or Remote (USA)",
-     "url": "https://jobs.ashbyhq.com/fieldguide/a6d776ef-a66f-47b8-bcaf-ecdee5cf8651"
-    },
-    {
-     "title": "Customer Success Engineer, Audit",
-     "location": "San Francisco, CA or Remote (USA)",
-     "url": "https://jobs.ashbyhq.com/fieldguide/1634ef4d-f073-4e41-a1cf-329df16abe0f"
-    },
-    {
-     "title": "Principal/Staff Product Manager, Platform",
-     "location": "San Francisco, CA or Remote (USA)",
-     "url": "https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea"
-    },
-    {
-     "title": "Senior Software Engineer, Production Support",
-     "location": "Remote (USA)",
-     "url": "https://jobs.ashbyhq.com/fieldguide/eb8b637c-d9cd-4b98-99e4-ea5113701473"
-    },
-    {
-     "title": "Senior Engineering Manager, Platform",
-     "location": "San Francisco, CA or Remote (USA)",
-     "url": "https://jobs.ashbyhq.com/fieldguide/172e66cc-5b2e-48b8-bace-9b9cfeb722ed"
-    }
-   ],
-   "delta_since_last": 1
+   "delta_since_last": -1
   },
   {
    "name": "AfterQuery",
@@ -2364,57 +2308,57 @@
    "delta_since_last": 0
   },
   {
-   "name": "Gecko Robotics",
-   "website": "https://www.geckorobotics.com",
+   "name": "Fieldguide",
+   "website": "http://fieldguide.com",
    "ats": "ashby",
-   "slug": "gecko-robotics",
-   "board_url": "https://jobs.ashbyhq.com/gecko-robotics",
-   "stage": "YC Winter 2016",
+   "slug": "fieldguide",
+   "board_url": "https://jobs.ashbyhq.com/fieldguide",
+   "stage": "YC Summer 2020",
    "last_raise": "",
    "last_raise_date": "",
-   "sector": "Manufacturing and Robotics",
-   "hq": "Pittsburgh, PA, USA",
+   "sector": "Productivity",
+   "hq": "San Francisco, CA, USA",
    "notes": "via yc",
-   "funding_amount": "$125M",
-   "funding_date": "2025-06-13",
-   "funding_headline": "Gecko Robotics secures $125M Series D, reaches unicorn status with $1.25B valuation",
-   "funding_round": "Series C+",
-   "funding_round_est": false,
-   "funding_round_text": "Series D",
-   "team_size": 230,
-   "funding_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFMzYjA4blJtZUcwdGJrYzVZcG1TcDRSM091Z1Y3ZlNLVExCUzdURzF1VHV0RHVBaG9xWGI5bngxOWJOSElZNEx3TUdGcU5ZTEFSMF91YVE3aHIxVnUzQXNOY2phQWNqYnhuME1YQk55TEktR21TMk43SVBOdzk4WU9IX0VOSWVVVkVQT1NRLTlYdkRWUmc2NlV0WkRFSXZ1MEZrUTlsWWJMdEtwUDJCWm1HZUdsQTFvMUhFTThuMFBqeEdNaEoxV09SUmtHbGlGZFlTWnZn0gHqAUFVX3lxTE9fa3MtQXJWME1iV19OLTRqdi1idDZRWkMxbEh5RllBX2lsbEJCVlgza1FDR3FMUzRtOVk0LThqb3J3WWw5eTBkY1ZmczVqX1IwUnZMdVZ6QU42X2VJVmJRdWpoc1VYMkVicmMxWW9rOXZteGx5Y29BYUhhbnRwZTFkQ1hwZkVhV2UtU20yWnpxQXoyNGF0d3hGczJXTlZjU3pmSjdINmZ5NXRESHZ1OURIdlN3SG5TYXhiRzREb213YmNtbm5CNFhwRFU2LXpuSnlwRWdOWEZ6clFkMW4wWVF6Q1BSbDN4anA4Zw?oc=5",
-   "yc_batch": "Winter 2016",
+   "funding_amount": "$75M",
+   "funding_date": "2026-06-20",
+   "funding_headline": "Fieldguide raises $75M at $700M valuation to automate audit work with AI",
+   "funding_round": "Series B",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "team_size": 200,
+   "funding_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1JKeVh4bGttTkxFRTNqUjBYREVlLUUwSHZyTmpJR0xjNGxuaFFaNU41Q1BVdjFEWnNSVTg5V1VzUHpIeWswWFQzRnNjMHNTVDZuSkdYNWp2dDRmZUdPeEFwUTUwQXEyTDZMWTlZTnp2TjU0XzNXMFpoVGlpUkJEQ3JCa0xaNWFaNGZjVDNQNlF4QUVaUEFYTXlwN1E4RnAyYjRmYmRtSQ?oc=5",
+   "yc_batch": "Summer 2020",
    "yc_stage": "Growth",
-   "open_roles": 25,
+   "open_roles": 31,
    "eng_roles": 14,
-   "new_7d": 1,
-   "new_30d": 8,
-   "remote_roles": 0,
+   "new_7d": 2,
+   "new_30d": 12,
+   "remote_roles": 31,
    "sample_eng_roles": [
     {
-     "title": "Full Stack Software Engineer | Robotics",
-     "location": "Pittsburgh",
-     "url": "https://jobs.ashbyhq.com/gecko-robotics/e36468fe-2e54-4269-ad7e-c772fa9fa3a0"
+     "title": "Customer Success Engineer, Audit",
+     "location": "San Francisco, CA or Remote (USA)",
+     "url": "https://jobs.ashbyhq.com/fieldguide/1634ef4d-f073-4e41-a1cf-329df16abe0f"
     },
     {
-     "title": "Robotics Test Release Engineer",
-     "location": "Pittsburgh",
-     "url": "https://jobs.ashbyhq.com/gecko-robotics/caa400fb-c6bd-4d87-8a7d-b25fa49aa874"
+     "title": "Principal/Staff Product Manager, Platform",
+     "location": "San Francisco, CA or Remote (USA)",
+     "url": "https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea"
     },
     {
-     "title": "Software Engineer | Infrastructure",
-     "location": "New York City",
-     "url": "https://jobs.ashbyhq.com/gecko-robotics/4f0d1bca-72e2-4d51-81c1-b6a67a8fcad9"
+     "title": "Senior Software Engineer, Production Support",
+     "location": "Remote (USA)",
+     "url": "https://jobs.ashbyhq.com/fieldguide/eb8b637c-d9cd-4b98-99e4-ea5113701473"
     },
     {
-     "title": "Solutions Engineer | Power",
-     "location": "Pittsburgh; New York City",
-     "url": "https://jobs.ashbyhq.com/gecko-robotics/7bc54434-0c56-492e-8138-d6861dce933e"
+     "title": "Senior Engineering Manager, Platform",
+     "location": "San Francisco, CA or Remote (USA)",
+     "url": "https://jobs.ashbyhq.com/fieldguide/172e66cc-5b2e-48b8-bace-9b9cfeb722ed"
     },
     {
-     "title": "Product Strategist | Aeromechanical Engineering",
-     "location": "Pittsburgh; New York City",
-     "url": "https://jobs.ashbyhq.com/gecko-robotics/0d35e313-05c0-449f-9d02-bf164b91ea65"
+     "title": "Senior Software Security Engineer",
+     "location": "San Francisco, CA; Remote (USA)",
+     "url": "https://jobs.ashbyhq.com/fieldguide/e35c9fec-e35f-4147-ba9e-7fef8a75cea4"
     }
    ],
    "delta_since_last": 0
@@ -2541,7 +2485,7 @@
    "yc_stage": "Growth",
    "open_roles": 69,
    "eng_roles": 14,
-   "new_7d": 3,
+   "new_7d": 4,
    "new_30d": 14,
    "remote_roles": 18,
    "sample_eng_roles": [
@@ -2571,7 +2515,7 @@
      "url": "https://job-boards.greenhouse.io/podium81/jobs/8214820"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Prior Labs",
@@ -2673,6 +2617,62 @@
    "delta_since_last": 0
   },
   {
+   "name": "Gecko Robotics",
+   "website": "https://www.geckorobotics.com",
+   "ats": "ashby",
+   "slug": "gecko-robotics",
+   "board_url": "https://jobs.ashbyhq.com/gecko-robotics",
+   "stage": "YC Winter 2016",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Manufacturing and Robotics",
+   "hq": "Pittsburgh, PA, USA",
+   "notes": "via yc",
+   "funding_amount": "$125M",
+   "funding_date": "2025-06-13",
+   "funding_headline": "Gecko Robotics secures $125M Series D, reaches unicorn status with $1.25B valuation",
+   "funding_round": "Series C+",
+   "funding_round_est": false,
+   "funding_round_text": "Series D",
+   "team_size": 230,
+   "funding_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFMzYjA4blJtZUcwdGJrYzVZcG1TcDRSM091Z1Y3ZlNLVExCUzdURzF1VHV0RHVBaG9xWGI5bngxOWJOSElZNEx3TUdGcU5ZTEFSMF91YVE3aHIxVnUzQXNOY2phQWNqYnhuME1YQk55TEktR21TMk43SVBOdzk4WU9IX0VOSWVVVkVQT1NRLTlYdkRWUmc2NlV0WkRFSXZ1MEZrUTlsWWJMdEtwUDJCWm1HZUdsQTFvMUhFTThuMFBqeEdNaEoxV09SUmtHbGlGZFlTWnZn0gHqAUFVX3lxTE9fa3MtQXJWME1iV19OLTRqdi1idDZRWkMxbEh5RllBX2lsbEJCVlgza1FDR3FMUzRtOVk0LThqb3J3WWw5eTBkY1ZmczVqX1IwUnZMdVZ6QU42X2VJVmJRdWpoc1VYMkVicmMxWW9rOXZteGx5Y29BYUhhbnRwZTFkQ1hwZkVhV2UtU20yWnpxQXoyNGF0d3hGczJXTlZjU3pmSjdINmZ5NXRESHZ1OURIdlN3SG5TYXhiRzREb213YmNtbm5CNFhwRFU2LXpuSnlwRWdOWEZ6clFkMW4wWVF6Q1BSbDN4anA4Zw?oc=5",
+   "yc_batch": "Winter 2016",
+   "yc_stage": "Growth",
+   "open_roles": 24,
+   "eng_roles": 13,
+   "new_7d": 1,
+   "new_30d": 8,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Full Stack Software Engineer | Robotics",
+     "location": "Pittsburgh",
+     "url": "https://jobs.ashbyhq.com/gecko-robotics/e36468fe-2e54-4269-ad7e-c772fa9fa3a0"
+    },
+    {
+     "title": "Robotics Test Release Engineer",
+     "location": "Pittsburgh",
+     "url": "https://jobs.ashbyhq.com/gecko-robotics/caa400fb-c6bd-4d87-8a7d-b25fa49aa874"
+    },
+    {
+     "title": "Software Engineer | Infrastructure",
+     "location": "New York City",
+     "url": "https://jobs.ashbyhq.com/gecko-robotics/4f0d1bca-72e2-4d51-81c1-b6a67a8fcad9"
+    },
+    {
+     "title": "Solutions Engineer | Power",
+     "location": "Pittsburgh; New York City",
+     "url": "https://jobs.ashbyhq.com/gecko-robotics/7bc54434-0c56-492e-8138-d6861dce933e"
+    },
+    {
+     "title": "Product Strategist | Aeromechanical Engineering",
+     "location": "Pittsburgh; New York City",
+     "url": "https://jobs.ashbyhq.com/gecko-robotics/0d35e313-05c0-449f-9d02-bf164b91ea65"
+    }
+   ],
+   "delta_since_last": -1
+  },
+  {
    "name": "Giga",
    "website": "https://giga.ai/",
    "ats": "ashby",
@@ -2750,10 +2750,10 @@
    "funding_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVVBfMURTUjJQOVBLNHpiaVNDdDhIZW44RDAtdS1SNENibmZ6WXBLVmJuejh4dHpkRUJyc0x5NWtoZHFNTUhfVjVXVV9oWUVaR0lkZG9HMXlhdHp5ejljTnFBc0hsaXlTTEN0dGVnNXNZb1Q3N2VGMUsxdElOUUVId0l4S0QxY2lPUlZBdkxfaEpVazdOMXZUMHFENWJ0Z1NFem5tYlhINzZiSUMzWmV6NDl3eXNuODJUUzN5d0VjVlMwMkpwNHU4T3U5RS11bmliX2IyX0VSclRkWUw1?oc=5",
    "yc_batch": "Winter 2024",
    "yc_stage": "Growth",
-   "open_roles": 39,
+   "open_roles": 40,
    "eng_roles": 13,
-   "new_7d": 1,
-   "new_30d": 4,
+   "new_7d": 2,
+   "new_30d": 5,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -2782,7 +2782,62 @@
      "url": "https://jobs.ashbyhq.com/reducto/1a0a37f5-acdc-4ad5-8d17-aaf29456c3df"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
+  },
+  {
+   "name": "Emergent AI",
+   "website": "",
+   "ats": "greenhouse",
+   "slug": "emergentlabsinc",
+   "board_url": "https://job-boards.greenhouse.io/emergentlabsinc",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "$130M",
+   "funding_date": "2026-07-16",
+   "funding_headline": "Emergent raises $130 million in Series C funding round led by Creaegis",
+   "funding_round": "Series C+",
+   "funding_round_est": false,
+   "funding_round_text": "Series C",
+   "funding_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQW4zN1UxbWgwcTJ6WEljdnpUVDgxaTNRUlkyazVCdDVzWFplZEd4VnNDSHpCeG9FV0h0VnZNelFuUHdpSG9uTnRpeEhpdTBTcmZrZlRlZ2FKMXNmNnYzOW1rVExEc1NoYm03WHRCV2xuQUZXQTJJN0Z1bHNyajhUN2hPZHU3TnVJMU1ObVVtaU1qanRHY0NTRV9pbV9kMDIxVkNYbExOblR3RDFENHdVVnBISEZqcUViMEZCOTlHaXl2bm1xdkNmaW1R?oc=5",
+   "yc_batch": "Summer 2024",
+   "yc_stage": "Growth",
+   "open_roles": 27,
+   "eng_roles": 11,
+   "new_7d": 0,
+   "new_30d": 3,
+   "remote_roles": 1,
+   "sample_eng_roles": [
+    {
+     "title": "Software Development Engineer in Test (SDET)",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4457197009"
+    },
+    {
+     "title": "Senior GRC Engineer",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4429196009"
+    },
+    {
+     "title": "Senior Software  Engineer - Application Security",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4410842009"
+    },
+    {
+     "title": "Staff Engineer - Security",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4403175009"
+    },
+    {
+     "title": "Software Engineering Intern",
+     "location": "San Francisco",
+     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4323651009"
+    }
+   ],
+   "delta_since_last": 1
   },
   {
    "name": "Scribd",
@@ -2838,59 +2893,60 @@
    "delta_since_last": 0
   },
   {
-   "name": "Emergent AI",
-   "website": "",
-   "ats": "greenhouse",
-   "slug": "emergentlabsinc",
-   "board_url": "https://job-boards.greenhouse.io/emergentlabsinc",
-   "stage": "",
+   "name": "Ambient.ai",
+   "website": "https://ambient.ai",
+   "ats": "ashby",
+   "slug": "ambient.ai",
+   "board_url": "https://jobs.ashbyhq.com/ambient.ai",
+   "stage": "YC Winter 2017",
    "last_raise": "",
    "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "$130M",
-   "funding_date": "2026-07-16",
-   "funding_headline": "Emergent raises $130 million in Series C funding round led by Creaegis",
-   "funding_round": "Series C+",
-   "funding_round_est": false,
-   "funding_round_text": "Series C",
-   "funding_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQW4zN1UxbWgwcTJ6WEljdnpUVDgxaTNRUlkyazVCdDVzWFplZEd4VnNDSHpCeG9FV0h0VnZNelFuUHdpSG9uTnRpeEhpdTBTcmZrZlRlZ2FKMXNmNnYzOW1rVExEc1NoYm03WHRCV2xuQUZXQTJJN0Z1bHNyajhUN2hPZHU3TnVJMU1ObVVtaU1qanRHY0NTRV9pbV9kMDIxVkNYbExOblR3RDFENHdVVnBISEZqcUViMEZCOTlHaXl2bm1xdkNmaW1R?oc=5",
-   "yc_batch": "Summer 2024",
+   "sector": "Security",
+   "hq": "San Francisco, CA, USA",
+   "notes": "via yc",
+   "funding_amount": "$20M",
+   "funding_date": "2023-10-30",
+   "funding_headline": "Ambient.ai Raises $20M Strategic Growth Investment from Allegion Ventures",
+   "funding_round": "Series A",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "team_size": 150,
+   "funding_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEN0UXFwR2xMZm5CSkMyTmw4R0JLaGtReUN1S3VwR0FhRjNIQk1ZVEh6eTBxMGxiUExJRTlXMjZzN25IS2U3OTlYN1kxbGhxcTBLWGRYNHUtVWtQUTR2N2NKTi0yWEprZUNZNTdaTGtDNW1xWnFYUjdseFBLbnZXQnZMZUdXeWdOQjJubi1FdE9tbGktT2hlTnMzOGVXbGhydzBKbzFIVVVfTTFpZ3hkQlZmcDQ3MHRVZk1YV29KOW1ORzVLOVE?oc=5",
+   "yc_batch": "Winter 2017",
    "yc_stage": "Growth",
-   "open_roles": 26,
+   "open_roles": 30,
    "eng_roles": 10,
-   "new_7d": 0,
-   "new_30d": 3,
-   "remote_roles": 1,
+   "new_7d": 5,
+   "new_30d": 10,
+   "remote_roles": 29,
    "sample_eng_roles": [
     {
-     "title": "Software Development Engineer in Test (SDET)",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4457197009"
+     "title": "Senior Software Engineer, AI Data Systems & Database Infrastructure",
+     "location": "Redwood City ",
+     "url": "https://jobs.ashbyhq.com/ambient.ai/72198761-177c-41d9-9190-fe883f605a68"
     },
     {
-     "title": "Senior GRC Engineer",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4429196009"
+     "title": "Senior Sales Engineer",
+     "location": "Austin; Houston; Dallas",
+     "url": "https://jobs.ashbyhq.com/ambient.ai/2e19c104-055c-494a-9068-6b6e9bfdb585"
     },
     {
-     "title": "Senior Software  Engineer - Application Security",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4410842009"
+     "title": "Engineering Manager, Ecosystems",
+     "location": "Redwood City ",
+     "url": "https://jobs.ashbyhq.com/ambient.ai/0e41df72-b6c6-43c5-9601-8bf48226acc1"
     },
     {
-     "title": "Staff Engineer - Security",
+     "title": "Senior Security Engineer",
      "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4403175009"
+     "url": "https://jobs.ashbyhq.com/ambient.ai/c496f4e2-3bef-4894-81ae-7d87304cfccc"
     },
     {
-     "title": "Software Engineering Intern",
-     "location": "San Francisco",
-     "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4323651009"
+     "title": "Software Engineer, AI Infrastructure - LVM Inference & Evaluation",
+     "location": "Redwood City ",
+     "url": "https://jobs.ashbyhq.com/ambient.ai/e56b113b-69a1-4d38-8b9c-eb3460b9447e"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 2
   },
   {
    "name": "AssemblyAI",
@@ -2946,7 +3002,7 @@
      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4755192005"
     }
    ],
-   "delta_since_last": -2
+   "delta_since_last": 0
   },
   {
    "name": "Outset",
@@ -2972,8 +3028,8 @@
    "yc_stage": "Growth",
    "open_roles": 35,
    "eng_roles": 10,
-   "new_7d": 4,
-   "new_30d": 6,
+   "new_7d": 5,
+   "new_30d": 7,
    "remote_roles": 33,
    "sample_eng_roles": [
     {
@@ -3002,7 +3058,7 @@
      "url": "https://jobs.ashbyhq.com/outset/18583f35-f1d5-41ad-9924-2bda6f5435ad"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Relling",
@@ -3099,6 +3155,52 @@
    "delta_since_last": 0
   },
   {
+   "name": "Oscilar.com",
+   "website": "https://oscilar.com",
+   "ats": "ashby",
+   "slug": "oscilar",
+   "board_url": "https://jobs.ashbyhq.com/oscilar",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 24,
+   "eng_roles": 9,
+   "new_7d": 3,
+   "new_30d": 9,
+   "remote_roles": 23,
+   "sample_eng_roles": [
+    {
+     "title": "Forward Deployed Engineer/SA",
+     "location": "Remote - UK",
+     "url": "https://jobs.ashbyhq.com/oscilar/fe6c4251-cba0-4185-a0e1-66cea6e38b61"
+    },
+    {
+     "title": "VP of Engineering",
+     "location": "Remote",
+     "url": "https://jobs.ashbyhq.com/oscilar/d1af00de-28e9-4dfd-9964-c6f694b78fda"
+    },
+    {
+     "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+     "location": "Remote",
+     "url": "https://jobs.ashbyhq.com/oscilar/5a3a39ea-161f-4efc-ada9-4556009e3363"
+    },
+    {
+     "title": "Sr./Staff Backend Engineer - Java (India)",
+     "location": "Remote - India",
+     "url": "https://jobs.ashbyhq.com/oscilar/391606dc-7a8d-49c1-8bef-37b8531c35fa"
+    },
+    {
+     "title": "Staff Software Engineer - Analytics & Data Architecture",
+     "location": "Remote; Remote - Canada",
+     "url": "https://jobs.ashbyhq.com/oscilar/50e77792-0ce3-4333-9dd6-604bb7da6d8f"
+    }
+   ],
+   "delta_since_last": 2
+  },
+  {
    "name": "Alembic",
    "website": "",
    "ats": "ashby",
@@ -3150,6 +3252,59 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "LiveEO",
+   "website": "",
+   "ats": "personio",
+   "slug": "liveeo-gmbh",
+   "board_url": "https://liveeo-gmbh.jobs.personio.de",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "€28M",
+   "funding_date": "2026-05-29",
+   "funding_headline": "LiveEO Raises €28M To Expand AI Infrastructure Monitoring",
+   "funding_round": "Series A",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyeDNCOExSclVYTXVUc1dzVUlmc0xzSlRhVm40ZmxHYmYzZ2J4QkFjV0lRQUxvb2dicUU0MW9qVGx6NUdmTkQ5aGwwRjhCVkp4VG1TYtIBVEFVX3lxTFAyeDNCOExSclVYTXVUc1dzVUlmc0xzSlRhVm40ZmxHYmYzZ2J4QkFjV0lRQUxvb2dicUU0MW9qVGx6NUdmTkQ5aGwwRjhCVkp4VG1TYg?oc=5",
+   "open_roles": 22,
+   "eng_roles": 9,
+   "new_7d": 2,
+   "new_30d": 4,
+   "remote_roles": 9,
+   "sample_eng_roles": [
+    {
+     "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
+     "location": "LiveEO GmbH Berlin Office (Hybrid)",
+     "url": "https://liveeo-gmbh.jobs.personio.de/job/2922586"
+    },
+    {
+     "title": "Engineering Manager for Government Solutions (f/m/x)",
+     "location": "LiveEO GmbH Berlin Office (Hybrid)",
+     "url": "https://liveeo-gmbh.jobs.personio.de/job/2921469"
+    },
+    {
+     "title": "Geospatial Software Engineer (f/m/x)",
+     "location": "LiveEO GmbH Berlin Office (Hybrid)",
+     "url": "https://liveeo-gmbh.jobs.personio.de/job/2864893"
+    },
+    {
+     "title": "Solutions Engineer (f/m/x), Government Program",
+     "location": "LiveEO GmbH Berlin Office (Hybrid); LiveEO GmbH Germany (Remote)",
+     "url": "https://liveeo-gmbh.jobs.personio.de/job/2849381"
+    },
+    {
+     "title": "Sales Engineer (f/m/x) - Infrastructure",
+     "location": "LiveEO Inc. USA (Remote)",
+     "url": "https://liveeo-gmbh.jobs.personio.de/job/2845053"
+    }
+   ],
+   "delta_since_last": 1
   },
   {
    "name": "Prompt Health",
@@ -3212,11 +3367,11 @@
    "team_size": 40,
    "yc_batch": "Winter 2017",
    "yc_stage": "Growth",
-   "open_roles": 32,
+   "open_roles": 31,
    "eng_roles": 9,
    "new_7d": 1,
    "new_30d": 7,
-   "remote_roles": 25,
+   "remote_roles": 24,
    "sample_eng_roles": [
     {
      "title": "Security Engineer",
@@ -3244,63 +3399,7 @@
      "url": "https://jobs.ashbyhq.com/speak/607e0571-9459-487c-8c9d-03248993aae8"
     }
    ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Ambient.ai",
-   "website": "https://ambient.ai",
-   "ats": "ashby",
-   "slug": "ambient.ai",
-   "board_url": "https://jobs.ashbyhq.com/ambient.ai",
-   "stage": "YC Winter 2017",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Security",
-   "hq": "San Francisco, CA, USA",
-   "notes": "via yc",
-   "funding_amount": "$20M",
-   "funding_date": "2023-10-30",
-   "funding_headline": "Ambient.ai Raises $20M Strategic Growth Investment from Allegion Ventures",
-   "funding_round": "Series A",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "team_size": 150,
-   "funding_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEN0UXFwR2xMZm5CSkMyTmw4R0JLaGtReUN1S3VwR0FhRjNIQk1ZVEh6eTBxMGxiUExJRTlXMjZzN25IS2U3OTlYN1kxbGhxcTBLWGRYNHUtVWtQUTR2N2NKTi0yWEprZUNZNTdaTGtDNW1xWnFYUjdseFBLbnZXQnZMZUdXeWdOQjJubi1FdE9tbGktT2hlTnMzOGVXbGhydzBKbzFIVVVfTTFpZ3hkQlZmcDQ3MHRVZk1YV29KOW1ORzVLOVE?oc=5",
-   "yc_batch": "Winter 2017",
-   "yc_stage": "Growth",
-   "open_roles": 28,
-   "eng_roles": 9,
-   "new_7d": 2,
-   "new_30d": 7,
-   "remote_roles": 27,
-   "sample_eng_roles": [
-    {
-     "title": "Engineering Manager, Ecosystems",
-     "location": "Redwood City ",
-     "url": "https://jobs.ashbyhq.com/ambient.ai/0e41df72-b6c6-43c5-9601-8bf48226acc1"
-    },
-    {
-     "title": "Senior Sales Engineer",
-     "location": "Texas; Houston; Dallas; Austin",
-     "url": "https://jobs.ashbyhq.com/ambient.ai/2e19c104-055c-494a-9068-6b6e9bfdb585"
-    },
-    {
-     "title": "Senior Security Engineer",
-     "location": "Bengaluru",
-     "url": "https://jobs.ashbyhq.com/ambient.ai/c496f4e2-3bef-4894-81ae-7d87304cfccc"
-    },
-    {
-     "title": "Software Engineer, AI Infrastructure - LVM Inference & Evaluation",
-     "location": "Redwood City ",
-     "url": "https://jobs.ashbyhq.com/ambient.ai/e56b113b-69a1-4d38-8b9c-eb3460b9447e"
-    },
-    {
-     "title": "Senior Sales Engineer",
-     "location": "New York City",
-     "url": "https://jobs.ashbyhq.com/ambient.ai/0a43c6a3-8f88-47a3-b45b-6d5b04430fe6"
-    }
-   ],
-   "delta_since_last": 2
+   "delta_since_last": -1
   },
   {
    "name": "Skyways",
@@ -3538,7 +3637,7 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUV9fRWhscW9KTDU3QVZCVHdoS3VlY0J6Yk9xSDJkQjMyQ04zRWJTN1N2VmQ1dU5MRll5bkhrLTRMSHpUdGhFNFRQamdIcDRjRWN5cWF0TmpkNkt2TmlsWGg3aFdfMjZyT2lpN1ZrNDczX3h4NnpiRlo2RXMwaktTUzBwdG9reGtBRUxsWmNyT0toaXBBbHYzNGsyaFNQWVFuTEtIM2UwWVhKNFZ1OGJjYkkzRzAwNDN1YWwwektDVHY?oc=5",
-   "open_roles": 20,
+   "open_roles": 19,
    "eng_roles": 8,
    "new_7d": 0,
    "new_30d": 6,
@@ -3570,7 +3669,7 @@
      "url": "https://jobs.ashbyhq.com/typesafe-ai/fcbd97b0-f5f7-44d2-8f5f-30389fa80f12"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Krea",
@@ -3672,52 +3771,6 @@
    "delta_since_last": 0
   },
   {
-   "name": "Oscilar.com",
-   "website": "https://oscilar.com",
-   "ats": "ashby",
-   "slug": "oscilar",
-   "board_url": "https://jobs.ashbyhq.com/oscilar",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 22,
-   "eng_roles": 8,
-   "new_7d": 1,
-   "new_30d": 7,
-   "remote_roles": 22,
-   "sample_eng_roles": [
-    {
-     "title": "VP of Engineering",
-     "location": "Remote",
-     "url": "https://jobs.ashbyhq.com/oscilar/d1af00de-28e9-4dfd-9964-c6f694b78fda"
-    },
-    {
-     "title": "Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
-     "location": "Remote",
-     "url": "https://jobs.ashbyhq.com/oscilar/5a3a39ea-161f-4efc-ada9-4556009e3363"
-    },
-    {
-     "title": "Sr./Staff Backend Engineer - Java (India)",
-     "location": "Remote - India",
-     "url": "https://jobs.ashbyhq.com/oscilar/391606dc-7a8d-49c1-8bef-37b8531c35fa"
-    },
-    {
-     "title": "Staff Software Engineer - Analytics & Data Architecture",
-     "location": "Remote; Remote - Canada",
-     "url": "https://jobs.ashbyhq.com/oscilar/50e77792-0ce3-4333-9dd6-604bb7da6d8f"
-    },
-    {
-     "title": "Staff Data Scientist",
-     "location": "Remote; Remote - Canada",
-     "url": "https://jobs.ashbyhq.com/oscilar/a83cfe5b-5a34-4aa7-9e4d-52ca6428efc6"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
    "name": "xdof",
    "website": "",
    "ats": "ashby",
@@ -3738,10 +3791,25 @@
    "funding_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWkJtQ2tMalRaT1l2Z1YxRTMyLTl0TkY1Q01PcnhqalcwMlh5VEFsN2hwVmI0S1Nzd2Fyc2FiLWdELWY2MElnZEZoU1c1V09CMVUteUNsS0dXZndiOXBHY1daUUk3RUhmR3R5c05vZzZYdEZYeWo4RG9jaG5MRXBiWGx1OTRpanpneTZFTGZ6ZEVoR05BaE4tM2w1TWZQdw?oc=5",
    "open_roles": 31,
    "eng_roles": 8,
-   "new_7d": 3,
-   "new_30d": 9,
-   "remote_roles": 15,
+   "new_7d": 13,
+   "new_30d": 18,
+   "remote_roles": 4,
    "sample_eng_roles": [
+    {
+     "title": "Member of Technical Staff, Robotics Infrastructure",
+     "location": "San Mateo On-site",
+     "url": "https://jobs.ashbyhq.com/XDOF/172822f8-ad37-49f4-93b3-59eb5dfb45d9"
+    },
+    {
+     "title": "Member of Technical Staff, Humanoid Engineer",
+     "location": "San Mateo On-site",
+     "url": "https://jobs.ashbyhq.com/XDOF/313b9f27-74c1-4c71-844f-4dadecdc6082"
+    },
+    {
+     "title": "Member of Technical Staff, Vision / Language Engineer",
+     "location": "San Mateo On-site",
+     "url": "https://jobs.ashbyhq.com/XDOF/1e7de4e3-094f-4267-876d-2ccb8b2246eb"
+    },
     {
      "title": "Member of Technical Staff, Vision/Language Research",
      "location": "San Mateo On-site",
@@ -3751,21 +3819,6 @@
      "title": "Developer Relations Lead",
      "location": "San Mateo Hybrid",
      "url": "https://jobs.ashbyhq.com/XDOF/8b21c3e5-7261-4eb6-af7a-0e2eb1577e8e"
-    },
-    {
-     "title": "Member of Technical Staff, Robotics Infrastructure",
-     "location": "San Mateo Hybrid",
-     "url": "https://jobs.ashbyhq.com/XDOF/172822f8-ad37-49f4-93b3-59eb5dfb45d9"
-    },
-    {
-     "title": "Software Engineer",
-     "location": "Jakarta Onsite",
-     "url": "https://jobs.ashbyhq.com/XDOF/25db5cd8-097e-488c-9f4d-7ffb8ded0373"
-    },
-    {
-     "title": "Member of Technical Staff, Research Engineer",
-     "location": "San Mateo On-site",
-     "url": "https://jobs.ashbyhq.com/XDOF/f27d8816-ef56-404d-ab1a-2dfabce73936"
     }
    ],
    "delta_since_last": 0
@@ -3929,7 +3982,7 @@
      "url": "https://jobs.ashbyhq.com/retell-ai/b408ee8c-69af-4be3-a4a3-12ed5766fe1f"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Blissway",
@@ -4070,7 +4123,7 @@
      "url": "https://jobs.ashbyhq.com/somana.tech/d3b88c4f-83cb-48b1-a9fd-4dbb5bd60a97"
     }
    ],
-   "delta_since_last": null
+   "delta_since_last": 0
   },
   {
    "name": "Kepler",
@@ -4126,6 +4179,59 @@
    "delta_since_last": 0
   },
   {
+   "name": "Akur8",
+   "website": "",
+   "ats": "ashby",
+   "slug": "akur8",
+   "board_url": "https://jobs.ashbyhq.com/akur8",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "$120M",
+   "funding_date": "2024-09-16",
+   "funding_headline": "Akur8 raises $120m to fuel its next-gen actuarial platform growth",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUppZWFfaTdKVGtTdWlpWlZiYVJhV2tScXdzNlZKTldNMm9XWVNOV0Z0ZVhPTEliVjV2RVU5WkFfdlhrUGpqbFdNcHVDODY2b3V1akd0WGQ5NmNPdGhSZ2VIT2xDaXNKQm81WktPOVJOaVRyWm5HRTBsSnIxVHd2c2pWSXI4ZlBJODFsUTZuSEI1OVA4Q0RKdmZ3?oc=5",
+   "open_roles": 14,
+   "eng_roles": 7,
+   "new_7d": 3,
+   "new_30d": 7,
+   "remote_roles": 13,
+   "sample_eng_roles": [
+    {
+     "title": "Actuarial Data Scientist (Portuguese markets)",
+     "location": "Paris",
+     "url": "https://jobs.ashbyhq.com/akur8/b6cba18e-8180-4e6d-b924-4756085bd9de"
+    },
+    {
+     "title": "Actuarial Data Scientist (Portuguese markets)",
+     "location": "Madrid",
+     "url": "https://jobs.ashbyhq.com/akur8/44d47ea3-7006-49c2-9b9a-dcaf9921595f"
+    },
+    {
+     "title": "Actuarial Data Scientist (Spanish markets)",
+     "location": "Madrid",
+     "url": "https://jobs.ashbyhq.com/akur8/a6de394f-c1d2-4e17-bfc4-4b7fa24466ab"
+    },
+    {
+     "title": "Senior Solution Architect",
+     "location": "Mexico City",
+     "url": "https://jobs.ashbyhq.com/akur8/479379bc-3f43-4825-94db-7df8fd68cde5"
+    },
+    {
+     "title": "Product Engineer",
+     "location": "Paris",
+     "url": "https://jobs.ashbyhq.com/akur8/bd289e12-03cd-4fc2-96ec-698adc490b3a"
+    }
+   ],
+   "delta_since_last": 3
+  },
+  {
    "name": "Mubit",
    "website": "https://mubit.ai",
    "ats": "ashby",
@@ -4167,59 +4273,6 @@
      "title": "Research Intern",
      "location": "San Francisco",
      "url": "https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5"
-    }
-   ],
-   "delta_since_last": 1
-  },
-  {
-   "name": "LiveEO",
-   "website": "",
-   "ats": "personio",
-   "slug": "liveeo-gmbh",
-   "board_url": "https://liveeo-gmbh.jobs.personio.de",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "€28M",
-   "funding_date": "2026-05-29",
-   "funding_headline": "LiveEO Raises €28M To Expand AI Infrastructure Monitoring",
-   "funding_round": "Series A",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyeDNCOExSclVYTXVUc1dzVUlmc0xzSlRhVm40ZmxHYmYzZ2J4QkFjV0lRQUxvb2dicUU0MW9qVGx6NUdmTkQ5aGwwRjhCVkp4VG1TYtIBVEFVX3lxTFAyeDNCOExSclVYTXVUc1dzVUlmc0xzSlRhVm40ZmxHYmYzZ2J4QkFjV0lRQUxvb2dicUU0MW9qVGx6NUdmTkQ5aGwwRjhCVkp4VG1TYg?oc=5",
-   "open_roles": 21,
-   "eng_roles": 7,
-   "new_7d": 0,
-   "new_30d": 2,
-   "remote_roles": 9,
-   "sample_eng_roles": [
-    {
-     "title": "Geospatial Software Engineer (f/m/x)",
-     "location": "LiveEO GmbH Berlin Office (Hybrid)",
-     "url": "https://liveeo-gmbh.jobs.personio.de/job/2864893"
-    },
-    {
-     "title": "Solutions Engineer (f/m/x), Government Program",
-     "location": "LiveEO GmbH Berlin Office (Hybrid); LiveEO GmbH Germany (Remote)",
-     "url": "https://liveeo-gmbh.jobs.personio.de/job/2849381"
-    },
-    {
-     "title": "Sales Engineer (f/m/x) - Infrastructure",
-     "location": "LiveEO Inc. USA (Remote)",
-     "url": "https://liveeo-gmbh.jobs.personio.de/job/2845053"
-    },
-    {
-     "title": "Senior DevOps / Platform Engineer - Secure Infrastructure (f/m/d)",
-     "location": "LiveEO GmbH Berlin Office (Hybrid)",
-     "url": "https://liveeo-gmbh.jobs.personio.de/job/2844874"
-    },
-    {
-     "title": "DevOps Engineer (f/m/x)",
-     "location": "LiveEO GmbH Berlin Office (Hybrid)",
-     "url": "https://liveeo-gmbh.jobs.personio.de/job/2844209"
     }
    ],
    "delta_since_last": 0
@@ -4278,55 +4331,6 @@
    "delta_since_last": 0
   },
   {
-   "name": "Langdock",
-   "website": "https://langdock.com",
-   "ats": "ashby",
-   "slug": "langdock",
-   "board_url": "https://jobs.ashbyhq.com/langdock",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "team_size": 65,
-   "yc_batch": "Summer 2023",
-   "yc_stage": "Early",
-   "open_roles": 12,
-   "eng_roles": 7,
-   "new_7d": 0,
-   "new_30d": 3,
-   "remote_roles": 1,
-   "sample_eng_roles": [
-    {
-     "title": "(Senior) Security Engineer - m/f/d",
-     "location": "Berlin",
-     "url": "https://jobs.ashbyhq.com/langdock/8662e63f-63fe-47f1-92c3-a402d3d24486"
-    },
-    {
-     "title": "Forward Deployed Engineer - m/f/d",
-     "location": "Berlin",
-     "url": "https://jobs.ashbyhq.com/langdock/e27922a1-5484-410e-ada9-1d4f744b4ad6"
-    },
-    {
-     "title": "(Senior) Platform Engineer - m/f/d",
-     "location": "Berlin",
-     "url": "https://jobs.ashbyhq.com/langdock/e92df507-d2cc-4cfa-8a3e-ce59b767771e"
-    },
-    {
-     "title": "Senior Systems Software Engineer (Linux & HPC) - m/f/d",
-     "location": "Berlin",
-     "url": "https://jobs.ashbyhq.com/langdock/a9b93572-71a1-469f-8d91-f1eaf218658c"
-    },
-    {
-     "title": "Forward Deployed Infrastructure Engineer - m/f/d",
-     "location": "Berlin",
-     "url": "https://jobs.ashbyhq.com/langdock/d57ef155-c7a4-489e-b3e6-e30e418fd553"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
    "name": "Mashgin",
    "website": "http://mashgin.com",
    "ats": "lever",
@@ -4351,7 +4355,7 @@
    "open_roles": 9,
    "eng_roles": 7,
    "new_7d": 0,
-   "new_30d": 3,
+   "new_30d": 2,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -4587,7 +4591,7 @@
      "url": "https://jobs.ashbyhq.com/bland/2e815d0d-8e7a-43cc-8853-c1b029aeb499"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Mach9",
@@ -4664,7 +4668,7 @@
    "funding_round_est": false,
    "funding_round_text": "Series B",
    "funding_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONnJ3eVp6MlQ5c1cyeVhPTm9uQmJUUE53aWlyYTlUVnV5eWppT3Q4RmNLVjB6dDl2THdVUmpfbDNKY3ZMWTZ6LWNLNWdodk9GU095NnN0MHFieVl4NDAtQTlwT2ZWb3ljamZpZlVsaUlBeEd2MEM2RUVJSU1WNEc4NmlESjR0b3ZLNWdZSGczX1h4c2xqOGNxNlNmM1RmVHZ4M1VLam1wZUtsejliOFVNdl9naFR2aGQ1cjJvOUlic0ZFX2tQVVpmTDZYSGlGMjhiVzNqc3l2aWY5WVRjcV9J?oc=5",
-   "open_roles": 38,
+   "open_roles": 37,
    "eng_roles": 6,
    "new_7d": 1,
    "new_30d": 8,
@@ -4696,7 +4700,7 @@
      "url": "https://jobs.ashbyhq.com/coram-ai/4689a957-bf88-4eea-9b32-004025bf4544"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Cosuno",
@@ -4717,11 +4721,11 @@
    "funding_round_est": false,
    "funding_round_text": "Series B",
    "funding_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM21YNXFrdEtlYjRoOTh4XzVvTUhnMG5NWUJXTkhHSXNZSVgyUDgzUEVhRHFwaDh2OE5XbnllTFM1ZzhBM0cyeUJRT2djMkFYVWJ3RTd4bjdqMWRpaHNIZDNMZEpkUlFuelpMbGZ5eEtjdzZHVVBrdVBwQVR6U0J4VGJTSnhmNDkxUGtudzVvaVlLVFRkbHdBOFBfRUtyaHhSZzVwSng1UTBETjBkazln?oc=5",
-   "open_roles": 28,
+   "open_roles": 29,
    "eng_roles": 6,
-   "new_7d": 3,
-   "new_30d": 10,
-   "remote_roles": 27,
+   "new_7d": 4,
+   "new_30d": 11,
+   "remote_roles": 28,
    "sample_eng_roles": [
     {
      "title": "GTM & Growth Engineer",
@@ -4766,10 +4770,10 @@
    "team_size": 34,
    "yc_batch": "Winter 2022",
    "yc_stage": "Growth",
-   "open_roles": 17,
+   "open_roles": 18,
    "eng_roles": 6,
-   "new_7d": 0,
-   "new_30d": 6,
+   "new_7d": 1,
+   "new_30d": 7,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -4798,7 +4802,7 @@
      "url": "https://jobs.ashbyhq.com/sieve/f35923e9-5770-4123-a6a9-c0ba5af66657"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Sphere",
@@ -4878,9 +4882,9 @@
    "funding_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU09xak9iMmtfc2Y5LU5id0ZvR05LU2VBME9wN2w4amVicU9zbndWT2ptc253MDVaYzlRNjU5dHpvS3JDNG15bjdweWNOY2dGR2pCdHc5YlJvbmlPNnI3QWxDeWpXUnZ3WGlvMHFBZjVrOGxzRXR3dlZET2pyTk04OGotaHdmVVIyUllEdjdGT3hpUQ?oc=5",
    "yc_batch": "Summer 2023",
    "yc_stage": "Growth",
-   "open_roles": 45,
+   "open_roles": 42,
    "eng_roles": 6,
-   "new_7d": 0,
+   "new_7d": 1,
    "new_30d": 2,
    "remote_roles": 2,
    "sample_eng_roles": [
@@ -4910,7 +4914,7 @@
      "url": "https://jobs.ashbyhq.com/campfire/d7f80e1c-e92a-49df-8ac8-4be6179e5387"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -3
   },
   {
    "name": "Raindrop",
@@ -5088,11 +5092,11 @@
    "team_size": 10,
    "yc_batch": "Summer 2025",
    "yc_stage": "Early",
-   "open_roles": 20,
+   "open_roles": 23,
    "eng_roles": 6,
-   "new_7d": 1,
-   "new_30d": 13,
-   "remote_roles": 19,
+   "new_7d": 4,
+   "new_30d": 16,
+   "remote_roles": 22,
    "sample_eng_roles": [
     {
      "title": "Product Lead, Brand Platform",
@@ -5120,7 +5124,7 @@
      "url": "https://jobs.ashbyhq.com/reacher/e4d436eb-dd77-44d0-9586-44d48ad84aea"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 3
   },
   {
    "name": "Auctor",
@@ -5288,52 +5292,6 @@
    "delta_since_last": 0
   },
   {
-   "name": "AIRMO",
-   "website": "https://www.airmo.io",
-   "ats": "personio",
-   "slug": "airmo",
-   "board_url": "https://airmo.jobs.personio.de",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 8,
-   "eng_roles": 5,
-   "new_7d": 0,
-   "new_30d": 1,
-   "remote_roles": 1,
-   "sample_eng_roles": [
-    {
-     "title": "Lead Optical Engineer – Space Spectrometers",
-     "location": "Berlin; München",
-     "url": "https://airmo.jobs.personio.de/job/2896824"
-    },
-    {
-     "title": "Senior Structural & Thermal Engineer",
-     "location": "Berlin",
-     "url": "https://airmo.jobs.personio.de/job/2830838"
-    },
-    {
-     "title": "Junior Mechanical Engineer",
-     "location": "Berlin",
-     "url": "https://airmo.jobs.personio.de/job/2710683"
-    },
-    {
-     "title": "Senior Embedded Systems Engineer",
-     "location": "Berlin; München",
-     "url": "https://airmo.jobs.personio.de/job/2687728"
-    },
-    {
-     "title": "Space Optical Systems Engineer",
-     "location": "Berlin; München",
-     "url": "https://airmo.jobs.personio.de/job/2687726"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
    "name": "Meticulous AI",
    "website": "",
    "ats": "ashby",
@@ -5436,6 +5394,55 @@
    "delta_since_last": 0
   },
   {
+   "name": "Langdock",
+   "website": "https://langdock.com",
+   "ats": "ashby",
+   "slug": "langdock",
+   "board_url": "https://jobs.ashbyhq.com/langdock",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "team_size": 65,
+   "yc_batch": "Summer 2023",
+   "yc_stage": "Early",
+   "open_roles": 5,
+   "eng_roles": 5,
+   "new_7d": 0,
+   "new_30d": 1,
+   "remote_roles": 1,
+   "sample_eng_roles": [
+    {
+     "title": "(Senior) Security Engineer - m/f/d",
+     "location": "Berlin",
+     "url": "https://jobs.ashbyhq.com/langdock/8662e63f-63fe-47f1-92c3-a402d3d24486"
+    },
+    {
+     "title": "(Senior) Platform Engineer - m/f/d",
+     "location": "Berlin",
+     "url": "https://jobs.ashbyhq.com/langdock/e92df507-d2cc-4cfa-8a3e-ce59b767771e"
+    },
+    {
+     "title": "Senior Systems Software Engineer (Linux & HPC) - m/f/d",
+     "location": "Berlin",
+     "url": "https://jobs.ashbyhq.com/langdock/a9b93572-71a1-469f-8d91-f1eaf218658c"
+    },
+    {
+     "title": "(Senior) Product Engineer - m/f/d",
+     "location": "Berlin",
+     "url": "https://jobs.ashbyhq.com/langdock/ba8e2d17-818f-4ffb-b5ee-05d97b59a596"
+    },
+    {
+     "title": "(Senior) Design Engineer - m/f/d",
+     "location": "Berlin",
+     "url": "https://jobs.ashbyhq.com/langdock/b443b7ae-975e-42da-b515-58fcf9870839"
+    }
+   ],
+   "delta_since_last": -7
+  },
+  {
    "name": "Mercanis",
    "website": "https://mercanis.com",
    "ats": "personio",
@@ -5484,62 +5491,6 @@
      "title": "(Senior) SAP Integration Engineer – S/4HANA",
      "location": "Berlin; Remote - NRW",
      "url": "https://mercanis.jobs.personio.de/job/2401151"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Prodigal",
-   "website": "https://prodigaltech.com/",
-   "ats": "greenhouse",
-   "slug": "prodigal",
-   "board_url": "https://job-boards.greenhouse.io/prodigal",
-   "stage": "YC Summer 2018",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Credit and Lending",
-   "hq": "San Francisco, CA, USA",
-   "notes": "via yc",
-   "funding_amount": "$12M",
-   "funding_date": "2021-07-22",
-   "funding_headline": "Prodigal Raises $12M to Give Lenders Actionable Insights, Streamline Their Operations Using AI",
-   "funding_round": "Series A",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "team_size": 99,
-   "funding_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkxUWWtxOTlpdWgwQ3dEd2oxdjdoNUhueWFkaHlSRVZjZ1hpNjRBdEd0YjZndUdaZ1JiOGJzQ1hqZUdlTkhCaUpucDhhUDdlSEhhZjAta0JvUFdyTndJRmpDbHRuSy0zaFdGTzBYSHVKZmpOSklzUDRwcjAwTmVZVG1CZTJ0YUFma1dDWkxTQlNZd1dmd05WaE56d3dRRFNaMldsRF9mNnJKV2U4QWZJbXg1WlpoRkVNeG8xMEJtX3laOGl5MURhd2hlTldXaGhtMS1mUlFWRmRBOFljNkpYM2dB?oc=5",
-   "yc_batch": "Summer 2018",
-   "yc_stage": "Early",
-   "open_roles": 12,
-   "eng_roles": 5,
-   "new_7d": 0,
-   "new_30d": 1,
-   "remote_roles": 0,
-   "sample_eng_roles": [
-    {
-     "title": "Forward Deployed Engineer - AI Agents",
-     "location": "Mumbai",
-     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5261059007"
-    },
-    {
-     "title": "Forward Deployed Engineer - AI Agents",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5260510007"
-    },
-    {
-     "title": "Data Engineer",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5229531007"
-    },
-    {
-     "title": "Applied AI Engineer",
-     "location": "Bengaluru",
-     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5073194007"
-    },
-    {
-     "title": "Lead Engineer - Machine Learning",
-     "location": "Bengaluru, Mumbai",
-     "url": "https://job-boards.greenhouse.io/prodigal/jobs/4592126007"
     }
    ],
    "delta_since_last": 0
@@ -5895,7 +5846,7 @@
    "remote_roles": 0,
    "sample_eng_roles": [
     {
-     "title": "Member of Technical Staff, Applied Research",
+     "title": "Applied Researcher",
      "location": "Bengaluru",
      "url": "https://jobs.ashbyhq.com/abundant/8ad7444f-5d60-4fc6-9b77-626acb7ff804"
     },
@@ -6121,7 +6072,7 @@
      "url": "https://jobs.ashbyhq.com/wirescreen/6b9ff994-0c98-4fed-b9c3-6ed4974ea0d6"
     }
    ],
-   "delta_since_last": -2
+   "delta_since_last": 0
   },
   {
    "name": "Tabula Bio",
@@ -6247,54 +6198,6 @@
    "delta_since_last": 0
   },
   {
-   "name": "Akur8",
-   "website": "",
-   "ats": "ashby",
-   "slug": "akur8",
-   "board_url": "https://jobs.ashbyhq.com/akur8",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "$120M",
-   "funding_date": "2024-09-16",
-   "funding_headline": "Akur8 raises $120m to fuel its next-gen actuarial platform growth",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUppZWFfaTdKVGtTdWlpWlZiYVJhV2tScXdzNlZKTldNMm9XWVNOV0Z0ZVhPTEliVjV2RVU5WkFfdlhrUGpqbFdNcHVDODY2b3V1akd0WGQ5NmNPdGhSZ2VIT2xDaXNKQm81WktPOVJOaVRyWm5HRTBsSnIxVHd2c2pWSXI4ZlBJODFsUTZuSEI1OVA4Q0RKdmZ3?oc=5",
-   "open_roles": 11,
-   "eng_roles": 4,
-   "new_7d": 0,
-   "new_30d": 4,
-   "remote_roles": 10,
-   "sample_eng_roles": [
-    {
-     "title": "Senior Solution Architect",
-     "location": "Mexico City",
-     "url": "https://jobs.ashbyhq.com/akur8/479379bc-3f43-4825-94db-7df8fd68cde5"
-    },
-    {
-     "title": "Product Engineer",
-     "location": "Paris",
-     "url": "https://jobs.ashbyhq.com/akur8/bd289e12-03cd-4fc2-96ec-698adc490b3a"
-    },
-    {
-     "title": "Senior Solution Architect",
-     "location": "New York City; Chicago; Boston; Atlanta",
-     "url": "https://jobs.ashbyhq.com/akur8/8e940954-7a2f-439e-9f55-295bd7026f51"
-    },
-    {
-     "title": "Actuarial Data Scientist",
-     "location": "Tokyo",
-     "url": "https://jobs.ashbyhq.com/akur8/72740fde-1dd7-4ab8-afb0-f2bf1f91be4a"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
    "name": "Qventus",
    "website": "http://qventus.com",
    "ats": "greenhouse",
@@ -6309,11 +6212,11 @@
    "team_size": 230,
    "yc_batch": "Winter 2015",
    "yc_stage": "Growth",
-   "open_roles": 13,
+   "open_roles": 12,
    "eng_roles": 4,
    "new_7d": 0,
    "new_30d": 2,
-   "remote_roles": 13,
+   "remote_roles": 12,
    "sample_eng_roles": [
     {
      "title": "Sr. Software Engineer - PAT Assist",
@@ -6336,7 +6239,7 @@
      "url": "https://www.qventus.com/company/working-qventus/job?gh_jid=4408106009"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Promise",
@@ -6404,10 +6307,10 @@
    "team_size": 128,
    "yc_batch": "Summer 2018",
    "yc_stage": "Growth",
-   "open_roles": 20,
+   "open_roles": 21,
    "eng_roles": 4,
-   "new_7d": 0,
-   "new_30d": 3,
+   "new_7d": 1,
+   "new_30d": 4,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -6431,7 +6334,7 @@
      "url": "https://jobs.ashbyhq.com/within.ai/99de9d9b-d0c6-42a6-9e4d-2df097dae008"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Ello",
@@ -6997,8 +6900,8 @@
    "yc_stage": "Early",
    "open_roles": 9,
    "eng_roles": 4,
-   "new_7d": 3,
-   "new_30d": 7,
+   "new_7d": 0,
+   "new_30d": 6,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -7150,7 +7053,7 @@
      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6103628004"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Close",
@@ -7207,7 +7110,7 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzhFbVQwUGJmcTllWlZZN1JqaDI0dk0tTHFxcWZwdXZScS1tZ2F0TkdfZTBCTjVUQ21UU2dqMGRyLUFlRjIxajQ1WFE2T0N6M0V1c1hXcERPU0lFZl9wbXRxci04UURvN0tfczhOYlVfdFEtV0ZIUmZvSHB2UTgtS1ozT2o?oc=5",
-   "open_roles": 7,
+   "open_roles": 6,
    "eng_roles": 3,
    "new_7d": 0,
    "new_30d": 2,
@@ -7229,7 +7132,7 @@
      "url": "https://jobs.ashbyhq.com/starbridge/e2e55c8c-2eaf-4349-874d-7c18ebb11228"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Radical Numerics",
@@ -7250,10 +7153,10 @@
    "funding_round_est": false,
    "funding_round_text": "Seed",
    "funding_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1l0QjRiNjVjSnAxTVhqNUg4SU1uTkl5Y0pWMjNCbUdfTVM4WVF2ZS05dlRYYkdmb0tsbnBXcmdYejgxYTdySHB2VDhROVpCNG1qczhnTGdySEt2RThZY2t4UzVfemw0QVNValBTWXNPZmRHMnZDSnRLU2N4MldHTEZHa0JoLVk?oc=5",
-   "open_roles": 12,
+   "open_roles": 13,
    "eng_roles": 3,
-   "new_7d": 0,
-   "new_30d": 3,
+   "new_7d": 1,
+   "new_30d": 4,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -7272,7 +7175,7 @@
      "url": "https://jobs.ashbyhq.com/radical-numerics/1231630f-f9b5-4f0e-9b08-475fcfd2f3c6"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Neon Health",
@@ -7440,6 +7343,42 @@
    "delta_since_last": 0
   },
   {
+   "name": "AIRMO",
+   "website": "https://www.airmo.io",
+   "ats": "personio",
+   "slug": "airmo",
+   "board_url": "https://airmo.jobs.personio.de",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 6,
+   "eng_roles": 3,
+   "new_7d": 0,
+   "new_30d": 1,
+   "remote_roles": 1,
+   "sample_eng_roles": [
+    {
+     "title": "Lead Optical Engineer – Space Spectrometers",
+     "location": "Berlin; München",
+     "url": "https://airmo.jobs.personio.de/job/2896824"
+    },
+    {
+     "title": "Senior Structural & Thermal Engineer",
+     "location": "Berlin",
+     "url": "https://airmo.jobs.personio.de/job/2830838"
+    },
+    {
+     "title": "Space Optical Systems Engineer",
+     "location": "Berlin; München",
+     "url": "https://airmo.jobs.personio.de/job/2687726"
+    }
+   ],
+   "delta_since_last": -2
+  },
+  {
    "name": "Terra AI",
    "website": "",
    "ats": "ashby",
@@ -7602,6 +7541,52 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "Prodigal",
+   "website": "https://prodigaltech.com/",
+   "ats": "greenhouse",
+   "slug": "prodigal",
+   "board_url": "https://job-boards.greenhouse.io/prodigal",
+   "stage": "YC Summer 2018",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Credit and Lending",
+   "hq": "San Francisco, CA, USA",
+   "notes": "via yc",
+   "funding_amount": "$12M",
+   "funding_date": "2021-07-22",
+   "funding_headline": "Prodigal Raises $12M to Give Lenders Actionable Insights, Streamline Their Operations Using AI",
+   "funding_round": "Series A",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "team_size": 99,
+   "funding_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRkxUWWtxOTlpdWgwQ3dEd2oxdjdoNUhueWFkaHlSRVZjZ1hpNjRBdEd0YjZndUdaZ1JiOGJzQ1hqZUdlTkhCaUpucDhhUDdlSEhhZjAta0JvUFdyTndJRmpDbHRuSy0zaFdGTzBYSHVKZmpOSklzUDRwcjAwTmVZVG1CZTJ0YUFma1dDWkxTQlNZd1dmd05WaE56d3dRRFNaMldsRF9mNnJKV2U4QWZJbXg1WlpoRkVNeG8xMEJtX3laOGl5MURhd2hlTldXaGhtMS1mUlFWRmRBOFljNkpYM2dB?oc=5",
+   "yc_batch": "Summer 2018",
+   "yc_stage": "Early",
+   "open_roles": 10,
+   "eng_roles": 3,
+   "new_7d": 0,
+   "new_30d": 1,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Forward Deployed Engineer - AI Agents",
+     "location": "Mumbai",
+     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5261059007"
+    },
+    {
+     "title": "Forward Deployed Engineer - AI Agents",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5260510007"
+    },
+    {
+     "title": "Applied AI Engineer",
+     "location": "Bengaluru",
+     "url": "https://job-boards.greenhouse.io/prodigal/jobs/5073194007"
+    }
+   ],
+   "delta_since_last": -2
   },
   {
    "name": "Bunkerhill Health",
@@ -7972,10 +7957,10 @@
    "funding_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczRzS1ZFT2w0WTYzSllOdGZMdFprTXo4Uno5OVFoZUc3SExhdm1wZ0FrR2ExaWJIY0pQVmFlbF80ZjBaMmpMREJkNnI5WF8xYTZ4eUJFb2ZvVjRaU2pFdmN3aDY0Uk5mQUZWZW1EUVVzWXlFcDZ1OWNDVm9sdWc1dlJWTzZGOWR2VjdSb2pnS19EU0JUNTY5dS1DYVdLd0FaSGo5bmRuWVhUbUlUZGZrcmg2Y3VvdnRxQU91VDM5Mm9XUHpNVGc?oc=5",
    "yc_batch": "Winter 2024",
    "yc_stage": "Growth",
-   "open_roles": 14,
+   "open_roles": 15,
    "eng_roles": 3,
-   "new_7d": 0,
-   "new_30d": 7,
+   "new_7d": 1,
+   "new_30d": 8,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -7994,7 +7979,7 @@
      "url": "https://jobs.ashbyhq.com/garage/f4018670-2c66-4da9-acac-2aa0af432abb"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Zeit AI",
@@ -8302,11 +8287,11 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
-   "open_roles": 4,
+   "open_roles": 3,
    "eng_roles": 3,
    "new_7d": 0,
    "new_30d": 2,
-   "remote_roles": 4,
+   "remote_roles": 3,
    "sample_eng_roles": [
     {
      "title": "Solution Engineer (SRE)",
@@ -8324,7 +8309,7 @@
      "url": "https://jobs.ashbyhq.com/deepsetai/0f272bd8-6d4a-4986-ae00-8f78ac34a9ff"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "CommodityAI",
@@ -8395,6 +8380,37 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "BIT Capital",
+   "website": "https://bitcap.com",
+   "ats": "personio",
+   "slug": "bitcap",
+   "board_url": "https://bitcap.jobs.personio.de",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "open_roles": 3,
+   "eng_roles": 2,
+   "new_7d": 1,
+   "new_30d": 2,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Research Engineer - AI Systems for Investing (m/f/d)",
+     "location": "Berlin HQ",
+     "url": "https://bitcap.jobs.personio.de/job/2922045"
+    },
+    {
+     "title": "Engineer - Data & Platforms (m/f/d)",
+     "location": "Berlin HQ",
+     "url": "https://bitcap.jobs.personio.de/job/2821109"
+    }
+   ],
+   "delta_since_last": 1
   },
   {
    "name": "Blackshark AI",
@@ -8532,7 +8548,7 @@
      "url": "https://jobs.ashbyhq.com/second-nature/88fc670b-d2ff-46a9-af53-280037931613"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "ando.work",
@@ -8707,7 +8723,7 @@
    "open_roles": 11,
    "eng_roles": 2,
    "new_7d": 0,
-   "new_30d": 4,
+   "new_30d": 3,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -8823,7 +8839,7 @@
    "open_roles": 28,
    "eng_roles": 2,
    "new_7d": 5,
-   "new_30d": 12,
+   "new_30d": 11,
    "remote_roles": 28,
    "sample_eng_roles": [
     {
@@ -9238,7 +9254,7 @@
    "open_roles": 7,
    "eng_roles": 2,
    "new_7d": 1,
-   "new_30d": 4,
+   "new_30d": 3,
    "remote_roles": 7,
    "sample_eng_roles": [
     {
@@ -9393,10 +9409,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZkVFaVIxdHRJUnhsM0xGY0NDRGZkYXl3ZTZuTVF0UHhUVjhSSi1fekxJWi1IM21MQUNfQV9yUFJkVk1wMnlKTkpaaGNUd3ZmLWxpQjNNNEJLU0l2a3NsdUJHMk4zb3dELW9DYkJFZVB3cDAtLUM2X0JCWEZ2cTNtcWdvZUdmTGl2cVdUc0J2WWNLSVhEWm5icGtCc0c5ZDZvMzNaSkgtTmVJR0dmZUMwY1k5dW9iWjVNSTdudFJMM2lpTDREQlpVMzJobDFvd0lXYUswdlBR?oc=5",
-   "open_roles": 9,
+   "open_roles": 10,
    "eng_roles": 2,
-   "new_7d": 0,
-   "new_30d": 2,
+   "new_7d": 1,
+   "new_30d": 3,
    "remote_roles": 9,
    "sample_eng_roles": [
     {
@@ -9410,7 +9426,7 @@
      "url": "https://jobs.ashbyhq.com/alternativepayments/76a7a829-d08d-4a0f-9a88-7d471a5a1e49"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Swayable",
@@ -9427,7 +9443,7 @@
    "team_size": 30,
    "yc_batch": "Winter 2018",
    "yc_stage": "Early",
-   "open_roles": 13,
+   "open_roles": 11,
    "eng_roles": 2,
    "new_7d": 0,
    "new_30d": 1,
@@ -9444,7 +9460,7 @@
      "url": "https://job-boards.greenhouse.io/swayable/jobs/5230276007"
     }
    ],
-   "delta_since_last": -3
+   "delta_since_last": -2
   },
   {
    "name": "Hedge",
@@ -9592,32 +9608,6 @@
      "title": "Staff Software Engineer",
      "location": "San Francisco Bay Area, CA",
      "url": "https://job-boards.greenhouse.io/weave/jobs/4469086009"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "BIT Capital",
-   "website": "https://bitcap.com",
-   "ats": "personio",
-   "slug": "bitcap",
-   "board_url": "https://bitcap.jobs.personio.de",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "open_roles": 2,
-   "eng_roles": 1,
-   "new_7d": 1,
-   "new_30d": 1,
-   "remote_roles": 0,
-   "sample_eng_roles": [
-    {
-     "title": "Engineer - Data & Platforms (m/f/d)",
-     "location": "Berlin HQ",
-     "url": "https://bitcap.jobs.personio.de/job/2821109"
     }
    ],
    "delta_since_last": 0
@@ -9792,11 +9782,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLVhVM3U2Yk55eHBJVjJkZ0pkZTV2RC1kRXdDb2pwempPR0U4UTFkUGZSRTZ5VXZqbUUwTzdpc0tiZzNWUVFFaWpMaHlMcnhkd1FHN3VMMWQ4cXMtUXk1V0FxTXpfYzI0RTY1VXprV3VVN2NiVXdzNC0xQVd3R1lUSWRDcXJzN1Q4bEVDaExpaDJvQzFkZ3Y4N2owY0lsN2E2NVF1ZW9sY01jM3UxVnB6S0xtaWhnU0pTaGtfN3BCT0xZY3VJa1dSVU54WUpEX18xVjVKS0ZR?oc=5",
-   "open_roles": 6,
+   "open_roles": 7,
    "eng_roles": 1,
-   "new_7d": 0,
-   "new_30d": 4,
-   "remote_roles": 6,
+   "new_7d": 1,
+   "new_30d": 5,
+   "remote_roles": 7,
    "sample_eng_roles": [
     {
      "title": "Senior Technical Services Engineer",
@@ -9804,7 +9794,7 @@
      "url": "https://apply.workable.com/j/E86B795434"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Adora AI",
@@ -10080,8 +10070,8 @@
    "yc_stage": "Early",
    "open_roles": 18,
    "eng_roles": 1,
-   "new_7d": 2,
-   "new_30d": 4,
+   "new_7d": 0,
+   "new_30d": 3,
    "remote_roles": 8,
    "sample_eng_roles": [
     {
@@ -10243,7 +10233,7 @@
      "url": "https://jobs.ashbyhq.com/3ive/36d01a3c-94ac-4d6c-b872-4b0f9cff1c52"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Polaron",
@@ -10308,6 +10298,35 @@
    "delta_since_last": 0
   },
   {
+   "name": "Ambral",
+   "website": "https://www.ambral.com/",
+   "ats": "ashby",
+   "slug": "Ambral",
+   "board_url": "https://jobs.ashbyhq.com/Ambral",
+   "stage": "YC Summer 2025",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Engineering, Product and Design",
+   "hq": "New York City, NY, USA",
+   "notes": "via yc",
+   "team_size": 5,
+   "yc_batch": "Summer 2025",
+   "yc_stage": "Early",
+   "open_roles": 3,
+   "eng_roles": 1,
+   "new_7d": 0,
+   "new_30d": 0,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Head of Research",
+     "location": "New York; San Francisco",
+     "url": "https://jobs.ashbyhq.com/Ambral/9a7d8a93-3c90-4a77-a022-f19c158a1fb3"
+    }
+   ],
+   "delta_since_last": null
+  },
+  {
    "name": "Shield AI",
    "website": "",
    "ats": "lever",
@@ -10355,7 +10374,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVdNVktYaXJoNmlkYUwwYmd2alN3emk4a29PazFDOU9uQlFTMHJjQXgxY2tlSy0ybk1nNmF0MkFSaFpjUVdxNmYyckRfVTNIVFhSQnlqRldQNWM5eGNPU2FsVXZUVy1qS1BkajdESkNTWG5DVENGdDY3blU5WWdqY3JjS1BOUC1qUGRqbnNVR2xremxjSWdFRVppdUhHLTlX?oc=5",
    "open_roles": 9,
    "eng_roles": 0,
-   "new_7d": 8,
+   "new_7d": 6,
    "new_30d": 8,
    "remote_roles": 9,
    "sample_eng_roles": [],
@@ -10426,7 +10445,7 @@
    "new_30d": 0,
    "remote_roles": 2,
    "sample_eng_roles": [],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Foxglove",
@@ -10689,7 +10708,7 @@
    "yc_stage": "Early",
    "open_roles": 13,
    "eng_roles": 0,
-   "new_7d": 2,
+   "new_7d": 0,
    "new_30d": 3,
    "remote_roles": 7,
    "sample_eng_roles": [],
@@ -10942,7 +10961,7 @@
    "sector": "Engineering, Product and Design",
    "hq": "San Francisco, CA, USA",
    "notes": "via yc",
-   "team_size": 6,
+   "team_size": 7,
    "yc_batch": "Fall 2024",
    "yc_stage": "Early",
    "open_roles": 2,
