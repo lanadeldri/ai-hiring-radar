@@ -1837,6 +1837,12 @@
   "yc_batch": "Winter 2023",
   "yc_stage": "Growth"
  },
+ "Sauna": {
+  "checked_at": "2026-12-09",
+  "team_size": 20,
+  "yc_batch": "Summer 2024",
+  "yc_stage": "Early"
+ },
  "Scale AI": {
   "amount": "$1B",
   "checked_at": "2026-11-22",
@@ -2033,6 +2039,16 @@
   "team_size": 16,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
+ },
+ "Stride": {
+  "amount": "£4.6M",
+  "checked_at": "2026-12-09",
+  "date": "2026-10-14",
+  "headline": "UK healthtech startup Stride raises £4.6M to expand preventative health platform",
+  "round": "Seed",
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkVHSVpqdzlUZlIySWpXaUNsbUVyZkJLZHM3eUVrbHhiTC1IYlgzdHdXeEl3VlZwRVQwRkp0Qm02OWRqbHloeDFoR0dqU0hCalBXVndSYmtzRTJVUi1aa0oxLVVFbmkwMHZPdFRkdU9ubUI0T0U4ZXJkNGJ1ZlZseVdfel9JVVlsUDJkVmxfdVBETVVzczd0MWFtZWRkM2xQdnY1UmJvUnp2ck8w?oc=5"
  },
  "Strix": {
   "checked_at": "2026-11-22"
