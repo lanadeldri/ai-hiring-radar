@@ -521,7 +521,7 @@
  },
  "Dedalus Labs": {
   "checked_at": "2026-11-22",
-  "team_size": 8,
+  "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_stage": "Early"
  },
@@ -747,6 +747,19 @@
   "team_size": 58,
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3VtODVBTmxuVEZZQTFVUzk0WTdrY3dabzZmS011eVJvU2NzV2NrNkdDSUVMSTZvYm8yTFh4U3FudlZWNmQ0X3hXN1ZINnJTLWd4S2JkUUh3a3Iwa3Z6VG5ZcXFtMTRPRnFWR0hvZ2RNeFRyM2RvR3RSZXdWV3dhQ0xrM0ZacXZfdUE?oc=5",
   "yc_batch": "Winter 2022",
+  "yc_stage": "Early"
+ },
+ "FleetWorks": {
+  "amount": "$17M",
+  "checked_at": "2026-12-10",
+  "date": "2025-10-14",
+  "headline": "FleetWorks raises $17M to match truckers with cargo faster",
+  "round": "Series A",
+  "round_est": true,
+  "round_text": "",
+  "team_size": 20,
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjhsRWVMN242QkNMMjNCcjRSSV9FVkpyR3BPcW10ZERtX2pIM0JaNFJXWGpDTkk0M2xwMnM2WFYxX0VOQ1Z2aVcwZnhoX05HOFFBUExxbHhnb2UwOHI2U1ZsODFVWldBRUhEdDRmdGl4ZUdqdjVzLWhMWTUzOXNkaFlfU01kQWg2M2hyU25vTjVIa3V1cUlB?oc=5",
+  "yc_batch": "Summer 2023",
   "yc_stage": "Early"
  },
  "Flux.ai": {
@@ -1841,7 +1854,7 @@
   "checked_at": "2026-12-09",
   "team_size": 20,
   "yc_batch": "Summer 2024",
-  "yc_stage": "Early"
+  "yc_stage": "Growth"
  },
  "Scale AI": {
   "amount": "$1B",
