@@ -1348,6 +1348,9 @@
   "round_text": "Series A",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDZSM05mSjhEVW5WVzRWakFfQTFlQW92bm9yX2NBajdIQnd0MnJDRHg5Mzhycmd4cjA2SGRuMkYwN3NqdjRsanVPYlphYk5QdU9CenZtVE0ydzJWZXZjRG1HUzEzUXFFaE9oOENyYmc5bUp0VTNscDRxenA2YjNiOGNPVEhfTnF6WFYyUnBtdGh5VTdKVDRMeHhYYUhzMDdmaWFv?oc=5"
  },
+ "Navi AI": {
+  "checked_at": "2026-12-11"
+ },
  "Neo.Tax": {
   "checked_at": "2026-11-22"
  },
@@ -1458,6 +1461,19 @@
  },
  "Pantograph": {
   "checked_at": "2026-11-22"
+ },
+ "Parallel": {
+  "amount": "$100M",
+  "checked_at": "2026-12-11",
+  "date": "2026-10-07",
+  "headline": "Autonomous freight rail startup Parallel raises $100M Series C",
+  "round": "Series C+",
+  "round_est": false,
+  "round_text": "Series C",
+  "team_size": 15,
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmpVZ3JNRExuMTQteGk3WERBR1liaV9Wd0RGaVZwUDFLWlAzUFNPdVU1R1d6ckxXekJBSnNwb1lpa0pWNENVLWVlSk13MHhfeW5lNENyanlucF9XbVpnRmcwaFRMYkRpZXF1Qnc1RlIybGphdjZEZUk3V1R1V0VVUzZ0ZzE4c1NtM2lhMWNrU0J2VFpGWVB1Uy1RZ1FuX04wMXFBNk5McUp5X0tm?oc=5",
+  "yc_batch": "Winter 2024",
+  "yc_stage": "Growth"
  },
  "People.ai": {
   "amount": "$100M",
