@@ -218,7 +218,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 720
+   "open_roles": 718
   }
  ],
  "OpenAI": [
@@ -440,7 +440,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 902
+   "open_roles": 904
   }
  ],
  "Cursor (Anysphere)": [
@@ -1046,7 +1046,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 92
+   "open_roles": 90
   }
  ],
  "Cohere": [
@@ -1268,7 +1268,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 125
+   "open_roles": 127
   }
  ],
  "Mistral AI": [
@@ -1490,7 +1490,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 293
+   "open_roles": 294
   }
  ],
  "Scale AI": [
@@ -1712,7 +1712,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 165
+   "open_roles": 164
   }
  ],
  "Databricks": [
@@ -1934,7 +1934,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 782
+   "open_roles": 778
   }
  ],
  "Glean": [
@@ -2378,7 +2378,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 341
+   "open_roles": 338
   }
  ],
  "Sierra": [
@@ -3044,7 +3044,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 33
+   "open_roles": 34
   }
  ],
  "Modal": [
@@ -3266,7 +3266,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 64
+   "open_roles": 65
   }
  ],
  "Baseten": [
@@ -3710,7 +3710,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 79
+   "open_roles": 81
   }
  ],
  "LangChain": [
@@ -6644,7 +6644,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 60
+   "open_roles": 61
   }
  ],
  "Footprint": [
@@ -7984,7 +7984,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 175
+   "open_roles": 190
   }
  ],
  "neoshare": [
@@ -8626,7 +8626,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 22
+   "open_roles": 23
   }
  ],
  "Attendi": [
@@ -9696,7 +9696,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 25
+   "open_roles": 0
   }
  ],
  "NYC": [
@@ -11220,7 +11220,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 20
+   "open_roles": 19
   }
  ],
  "WireScreen": [
@@ -11678,7 +11678,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 120
+   "open_roles": 111
   }
  ],
  "Tabula Bio": [
@@ -12664,7 +12664,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 23
+   "open_roles": 21
   }
  ],
  "BIT Capital": [
@@ -15686,7 +15686,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 554
+   "open_roles": 557
   }
  ],
  "Mercor": [
@@ -15900,7 +15900,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 93
+   "open_roles": 94
   }
  ],
  "fal": [
@@ -16568,7 +16568,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 43
+   "open_roles": 42
   }
  ],
  "Akur8": [
@@ -18306,7 +18306,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 16
+   "open_roles": 15
   }
  ],
  "Flux.ai": [
@@ -20104,7 +20104,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 33
+   "open_roles": 30
   }
  ],
  "Coram.ai": [
@@ -20558,7 +20558,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 24
+   "open_roles": 23
   }
  ],
  "AIRMO": [
@@ -24194,7 +24194,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 12
+   "open_roles": 11
   }
  ],
  "Mashgin": [
@@ -24836,7 +24836,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 21
+   "open_roles": 20
   }
  ],
  "Athelas": [
@@ -25290,7 +25290,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 27
+   "open_roles": 26
   }
  ],
  "Ambient.ai": [
@@ -26146,7 +26146,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 36
+   "open_roles": 35
   }
  ],
  "AssemblyAI": [
@@ -28072,7 +28072,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 55
+   "open_roles": 54
   }
  ],
  "Bunkerhill Health": [
@@ -29570,7 +29570,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 45
+   "open_roles": 46
   }
  ],
  "Glimpse": [
@@ -33208,7 +33208,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 17
+   "open_roles": 16
   }
  ],
  "PermitFlow": [
@@ -34920,7 +34920,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 10
+   "open_roles": 9
   }
  ],
  "Pump.co": [
@@ -40212,7 +40212,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 5
+   "open_roles": 4
   }
  ],
  "Garage": [
@@ -42806,7 +42806,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 16
+   "open_roles": 14
   }
  ],
  "Clearly AI": [
@@ -47942,7 +47942,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 10
+   "open_roles": 12
   }
  ],
  "Uplane": [
@@ -48370,7 +48370,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 10
+   "open_roles": 11
   }
  ],
  "DiligenceSquared": [
@@ -51522,7 +51522,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 21
+   "open_roles": 20
   }
  ],
  "Forward Deployed Engineers": [
@@ -53616,7 +53616,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 82
+   "open_roles": 85
   }
  ],
  "Gigs": [
@@ -53718,7 +53718,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 24
+   "open_roles": 21
   }
  ],
  "Litmus": [
@@ -53972,7 +53972,7 @@
   },
   {
    "date": "2026-12-16",
-   "open_roles": 71
+   "open_roles": 73
   }
  ],
  "Weekend (fmr. Volley)": [
