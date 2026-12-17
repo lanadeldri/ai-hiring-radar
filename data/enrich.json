@@ -1396,6 +1396,9 @@
   "yc_batch": "Winter 2024",
   "yc_stage": "Growth"
  },
+ "Ohr": {
+  "checked_at": "2026-12-17"
+ },
  "Ojin": {
   "checked_at": "2026-11-22"
  },
@@ -1861,10 +1864,10 @@
   "round": "Series B",
   "round_est": true,
   "round_text": "",
-  "team_size": 40,
+  "team_size": 90,
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUtfUWZlOXItQmNKNTVEWDVSUFUwSzBPR0xVX0tfOUlfcW5JSGplTGhFOVdUWUY3Tng1dlVZWlltaDRWcGFFdDBJdVJMbU5rSVpodjBuMVZlUlBTMFNLNFlrYkFrWUxjbWhPSGlEeE5oOUNOdUw0V1FlRVNMMzRJTnlnVkZvRG54clNzSEk1TVNsc2hjekVr?oc=5",
   "yc_batch": "Winter 2023",
-  "yc_stage": "Growth"
+  "yc_stage": "Early"
  },
  "Sauna": {
   "checked_at": "2026-12-09",
@@ -1998,6 +2001,12 @@
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWhkUUtaV2M5RTlRaXdWTzJkT2pHSS1sdXJ6ZUZGeVBLOERxZklQMV9zZ2NMMVZFWkRrNjZZajZQS0FrTGFpU25qdEFBczJmbzFhbHZuTHh2VU5yZkJJRUNrcC1rd1dlOTQ1WEoyRmduRTB2cUNQdGlpdW9XTXhUWHRUU3ViRWR6OHZzaXlwRFdzb1lRV0d3QzhqMUVqaHF0eWNHeEtMM2NON1dkaHl6M1BHc3NNc2xZ?oc=5",
   "yc_batch": "Summer 2021",
   "yc_stage": "Growth"
+ },
+ "SnapMagic": {
+  "checked_at": "2026-12-17",
+  "team_size": 23,
+  "yc_batch": "Summer 2015",
+  "yc_stage": "Early"
  },
  "Sola": {
   "amount": "$35M",
