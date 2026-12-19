@@ -829,7 +829,7 @@
  },
  "Gigs": {
   "amount": "$73M",
-  "checked_at": "2026-11-19",
+  "checked_at": "2026-12-19",
   "date": "2024-12-12",
   "headline": "Mobile services startup Gigs raises $73 mln in rare non-AI-centered funding",
   "round": "Series B",
@@ -1555,7 +1555,7 @@
  },
  "Pivot Robotics": {
   "checked_at": "2026-11-22",
-  "team_size": 8,
+  "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
