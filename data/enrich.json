@@ -9,10 +9,10 @@
   "yc_stage": "Early"
  },
  "AIRMO": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Abundant": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 7,
   "yc_batch": "Fall 2024",
   "yc_stage": "Early"
@@ -22,7 +22,7 @@
  },
  "AfterQuery": {
   "amount": "$30M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-04-23",
   "headline": "AfterQuery raises $30 mn to scale expert AI training data platform",
   "round": "Series B",
@@ -35,7 +35,7 @@
  },
  "Agave": {
   "amount": "$15M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-07-09",
   "headline": "Agave Secures $15M Series A for Construction AI | SaaS News",
   "round": "Series A",
@@ -47,11 +47,11 @@
   "yc_stage": "Early"
  },
  "Ai2 / Allen Institute for AI": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "AirOps": {
   "amount": "$40M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-10",
   "headline": "AirOps raises $40 million Series B at $225 million valuation to rethink marketing in the age of AI",
   "round": "Series B",
@@ -61,7 +61,7 @@
  },
  "Akur8": {
   "amount": "$120M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-09-16",
   "headline": "Akur8 raises $120m to fuel its next-gen actuarial platform growth",
   "round": "Series C+",
@@ -71,7 +71,7 @@
  },
  "Alembic": {
   "amount": "$145M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-17",
   "headline": "Alembic Raises $145 Million to Accelerate Enterprise Adoption of Causal AI",
   "round": "Series C+",
@@ -80,7 +80,7 @@
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVFNDVFBZNVpGYk1nWVFMWjItMDhPQ0laQ0tNQ3ZnTVZBMGd2YjFKZXJCc1h5dTVGRlB3d0FVWHM4dzczUHBnTlJ5MzZSMEFmNjZSN0JsNGZHekVuT0ZMWHM2a0JMc2FmeDQzVDJjdEVyYi1GUDR6T0hiTUlGcm42cGVDSDBJelpHdG95dUFqdVpUYWhGcklzN2dWTWdXX252a2JpOVhOa0FJcjI3aWZfcnJGeGx3UEVrQUNNR2xKNzFmVEpRS2tvdU9DSzBUdw?oc=5"
  },
  "Alex": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 30,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
@@ -97,7 +97,7 @@
  },
  "Ambient.ai": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2023-10-30",
   "headline": "Ambient.ai Raises $20M Strategic Growth Investment from Allegion Ventures",
   "round": "Series A",
@@ -115,23 +115,23 @@
   "yc_stage": "Early"
  },
  "Anthropic": {
-  "amount": "$93.5B",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-20",
-  "headline": "Anthropic raises $93.5 billion total as underwriters scoop up ‘greenshoe’ overallotment",
+  "amount": "$81.3B",
+  "checked_at": "2026-12-22",
+  "date": "2026-11-23",
+  "headline": "Anthropic Raises $81.3 Billion In Record IPO",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFTVBJTG4td0xyYWJNdUpwM2hqSzNKMVdWZG5QMGxGN184UXU0SXdqY1pORWk1Q2J6YVdRM3dncVRneldLSXhzZ0p0azF2QmsxNGM0YzZxcFBSZ282UGh0MXVPX1dUckI4cWxWNtIBckFVX3lxTFAtcXZnZF9OcHBTcTNMVWVGN1lrVVRORHZCMVFDWFZyQk5PY1ppQVRJajByR0JMT1R4d2hlUURiNUdqZk9mb3EtUzVDSWM1SllIbFg4NmJTTEFUX3hocFMweWFKZW9odmNkaWptOUtabzl1dw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0RWhyOGlkanlGeGcyWUV3WHFoQl9rMXQxWkxoVEh4N3pGX2pwTUliclVpeWY5TW12VFNsQWhrV1p0ai1oQ2VrNnViWE1TVHdyeDRoZEtaazEzdUtKeHVOVmp3aEV6NkZscnlscDl0TVgwVDQ?oc=5"
  },
  "Aptura AI": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Aquabyte": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Arini": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 17,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
@@ -141,7 +141,7 @@
  },
  "AssemblyAI": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2023-12-04",
   "headline": "AssemblyAI lands $50M to build and serve AI speech models",
   "round": "Series B",
@@ -153,11 +153,11 @@
   "yc_stage": "Growth"
  },
  "Attendi": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Auctor": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-04-15",
   "headline": "Software implementation startup Auctor raises $20M",
   "round": "Series A",
@@ -170,7 +170,7 @@
  },
  "Axle": {
   "amount": "$9M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-11-12",
   "headline": "Axle Raises $9 Million To Bring AI To Wall Street’s Relationship Business",
   "round": "Seed",
@@ -182,21 +182,21 @@
   "yc_stage": "Early"
  },
  "BIT Capital": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Baseten": {
-  "amount": "$300M",
-  "checked_at": "2026-11-22",
-  "date": "2026-08-04",
-  "headline": "Baseten raises $300M at $5B valuation as AI inference infrastructure becomes venture capital's favorite bet",
+  "amount": "$3B",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-04",
+  "headline": "Baseten raises $3B at $30B, now worth nearly twice rival Fireworks AI",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNmJ5SFp0bDhiRDNSdnNqRTFRd2twbnJVdEIxRm9fLV9nSThiT3RZS0ZRNkJQQ3pIMjlHWEY2QzMyZjhpRllKRlpoc1dkSG5sZlhCYXVfZFVVMER5emw1cmJxNVVTNmZHVmZGQWluazMwbW8xajlvaFJGSnJZOGpIbQ?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3BGSU53ZDVPemRjaHVGbk9BYW81dDc2OUs4TXdqMkRKZHlJZkxXckk5MzJNUlFwTUlXUno3cTY0cG9Ybnl5UFJIdnZtV0FxRF9IQkRxcmlGYWQ5c3VnS09TRmd0NWNoS1BCNndBZzJLSkRPNmdXLUlMT3dvcmU0UUtoenRJeXczQ0tnbTgxNml5OU9QLVQ3c2l6QQ?oc=5"
  },
  "Beacon AI": {
   "amount": "$225M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-09",
   "headline": "Beacon Raises $225M Series C to Bring AI to the Everyday Economy",
   "round": "Series C+",
@@ -205,11 +205,18 @@
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnhuMGp4U2hWNW01emRJOGNaZW5OMjJnOWpSTW1pOEFNNTNhUHhWQWdKLS1iODRRVklQSlV4Yld2NG9kU2JqQ3lvem9YMDZIalpwTGQ0b0lUcmVBTThkdHRXdUw4MEZnWUN0NzQ4aWROMlIxdFVPQVFJaFVxUmtYSWhzakNaUkRDSVgyY08wTnBRVFlWOXlQUEdLN3lXSUtLQjU2M0ZIeG9wdGRMSl9KWE55M0YzMnVwWm1fMUt1RHI?oc=5"
  },
  "Blackshark AI": {
-  "checked_at": "2026-11-22"
+  "amount": "$25M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-15",
+  "headline": "Blackshark.ai Raises $25 Million Through a New US Entity",
+  "round": "Series A",
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CTW81amJCVVRQR1VFbnpBZFRmQURNMFJiTjJqYjctYmlZdENNOU5uSWNxajEyeDJ1bDRXcE5DWDFXSTFpWmxIMlpCSFdiTk1zZ1Fqb25oVU5QWGVKSUVIaUVLaFV5WFpvY2pITjIzOEQ4T09O?oc=5"
  },
  "Bland AI": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-16",
   "headline": "Bland raises $50M Series C, pushing total funding past $100M",
   "round": "Series C+",
@@ -219,7 +226,7 @@
  },
  "Blee": {
   "amount": "$27M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-14",
   "headline": "Blee Raises $27 Million to Introduce AI Content Governance to the Enterprise",
   "round": "Series A",
@@ -231,14 +238,14 @@
   "yc_stage": "Growth"
  },
  "Blissway": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 22,
   "yc_batch": "Summer 2020",
   "yc_stage": "Early"
  },
  "Bolna AI": {
   "amount": "$6.3M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-21",
   "headline": "Voice AI startup Bolna raises $6.3M led by General Catalyst",
   "round": "Seed",
@@ -251,7 +258,7 @@
  },
  "Bretton AI": {
   "amount": "$75M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-19",
   "headline": "Bretton AI Closes $75M Series B to Expand Agentic AI for Financial Crime Compliance",
   "round": "Series B",
@@ -264,14 +271,14 @@
  },
  "Bunkerhill Health": {
   "amount": "$55M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-07-16",
-  "headline": "Bunkerhill Health Secures $55M to Expand Carebricks Agentic AI Platform for Health Systems",
+  "headline": "Bunkerhill Health raises $55 million to put AI agents to work inside hospitals",
   "round": "Series B",
   "round_est": true,
   "round_text": "",
   "team_size": 30,
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQktUQjRucjdqeEluU1pNNTJ4cWZzbEFtTkVfOTEtelBZT29KMW93aFJUUWVRTjMzOGFWVGMwUzZWMUhVaS16M0FYUm96NmFfRm9DTVNITGV3ZzZSVUdlYjUtODY1d0xxZUE4bGJzNGwzd2hka29WeHBZQVpPMjQ1ZWxoY1VwaG9SU0lMVW9rOE1hcjhmWDdqSw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXNPcjFaVHFQNkhmQ0Z5VHpDdjFfR29SY0VCXzVaUm5sbjFUN0w2VTVLSG1HMTRpWk9xRU5CUEtvbzc0X3R5RXRmeHBpQU42NFRyRDdGOUF4TEI3Ym13M0N2YTVGMThQMi1RaVc0cHVrR3ZUNVV3ZVhlRmNrVHI5Z3pKZm5MUlk0UXNTRmI3QXJrcjByRV9uU0JRZUtKTkt3?oc=5",
   "yc_batch": "Winter 2019",
   "yc_stage": "Growth"
  },
@@ -279,14 +286,14 @@
   "checked_at": "2026-12-13"
  },
  "CTGT": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 10,
   "yc_batch": "Fall 2024",
   "yc_stage": "Early"
  },
  "Cambio": {
   "amount": "$18M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-23",
   "headline": "Cambio Raises $18M Series A to Transform Commercial Real Estate Operations with Agentic AI",
   "round": "Series A",
@@ -299,7 +306,7 @@
  },
  "Campfire": {
   "amount": "$65M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-16",
   "headline": "Campfire secures $65m Series B to transform finance AI",
   "round": "Series B",
@@ -311,14 +318,14 @@
   "yc_stage": "Growth"
  },
  "Capy": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 7,
   "yc_batch": "Fall 2024",
   "yc_stage": "Early"
  },
  "Casca": {
   "amount": "$29M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-08-19",
   "headline": "Casca Raises $29 Million Series A for AI Loan Origination",
   "round": "Series A",
@@ -330,14 +337,14 @@
   "yc_stage": "Growth"
  },
  "Cinder": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 30,
   "yc_batch": "Winter 2022",
   "yc_stage": "Growth"
  },
  "Clearly AI": {
   "amount": "$8.4M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-28",
   "headline": "Clearly AI raises $8.4 million seed round to automate security and privacy reviews",
   "round": "Seed",
@@ -349,14 +356,14 @@
   "yc_stage": "Early"
  },
  "Cleric": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Close": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Cloudflare": {
   "amount": "$2.5B",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-08-14",
   "headline": "Cloudflare Raises $2.5 Billion in Zero-Coupon Convertible Notes, Shares Pull Back",
   "round": "Series C+",
@@ -365,14 +372,14 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TmhrWTUzRlV0RnRNeVRtOW5xemMweHByLVRvLVlReUhnMzRDSkYyUnNiMTM3X2VNcFQ1RmdxYlhsRkNkZVJ1Skt1MGZhX25xR3RWTFRuUndvOFhKNWNfckVMRjZZRHZHZVlnaE1hNUNBM2l1MFE?oc=5"
  },
  "Codes Health": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 35,
   "yc_batch": "Summer 2024",
   "yc_stage": "Early"
  },
  "Cognite": {
   "amount": "$150M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2021-05-19",
   "headline": "Industrial SaaS startup Cognite raises $150M on a unicorn valuation of $1.6B",
   "round": "Series C+",
@@ -382,7 +389,7 @@
  },
  "Cohere": {
   "amount": "$5B",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-29",
   "headline": "Cohere Raises $5 Billion for Alternative AI Vision",
   "round": "Series C+",
@@ -401,7 +408,7 @@
  },
  "Compa.AI": {
   "amount": "$35M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-26",
   "headline": "Compa Raises $35M Series B to Accelerate AI for Enterprise Compensation",
   "round": "Series B",
@@ -410,11 +417,11 @@
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMmRiTkV6R2dUUzljRXQzc1BSRXdFTjBqWmxFaEpWTm02UHA3Tkl3WWY0QXlzZlcyYW1Keldud251bjZBOEh0RlR4VjluX2FuNFh4Wmswa3Q0NjRwYUNBdUlLbWVpR3JvS0JiYUdua2JBaDlYN2xpaFhPaTl3ZENRMlI5SllUNHNUTVVVbElXZFlsTmRkYjVmM0J4VUlqYXJFWFlmQ0pqbW9rN3djLTlvUjNSTjhSeS0wV3c3bUhMYUFnYklGWFhtYmZR?oc=5"
  },
  "Complement AI": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Concourse": {
   "amount": "$12M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-05",
   "headline": "Concourse Raises $12M to Connect AI Agents Directly to Enterprise Financial Stacks",
   "round": "Series A",
@@ -427,20 +434,20 @@
  },
  "Confido": {
   "amount": "$55M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-28",
   "headline": "Confido, An AI-Powered Platform For CPG Brands, Raises $55M In Series B Funding Round",
   "round": "Series B",
   "round_est": false,
   "round_text": "Series B",
   "team_size": 65,
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRU95b2YwX3A4ZlNYbGtuNnBZRkM0MURhM2VsLXFZTzRZaTRYVW55ZmdLODB1UDNMLUZtNjVZMVJ4dnBjWThjbzMzU2NQemkxbnNqOHY4eEF4SDRzMzRhcDlDT2txR2pTX2dpQkYxc2pYSDE0Vnd4LU5zTDJJRVU1ZHlaRjRnS3g1SkcySTRWMlV5XzdKREF6WVVtdw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVYzZzJOQmxBU1NUb0djT2pmZjdRRjBYSVB2SmExeEkyUzVsTkFoalRvSjFicUdrWmNBQTF1Uk1nVExLOTVHQUZpbk05a2F3MGhOcnBpWjJVelBHcEdFNHNtamRNLU9FclJLQ2ZPcWNsT3FySlFNUjVJODF3TkhVbW5aYjViSmhLQmRfNTA4a1BxZms?oc=5",
   "yc_batch": "Summer 2021",
   "yc_stage": "Growth"
  },
  "Coram.ai": {
   "amount": "$35M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-18",
   "headline": "Coram AI raises $35M Series B to scale AI security",
   "round": "Series B",
@@ -450,7 +457,7 @@
  },
  "Cosine": {
   "amount": "$2.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-08-13",
   "headline": "Y Combinator-backed AI developer startup Cosine raises $2.5m",
   "round": "Seed",
@@ -463,7 +470,7 @@
  },
  "Cosuno": {
   "amount": "$30M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-02-09",
   "headline": "German construction tech startup Cosuno raises $30M Series B by Avenir Growth",
   "round": "Series B",
@@ -472,27 +479,27 @@
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM21YNXFrdEtlYjRoOTh4XzVvTUhnMG5NWUJXTkhHSXNZSVgyUDgzUEVhRHFwaDh2OE5XbnllTFM1ZzhBM0cyeUJRT2djMkFYVWJ3RTd4bjdqMWRpaHNIZDNMZEpkUlFuelpMbGZ5eEtjdzZHVVBrdVBwQVR6U0J4VGJTSnhmNDkxUGtudzVvaVlLVFRkbHdBOFBfRUtyaHhSZzVwSng1UTBETjBkazln?oc=5"
  },
  "Credal.ai": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 14,
   "yc_batch": "Winter 2023",
   "yc_stage": "Early"
  },
  "Cursor (Anysphere)": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Databricks": {
-  "amount": "$5B",
-  "checked_at": "2026-11-22",
-  "date": "2026-08-18",
-  "headline": "Databricks Raises $5 Billion at $190 Billion Valuation as AI Growth Accelerates",
+  "amount": "$4B",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-22",
+  "headline": "Databricks Raises $4B at a $236B Valuation as It Open-Sources Unity Ontology for AI Agents",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjdtVVBQRnQ0ZjI2aG5WcEtGR2REOEpHRWtGRm9YTDNRWGdWOU45cmZjdmZmM3VRSWxRWFJOSlZrakhmSjdZNDdIV3lkY0EwYUpIX0xiS2J1YXl4RHZ0enM1Q25ZVzJ1MTJuSG1zcXdzQ2VTd1NIZVRLS1FXN1FTWTZfbnA2RVVvSjVLdkVuOXU1V3dLSjdhVG5xcUxRN01hZHJGTXRucW5qLVd6NEtjaUF3?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5"
  },
  "Datafold": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2021-11-09",
   "headline": "Datafold Raises $20M Series A To Help Data Teams Deliver Reliable Products Faster",
   "round": "Series A",
@@ -505,7 +512,7 @@
  },
  "Decagon": {
   "amount": "$250M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-30",
   "headline": "Decagon raises $250M for AI agents, triples valuation to $4.5B",
   "round": "Series C+",
@@ -514,20 +521,20 @@
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRFFtWVpQX01KQTU0dDBfdHFzancxMU5wU01tT1NyRnZKZjI4aEtTd2laaUpPQVQyVmVodG41elkzQ2tGT3dFdi1xSmx4dHdVQVRJdWdpNmJMa1NQeHNSdnBYZjFpcTRKcGlVZ3c4ZWdpaDNDRGRxb0dpcjZtX05tVlB5dVd6ZHlheEJGZHBhSXM?oc=5"
  },
  "Decoda Health": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 19,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
  },
  "Dedalus Labs": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 6,
   "yc_batch": "Summer 2025",
   "yc_stage": "Early"
  },
  "Deepgram": {
   "amount": "$130M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-14",
   "headline": "Deepgram raises $130m at $1.3bn valuation for voice AI growth",
   "round": "Series C+",
@@ -539,11 +546,11 @@
   "yc_stage": "Growth"
  },
  "Deeter Analytics": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "DiligenceSquared": {
   "amount": "$5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-10",
   "headline": "DiligenceSquared Raises $5M to Bring Full-Stack Diligence Automation to Investment Firms",
   "round": "Seed",
@@ -566,7 +573,7 @@
  },
  "ElevenLabs": {
   "amount": "$300M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-30",
   "headline": "ElevenLabs Closes $300M Employee Tender Offer at $22B Valuation",
   "round": "Series C+",
@@ -576,7 +583,7 @@
  },
  "Ello": {
   "amount": "$15M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2023-09-07",
   "headline": "AI reading coach startup Ello raises $15M to bolster child literacy",
   "round": "Series A",
@@ -589,20 +596,20 @@
  },
  "Eloquent AI": {
   "amount": "$7.4M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-09-12",
-  "headline": "Eloquent AI raises $7.4m to transform FS customer ops",
+  "headline": "Eloquent AI raises $7.4m to automate FS customer support",
   "round": "Seed",
   "round_est": true,
   "round_text": "",
   "team_size": 5,
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkdGamM4UkpGdEkya0dsWENkWDl1Y25ScGk1Uk5BRnBWQmxCb3huZHpGSzluX0xVazdmRmtYdS1PdVZMeFJoSFhWaWFfOHFxU3l0QmZ3S24tSmNBSVZERktpS2NraFNtVVpqbmNnZnh6bVgxbGpjZkZVdEJIYmp0bU1TeG02Z1YtLUgxcy1Tck4?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1NMbFFRaURYS0tvOXlYZTlHd0RqajFMVkp3OGRZYVRVbGlXMzdKeGktTHRzbXNQSHJ2Snk5TFZBOVV1b05Zd21MQ3B4V0xDTjhkNFFIa1ZKZWZ3OHMxN2F6WWJMOWlwZmJSc3lreUVWNk50SzF0R2lvb0I3RE16YjFrb2ViYThIVEpQUVhoWkRBWV9yZkg2SWU1em5DZw?oc=5",
   "yc_batch": "Spring 2025",
   "yc_stage": "Early"
  },
  "Elyos AI": {
   "amount": "€11.1M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-19",
   "headline": "YC-backed UK startup Elyos AI raises €11.1 million to build AI agents for trades and field services - EU-Startups",
   "round": "Series A",
@@ -615,7 +622,7 @@
  },
  "Emergent AI": {
   "amount": "$130M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-07-16",
   "headline": "Emergent raises $130 million in Series C funding round led by Creaegis",
   "round": "Series C+",
@@ -627,7 +634,7 @@
  },
  "EnsoData": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-06-25",
   "headline": "EnsoData Raises $20M to Expand AI-Powered Sleep Solutions",
   "round": "Series A",
@@ -637,7 +644,7 @@
  },
  "Evertune AI": {
   "amount": "$15M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-08-12",
   "headline": "Evertune Raises $15 Million Series A",
   "round": "Series A",
@@ -647,7 +654,7 @@
  },
  "F2": {
   "amount": "$24M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-10",
   "headline": "F2 Raises $24M to Deploy LLM-Agnostic Operating System across Private Credit & Commercial Banks",
   "round": "Series A",
@@ -660,7 +667,7 @@
  },
  "FINNY AI": {
   "amount": "$17M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-11",
   "headline": "FINNY raises $17M for its prospecting technology",
   "round": "Series A",
@@ -673,7 +680,7 @@
  },
  "Fanvue": {
   "amount": "$22M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-04-14",
   "headline": "Fanvue raises $22m Series A after scaling to $100m ARR with AI-powered creator tools",
   "round": "Series A",
@@ -683,7 +690,7 @@
  },
  "Fieldguide": {
   "amount": "$75M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-20",
   "headline": "Fieldguide raises $75M at $700M valuation to automate audit work with AI",
   "round": "Series B",
@@ -695,11 +702,11 @@
   "yc_stage": "Growth"
  },
  "Fig": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Finto": {
   "amount": "$3.4M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-07-08",
   "headline": "Y Combinator-backed German startup Finto raises $3.4M, says chose Munich over Silicon Valley",
   "round": "Seed",
@@ -712,7 +719,7 @@
  },
  "Firecrawl": {
   "amount": "$75M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-23",
   "headline": "Firecrawl Raises $75M Series B, Launches Alexandria",
   "round": "Series B",
@@ -725,7 +732,7 @@
  },
  "FirstWork": {
   "amount": "$15M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-24",
   "headline": "Firstwork Raises $15 Mn In Series A Round Led By Earlybird Venture Capital",
   "round": "Series A",
@@ -738,7 +745,7 @@
  },
  "Flagright": {
   "amount": "$12.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-19",
   "headline": "Flagright raises $12.5M for AI financial-crime compliance",
   "round": "Series A",
@@ -764,7 +771,7 @@
  },
  "Flux.ai": {
   "amount": "$5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-11",
   "headline": "Flux Raises $5 Million to Expand AI-Powered Engineering Intelligence Platform",
   "round": "Seed",
@@ -777,7 +784,7 @@
  },
  "Foxglove": {
   "amount": "$40M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-12",
   "headline": "Foxglove raises $40M to scale its data platform for roboticists",
   "round": "Series B",
@@ -787,43 +794,43 @@
  },
  "Garage": {
   "amount": "$41M",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-13",
+  "checked_at": "2026-12-22",
+  "date": "2026-11-16",
   "headline": "Garage Raises $41M for its AI-Powered Marketplace for Fire Trucks and Municipal Equipment",
   "round": "Series B",
   "round_est": true,
   "round_text": "",
   "team_size": 35,
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczRzS1ZFT2w0WTYzSllOdGZMdFprTXo4Uno5OVFoZUc3SExhdm1wZ0FrR2ExaWJIY0pQVmFlbF80ZjBaMmpMREJkNnI5WF8xYTZ4eUJFb2ZvVjRaU2pFdmN3aDY0Uk5mQUZWZW1EUVVzWXlFcDZ1OWNDVm9sdWc1dlJWTzZGOWR2VjdSb2pnS19EU0JUNTY5dS1DYVdLd0FaSGo5bmRuWVhUbUlUZGZrcmg2Y3VvdnRxQU91VDM5Mm9XUHpNVGc?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0IxeFVmdmsyY0JCczFMSXhxM2dyNkNmVGZBeGFvSE11YTE1Ti1KNVpGRzk4UHdvdzh2V1Z2c1FCTnl1VVdGWGlZbXRxSld6aW1Bb3o0QmIyTnRCQlBoME5OV0NQalBXZE0yMXlKTnJkRmNfYVRrMnYxMTIxQXROdnZrMXhiSk5oRURERERZZ2VXZThjRVo4UlV4V2NtNnF2YlFVYzh4UkM4b1Etcjlwd2dGT01QMnpUNS1JRnc2TmJJMW52aC13a1ZrYw?oc=5",
   "yc_batch": "Winter 2024",
   "yc_stage": "Growth"
  },
  "Gauss Labs": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Gecko Robotics": {
-  "amount": "$125M",
-  "checked_at": "2026-11-22",
-  "date": "2025-06-13",
-  "headline": "Gecko Robotics secures $125M Series D, reaches unicorn status with $1.25B valuation",
+  "amount": "$300M",
+  "checked_at": "2026-12-22",
+  "date": "2026-10-20",
+  "headline": "Gecko Robotics secures $300M contract with the U.S. Navy",
   "round": "Series C+",
-  "round_est": false,
-  "round_text": "Series D",
+  "round_est": true,
+  "round_text": "",
   "team_size": 230,
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFMzYjA4blJtZUcwdGJrYzVZcG1TcDRSM091Z1Y3ZlNLVExCUzdURzF1VHV0RHVBaG9xWGI5bngxOWJOSElZNEx3TUdGcU5ZTEFSMF91YVE3aHIxVnUzQXNOY2phQWNqYnhuME1YQk55TEktR21TMk43SVBOdzk4WU9IX0VOSWVVVkVQT1NRLTlYdkRWUmc2NlV0WkRFSXZ1MEZrUTlsWWJMdEtwUDJCWm1HZUdsQTFvMUhFTThuMFBqeEdNaEoxV09SUmtHbGlGZFlTWnZn0gHqAUFVX3lxTE9fa3MtQXJWME1iV19OLTRqdi1idDZRWkMxbEh5RllBX2lsbEJCVlgza1FDR3FMUzRtOVk0LThqb3J3WWw5eTBkY1ZmczVqX1IwUnZMdVZ6QU42X2VJVmJRdWpoc1VYMkVicmMxWW9rOXZteGx5Y29BYUhhbnRwZTFkQ1hwZkVhV2UtU20yWnpxQXoyNGF0d3hGczJXTlZjU3pmSjdINmZ5NXRESHZ1OURIdlN3SG5TYXhiRzREb213YmNtbm5CNFhwRFU2LXpuSnlwRWdOWEZ6clFkMW4wWVF6Q1BSbDN4anA4Zw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3Q4NlZlWjluemdOMzhGTWNWQU5MSXplTnJJNUdHTUxkSDdOV3JmMjRDR18tQmc0eFRSSGdaQUZSWmxWX005Z0dESnpleXhfdHZrR2FoMkpSU3NnbGNybUNYLU91SUpqRDVZTlE5d3drLUZ2RkJUVm8yajYwNFp5U25rRDV5Y1FTZzA0cQ?oc=5",
   "yc_batch": "Winter 2016",
   "yc_stage": "Growth"
  },
  "Giga": {
-  "amount": "$61M",
-  "checked_at": "2026-11-22",
-  "date": "2025-11-06",
-  "headline": "Nexus-backed AI startup Giga snags $61 mn in Series A round",
-  "round": "Series A",
+  "amount": "$465M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-10",
+  "headline": "Modular Data Center Unicorn Giga Raises $465M Series B",
+  "round": "Series B",
   "round_est": false,
-  "round_text": "Series A",
+  "round_text": "Series B",
   "team_size": 30,
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVLVFab1I2aTFlX3BIN3ZWbXNneEFXcHQ0ZEUtSko4S3d5cGZncjRIZl9YNktQSGc3WjJNUnBzeFlEOFU2bFhtdzh5My01bXlDU09yb1hucXltWVJyeDNuek93WmJXYzlLbzBwQWN6dTdLaVlYVDNB0gF_QVVfeXFMTmdhTnYwV2FBbHNYNmNvZ1lnd1E3cVRrLWNIMGRZdjgzdG9GMlQ3b0h5elZ4azRucUY2VEVCd3dOWG1CRWYwN3d1OWpCNFBZZTNLSjk1aWhwOW9KX2xiaFdleFRSelFmUnRjcFhZdXRRalhTaldjdlRmeFd3ZTdWdw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXhJM0E2UkI4ZnBVZ1k1aTIwRnZ5QUtKSnlwUlZZa2MwVmNhUVBlMlAtRFN5SjhlbU8xOHJBSm13MGN4eDlPb2JmcVNoeHBwRUYzMUU1WFFHT2t1czdWTV82dWp6VGJpVTNrNjQxTVVfUnBHWGhOREoyU0h3NWtRYjBTV09EdWtxRHctemJSRGtTb0Z0TFdsQ3NjeVZhSVFmSHdWaC1ydUl0Zw?oc=5",
   "yc_batch": "Summer 2023",
   "yc_stage": "Growth"
  },
@@ -842,7 +849,7 @@
  },
  "Glean": {
   "amount": "$150M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-06-16",
   "headline": "Glean Raises $150M at $7.2B Valuation to Expand Global AI Work Platform",
   "round": "Series C+",
@@ -852,7 +859,7 @@
  },
  "Glimpse": {
   "amount": "$35M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-26",
   "headline": "Glimpse raises $35 million to scale AI-driven dispute automation for CPG brands",
   "round": "Series B",
@@ -865,7 +872,7 @@
  },
  "GovDash": {
   "amount": "$30M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-01-15",
   "headline": "GovDash secures $30M to expand AI-driven government contracting software",
   "round": "Series B",
@@ -878,7 +885,7 @@
  },
  "Grafana Labs": {
   "amount": "$270M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-08-26",
   "headline": "Grafana Labs Raises $270M, Boosting Valuation to Over $6B",
   "round": "Series C+",
@@ -888,7 +895,7 @@
  },
  "Greenboard": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-05-13",
   "headline": "Greenboard raises $20m to launch AI compliance tool",
   "round": "Series A",
@@ -901,7 +908,7 @@
  },
  "Harper": {
   "amount": "$47M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-26",
   "headline": "Harper raises $47m to modernise business insurance with AI",
   "round": "Series B",
@@ -914,7 +921,7 @@
  },
  "Harvey": {
   "amount": "$550M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-12",
   "headline": "US-Based Legal AI Startup Harvey Raises $550 Million at $15.5 Billion Valuation",
   "round": "Series C+",
@@ -924,33 +931,33 @@
  },
  "Hedge": {
   "amount": "$3.7M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-04-19",
   "headline": "Solana DeFi Platform Hedge Raises $3.7 Million to Offer Interest-Free Loans",
   "round": "Seed",
   "round_est": true,
   "round_text": "",
   "team_size": 2,
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk5aNjhHTGdlOWFZUDc1VXpSd1JybElZeDhiZndZMnRMT2F5OTlpemFNalB0bzQ4NV96UmlVWWY3MkRNNVhYM0h5QWNkV2ZuN1JQWXRSTEY3QlViNTMzWjZaeC1uZWV0eTVUQVdvWTQwZy1vaVJWNEdnakpxVjFjSnhtckxuX3dXTG16MVY5T09vLVhkZmc4?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQXA0R1dxam9fYU5LSllVdFktamJ0Zk42UDNHaVhaZ0pHbnVrb2gyb2Z1V29HYm9GTUI5SmRwNWs5amJfYkZ0Nlk0NVJOeFJwcWpiVDVpLWgzUTltMUdiOXlSNE9Lc040dHVoMWJkS1U5Z1FVRGlaNjgzb25Mb0Z3Rmp5Xy13N2pGSHlZ?oc=5",
   "yc_batch": "Spring 2026",
   "yc_stage": "Early"
  },
  "Heron": {
   "amount": "$16M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-07-16",
-  "headline": "AI workflow automation startup Heron lands $16m Series A",
+  "headline": "Heron raises $16 million to automate paperwork with AI",
   "round": "Series A",
-  "round_est": false,
-  "round_text": "Series A",
+  "round_est": true,
+  "round_text": "",
   "team_size": 60,
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeG4zXy05OGx0MG83TzBQbGZhazltQmh3NHo1RmY2elhZVDFXbWwxSEhDMVRjUFhfM1NXWXVvOGpULVJnbE1YeHZsN05vRGRYOTZmemJYTHlRWnZHcG8tWE9Vdmo1ZmRVcHdmZGt1OU1Vd1BmaW1kaDVjWjlQMl9zMHFzUmxTTUZlOTVndHIzN2JSM2Rf?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemFBMnI5cDNoZWIzYnNTRkltdmwwdnBDbGNIMHdlMHVYWWlwOWtSQjVmR2FZcF90TnRfMUs4amkwNW5ZUm9MaDJiNldCdDdJb19SV1VSemxJVVd6YUpXWWZqYjBWLTBxQWNaY01SWThBY3VXb1VzMXp5aUFUTUhubjdkZnAtbThlaE9kc21HR1lrX3BKNWc?oc=5",
   "yc_batch": "Summer 2020",
   "yc_stage": "Early"
  },
  "Humaans": {
   "amount": "£13M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-10-05",
   "headline": "HR platform Humaans raises £13m with backing from Slack CEO",
   "round": "Series A",
@@ -962,17 +969,17 @@
   "yc_stage": "Growth"
  },
  "IDinsight": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Innate": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 7,
   "yc_batch": "Fall 2024",
   "yc_stage": "Early"
  },
  "Inscribe": {
   "amount": "$25M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2023-01-26",
   "headline": "Inscribe bags $25M to fight financial fraud with AI",
   "round": "Series A",
@@ -985,7 +992,7 @@
  },
  "Interfere": {
   "amount": "$5.1M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-15",
   "headline": "Interfere raises $5.1M seed to help teams decode software bugs",
   "round": "Seed",
@@ -997,20 +1004,20 @@
   "yc_stage": "Early"
  },
  "Invert": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 25,
   "yc_batch": "Winter 2022",
   "yc_stage": "Growth"
  },
  "JITX": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 18,
   "yc_batch": "Summer 2018",
   "yc_stage": "Early"
  },
  "JUPUS": {
   "amount": "€13M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-23",
   "headline": "JUPUS raises €13M Series A to scale its AI assistant for law firms",
   "round": "Series A",
@@ -1020,7 +1027,7 @@
  },
  "Julius": {
   "amount": "$10M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-07-28",
   "headline": "AI data analyst startup Julius nabs $10M seed round",
   "round": "Seed",
@@ -1033,7 +1040,7 @@
  },
  "Juna AI": {
   "amount": "$7.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-11-18",
   "headline": "Industrial AI startup Juna.ai raises $7.5M in seed funding",
   "round": "Seed",
@@ -1042,24 +1049,24 @@
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZERnT3hxUkRSYWhIbWhVdzhGY2hOUFlNcFc4V090cTMySlJZVVBJaTVnd1J1NjA1VUc4aGdaN24tV0hpT2owNDc3WXFjb2VZQWFFS2w1NTlTeTZ1TWFQd1NoQkpFUU9KaTYwakYxcm1tVFZqNTR3Tk14bXZKWDMxcU13TTZPSFFpQm01aDMwb0E3ejJyaFE?oc=5"
  },
  "Kepler": {
-  "amount": "$8M",
-  "checked_at": "2026-11-22",
-  "date": "2026-09-01",
-  "headline": "Indian Space Startup Kepler Raises $8M to Build 6 Defense Satellites",
-  "round": "Seed",
+  "amount": "$615M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-07",
+  "headline": "Kepler raises $615 million to build satellites and space data centres, eyes Canadian defence contracts",
+  "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3QzYllqQjBVOTNYaWp5RDBUVGE2bHR0aUxCc194dlB4MTVLam90bWJaNWMtSlZqM2RUQVpnem8ybWlNb0FPOFljalNCUDQtVUNBQmNGY2hYenNpeS0tU1dmcG5lM1cxbENwa0t5X2ZIVzA2ME0xYzEtRHJnNnp2Yy16QTlkaHZWLXZIMUJ5VGg1VGZzMmUzaVhOM2NFWEk2REtweXFEWFpUaWNRUzB4d213aHZDWTQtSE15cHpVcUd0dw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGhEblNUWEV6a0FROVl3YnJsclhYNGJkR0ZZeFNMYVhoeG16aFQ0TkdmRV84eHgtY3RVZ1dvVFVaYTdqZWdraGo2cDI1Nnh0eGY5SmxJTXRLeXdfd1ZwVDA5ZkktaUg0X28xdEc2YUp3RmhnZFBzRFFlSDliYWxkYUZGUFlsb181WFlsRDhMX21HV1h3SE12NFNIN2pfR3NPcE1zenRFZHJfU2pMbmdGVnVyV2l6MFNjRHRkM19ZVkVHMWlpVndqTlBQZGwtWkttWlE?oc=5"
  },
  "Kinelo": {
   "checked_at": "2026-12-12"
  },
  "Kraken Tech": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Krea": {
   "amount": "$83M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-04-08",
   "headline": "Krea bags $83M to unify GenAI tools for creatives",
   "round": "Series C+",
@@ -1069,7 +1076,7 @@
  },
  "Laminar": {
   "amount": "$3M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-17",
   "headline": "Agent debugging startup Laminar raises $3M seed to tackle the observability gap in AI agents",
   "round": "Seed",
@@ -1082,55 +1089,55 @@
  },
  "LangChain": {
   "amount": "$300M",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-18",
-  "headline": "LangChain Raises $300m At $3bn Valuation In Series C Round",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-15",
+  "headline": "LangChain Raises $300M to Enable Every Company to Own Their Intelligence",
   "round": "Series C+",
-  "round_est": false,
-  "round_text": "Series C",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVzlFd2U1clJmVzhzdjlUYndsdXI5UzlEMFZ2QUlSZlBnVjZsRDFSOS1qdEh3cGVVbU9FU2ktTnJFTk5sU3NHREx6Nl96aHM1bXJKSEN4c0ZyRDc0VzBNUnBQdDhwU29uVmhwbmRFX0RVSHgzM0J6Z1AyM25tV3NxWFRxUGVVRkM1NElScnlSSnhLQ0c0Rmt2ZVhrcnhFVV81UzRoQlVmZDQ?oc=5"
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVDhSbVdEckFoYWl4dGZkbnZfaGdlQm9NWVBBc3lmbnJZSjVrVFo4UXF6ZWhLU1ZnSnVtalRwc1FwR3RGOXVyWE9BSVpsem5KZEg0dFFkXzBtUk5CUFd1Q2Ftbjg4LTVJR1ZjVGs4ZGJySm42VW1vVjVqVHR3VC1WTDAzNEZrdTFRY2l1ZmVpUGNFMjhqVi1MbXFPQ0g1UnBDa2NUSDI3c3A?oc=5"
  },
  "Langdock": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 65,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
  },
  "Lapel": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 14,
   "yc_batch": "Spring 2025",
   "yc_stage": "Early"
  },
  "Latent": {
   "amount": "$80M",
-  "checked_at": "2026-11-22",
-  "date": "2026-03-23",
-  "headline": "Latent Raises $80M For AI Medication Approval Platform",
+  "checked_at": "2026-12-22",
+  "date": "2026-04-08",
+  "headline": "Latent Raises $80M to Expand AI Medication Access Platform",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
   "team_size": 50,
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFJSQkhOTUtmQVRYbXY2NnBnaGd3TkUyOUUxeE1CdnVGNEYyZG5SR0VCaS1qRzRGSHQ0RTBGVnpteElHRGJBTk50V0VjNjVUaVo1RlBJZTVyN2F2WUxNZUN3Q1JWU3FEczhTcW1kMGdET2pQaTJNVHY5aVdaOUNRaEQyS3JWSGcxOFZvSDVTbE92V0ZmMmxvcWJ2bw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWcmlhVl9kSHRBWTFfZDFDRTFzWUJmRW1UMzNQcGk5TndxNTRZRXV0Rk9zNFU3VnZQU0lqeHlkdWhnTVhiMWZ0VlVySjRweFI4TkNNQtIBVEFVX3lxTFBWcmlhVl9kSHRBWTFfZDFDRTFzWUJmRW1UMzNQcGk5TndxNTRZRXV0Rk9zNFU3VnZQU0lqeHlkdWhnTVhiMWZ0VlVySjRweFI4TkNNQg?oc=5",
   "yc_batch": "Winter 2023",
   "yc_stage": "Early"
  },
  "Legion Health": {
-  "amount": "$16M",
-  "checked_at": "2026-11-22",
-  "date": "2026-07-01",
-  "headline": "Legion Health raises $16M of planned $25M round",
+  "amount": "$17M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-04",
+  "headline": "Legion Health Raises $17M to Expand AI-Native Psychiatric Care and Northstar Platform -",
   "round": "Series A",
   "round_est": true,
   "round_text": "",
   "team_size": 11,
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdTdXczVySEI0eFlnSTd1SUYwOU5mUGFGTDF1dmFwdFRybng0TFVrX2J4RWFVTjJoZE9fd1FJMUdaUjRMY0xKRWsxNVZjQlJxRzdxclV2azl4MVk1dmVMSURZWXhmQ09DYjMzd25TYm1jako2NlNVRm5Ea2Y5elRHdDlIWGdqQQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRjRTVlNzeVF3ZWs2YlFuREVBQ19lWURUd2Yxa2dIb3ZXdDgtUFpJLWZHMEdnTGVxaGd1T2w0VXhmRkRzTVRFSkNEdWJEWkVZRHRGQ3N1OTFwcUpYRDVmWnRsNExCc1JxT3RZMWVYREc5SlNfSF9uNGFlTE40LTNXdVczd0hVWmZYV050N1FUV2UtQ1FqTEx3NV9SSHM2X0pqWVpaM0lWUjZ0bXdlSzVBV2pR?oc=5",
   "yc_batch": "Summer 2021",
   "yc_stage": "Growth"
  },
  "Lightning AI": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-11-22",
   "headline": "Lightning AI secures $50m to enhance AI development tools",
   "round": "Series B",
@@ -1139,20 +1146,27 @@
   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YbGpNN0UzcE5EQ0t0MVBCYWxibGNIOUtTSVlzQ0w4YXNQNzdvMjQyNWdZQm1NM1IyZDZ0a1lYX2h6d1N6dDZhLU9oWm05c2U0Mi1SZlJrT2drOTV5ODJNZjlHZXE3VFE?oc=5"
  },
  "LiteLLM": {
-  "checked_at": "2026-11-22",
+  "amount": "$24.7M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-14",
+  "headline": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+  "round": "Series A",
+  "round_est": true,
+  "round_text": "",
   "team_size": 20,
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40NjYzUnk0Qm01ZWIwNENiaVpQQWRpNTkyWC1yQm5zb2xRaklYMUlHb2c5dDN5bUNMVG5vOVRWaDNhZkg0QkFra3hacWYxMDBTZHIxTV9lZHR5WkxsLXNRX0pSNDFYZGtsRHRYMWZIaVE2dl9BWDhnUDZ4TlU?oc=5",
   "yc_batch": "Winter 2023",
   "yc_stage": "Early"
  },
  "Litmus": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 4,
   "yc_batch": "Summer 2026",
   "yc_stage": "Early"
  },
  "LiveEO": {
   "amount": "€28M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-05-29",
   "headline": "LiveEO Raises €28M To Expand AI Infrastructure Monitoring",
   "round": "Series A",
@@ -1162,20 +1176,20 @@
  },
  "LiveFlow": {
   "amount": "$13.5M",
-  "checked_at": "2026-11-22",
-  "date": "2024-09-24",
-  "headline": "LiveFlow Raises $13.5 Million for New Accounting Automation Products",
+  "checked_at": "2026-12-22",
+  "date": "2024-09-25",
+  "headline": "Accounting automation platform LiveFlow raises $13.5m",
   "round": "Series A",
   "round_est": true,
   "round_text": "",
   "team_size": 51,
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenFGQ2NHa1JLVHN0T1Z6czA4OHVfMGpZTTJrNEpQS3A0Skg0ZHpVVGRqYUtCdy02WkQtdVpGNVVYS25mSi1ReFNLY1RrUXNOWGY5dmVKWUIxUnRuX3FxV0c2bTRVbmNHaVI5ZGJIdjdVVENZZ1Rzek5DS0YtVXhFdmNacjZER2VFTDlueVR0SXdLLUh4R2puM1BBTUhvRWVfOTBLOF91dFo1cjVGelJzSUZaRlRDQ3VZUG40WDVVWQ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05LVlZTUtucF9oZXp5MXlMV3JEX2RUM1RGYUpPUUw4UG9yaHNBUDZmSUhzRldMWXJoVy1reko4M25uZEhraGtrV1VyaTh4cDRSUWxvUC1kTktORFg3b0JyZEdNMHRlV2dCaEwyVm11X2VQNHhXQVI4?oc=5",
   "yc_batch": "Winter 2021",
   "yc_stage": "Growth"
  },
  "Lucis": {
   "amount": "€17.3M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-05-26",
   "headline": "YC-backed French preventive health platform Lucis raises €17.3 million Series A led by Singular - EU-Startups",
   "round": "Series A",
@@ -1188,7 +1202,7 @@
  },
  "Mach9": {
   "amount": "$34M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-24",
   "headline": "Mach9 Raises $34M Series A for AI CAD That Turns LiDAR Scans Into Civil Engineering Drawings",
   "round": "Series A",
@@ -1201,7 +1215,7 @@
  },
  "Mashgin": {
   "amount": "$62.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-05-10",
   "headline": "Self-checkout tech maker Mashgin raises $62.5M",
   "round": "Series B",
@@ -1213,17 +1227,17 @@
   "yc_stage": "Growth"
  },
  "Mastra": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 30,
   "yc_batch": "Winter 2025",
   "yc_stage": "Early"
  },
  "Matterworks.ai": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "May Mobility": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2019-12-04",
   "headline": "May Mobility raises $50M to develop autonomous shuttles",
   "round": "Series B",
@@ -1236,7 +1250,7 @@
  },
  "Mem0": {
   "amount": "$24M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-15",
   "headline": "Mem0 Secures $24M to Advance AI Memory Technology",
   "round": "Series A",
@@ -1252,7 +1266,7 @@
  },
  "Mercanis": {
   "amount": "€17.3M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-06-18",
   "headline": "German AI startup Mercanis raises €17.3 million for its Agentic-AI procurement solution - EU-Startups",
   "round": "Series A",
@@ -1262,20 +1276,20 @@
  },
  "Mercor": {
   "amount": "$750M",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-14",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-01",
   "headline": "Mercor lands $750M funding round, valuing staffing platform at $20B",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTZLX3Z4c3JkblNZVzdlalFBQ1lyU1AwMVJNc0tmTDQtRWxHMEltaUhaSU5CTkp1SkdvN0ZqWnpvRFVEd0pVSE5VUVpqaU5EZWJqRGRoLXBaaUh6M2p1djNsRUNPckUzZzN5dTMzREY0VFVEWFU2b2ZCMUZzcFVWWHRBY3hHVmlMOTloMnlvYnhmeG14ZkttRGRPM2I3X1pYcVB5XzNCc2VMMTBEUEhyM0w3RDVBMkl4U09kLQ?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjF4QkdVdUZ1VE5uYTVCOUpZWkNPb0Q0QlNYU0p4Vnk2YkE0dGNXNHBpanJtVmxEbEFiWGdDU3pFNFlNN1FNUnVHZWt2SjdxRzBBSmtFajJOdWo5dnJVMUFxbVQ3Y3REZ1VZZm0tZDRwbkhockxVbFdpTTFNVkZUMWRMaV9SN1JiRGVtYk5MZGdTVlVKM0M3R0kwS1N5UzRtcXE4eTdUTXBaUGZCelA1OHRkUmczRkYtS21IQjAxdG0yakhj?oc=5"
  },
  "Meticulous AI": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Metriport": {
   "amount": "$26M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-12",
   "headline": "Metriport Secures $26M Series A to Build Open Patient Context Layer",
   "round": "Series A",
@@ -1287,21 +1301,21 @@
   "yc_stage": "Growth"
  },
  "Mistral AI": {
-  "amount": "€3B",
-  "checked_at": "2026-11-22",
-  "date": "2026-10-11",
-  "headline": "Mistral raises €3B as Europe's AI champion courts China, Microsoft and Samsung",
+  "amount": "€229M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-17",
+  "headline": "Mistral AI secures €229m in state-backed debt funding",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnBwa3pVRlJrazdxNmg1aHdRVU16ckRpcHF3S1FweHpVaG93cUxrTm93SHhnTDQ1LWpqa3V2VG9EdFo2WmdLcFNVMExvVmN4U0dRQjAxWlI5cUFOdzNnZ3hDQlZGdFZVZXJCdmtQZmJaWHlmMVZqaWtlSlhGampWVnI4UjNIZEpkbkdnTjRWUDk3Slo4YmE2aktzZ1NlWkxfT2dKNHgyaTRKeE5TbFJr?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1M0NFBnVlduVGVNV2ZEblpOa2ItQno3LTFqZjRLcmRycWZjRDRKTzBxcTdmdm9taFpzQmRVa2o5eEhJSzdGLVRycS1vODRDRUhsZDlHSGtjd3RJSG1Oam00UEo4NmpIVzJleDJKd3JHMi1vdHdfeVdkLXQtUTJpd1Iza2xHbS1WVWd1UDA2UEtFU0NUeGZxMWNfOW8?oc=5"
  },
  "Mithril": {
   "checked_at": "2026-11-27"
  },
  "Modal": {
   "amount": "$750M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-15",
   "headline": "AI Inference Infrastructure Startup Modal Raises $750M Series D",
   "round": "Series C+",
@@ -1311,7 +1325,7 @@
  },
  "Momentic": {
   "amount": "$15M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-24",
   "headline": "Momentic raises $15M to automate software testing",
   "round": "Series A",
@@ -1323,11 +1337,11 @@
   "yc_stage": "Early"
  },
  "Mubit": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Mutiny": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-04-20",
   "headline": "Mutiny raises $50M to personalize website copy with AI",
   "round": "Series B",
@@ -1340,7 +1354,7 @@
  },
  "NODA AI": {
   "amount": "$25M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-26",
   "headline": "NODA AI Raises $25M Bessemer-led Series A at $125M Valuation",
   "round": "Series A",
@@ -1352,11 +1366,11 @@
   "checked_at": "2026-12-11"
  },
  "Neo.Tax": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Neon Health": {
   "amount": "$6M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-09-02",
   "headline": "Neon Health raises $6M for AI to help patients access specialty drugs",
   "round": "Seed",
@@ -1382,7 +1396,7 @@
  },
  "Nuance Labs": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-15",
   "headline": "Nuance Labs Raises $50M Series A to Build the Foundation Model for Human Conversation and Expression",
   "round": "Series A",
@@ -1391,7 +1405,7 @@
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FWEphNUotZUk1TUZENk9FX1FSeVVIVWRkczE2M0xxUGJHYmpkaUxzSDRHVnljeDFva2htUkh0SVU2bmVzV0V6ZndVbmNUV3RobTBz?oc=5"
  },
  "OffDeal": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 25,
   "yc_batch": "Winter 2024",
   "yc_stage": "Growth"
@@ -1400,23 +1414,23 @@
   "checked_at": "2026-12-17"
  },
  "Ojin": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "OneSchema": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 20,
   "yc_batch": "Summer 2021",
   "yc_stage": "Early"
  },
  "Oneleet": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 75,
   "yc_batch": "Summer 2022",
   "yc_stage": "Growth"
  },
  "Onos Health": {
   "amount": "$17M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-08-29",
   "headline": "Onos Health Raises $17 Million Series A As AI Platform Cuts Behavioral Health Program Costs More Than 6%",
   "round": "Series A",
@@ -1425,45 +1439,45 @@
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0F2X04tZklON2V6dkNHblk0SWxpbEdSMXJ2dUZRT1lHc3VyUW1UZURmaTVubVl4ZjluN1BsWDlOLXhrSkxnSUVXSUpqNkFKV0JqVWZGaWZPR01QWTNkSjJ3WmNwZGNOcUNzUVRFZUxodlV5UUp6ZHk1VGc1NGw5d3Y1ano3Ml9LcGxYeS11WWIyWUpIazdNWDd0QlJLY2FhMTFRS0JnUktDV3VSY0xuS2JYQmIwMnNld0RqNjE4MNIBxAFBVV95cUxNYlNBMG52cWM5dHhkelZtRWV1QjVMT2p0dGVoUzlicF9IYzFZTXFZRlUwMEFvMjU5eWVJRVJ3aXhJUzc3THZIZnBBdVJMc1p1c0xWcm9fc18xVklzY0VEdlh4VXhsaUI1TFFfS18zZ3hkRlNvMFV2QmcxVE50MkwwWHBySU56QURfemtja1dIZVMzV2FaS1NKMVJkcnhITzd2RDZXd2FwMC1fQVdIaklRd0NTVDFQcmY1Q3RMQ3daNnY0U1hF?oc=5"
  },
  "Open": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 22,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
  "OpenAI": {
-  "amount": "$11B",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-08",
-  "headline": "OpenAI gets $11 billion funding at $1.25 trillion valuation, source says",
+  "amount": "$15B",
+  "checked_at": "2026-12-22",
+  "date": "2026-11-12",
+  "headline": "OpenAI raises $15B at a $1.25T valuation, sources say. What it means for the IPO",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlpNRm5XVy11c3hLY0NRdjh2T3VmOE1LOWQ2LXlvcFhmZlFJYkQya3N3QWxud2UteUZpWVlCTXVHUXZZTjIwRlVQaUhqOGhyM2lDaDJTSGcxMnE5MzhOZ1NHYlJIc1p5bHRxaVZjZDd4MFY2RWMtRkNlYkhSVkdpMlRBWi1PYUNmZGNydXZnOTZFMTFoOHR0azBpUlU1aHpVdFA4dlhCV0dDNm91VE0xSVg0bXZhcF9jaVAzcXYzaldOdw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0FjRnJvRWlLTW1qLW8tTHVCak1pa0pWb1kwR3h4MzRzRVBjM3ZyMHFPaWNEX0hYbEVxNFFqV3RFc3c3UkJsQXFVNEs5VDJPMWg4RHR4TzU3dE5UVlNJM3BDT1Rxa2JiNms5SW91bm1ybzRLNzNHT1pxVlZNM1FDU3pxZF9NaVg5cUw0Rk43VG12QUdWTkNzbWozZkRRRUJBakZRZEhiZjNhdUQzR3luMjR5cw?oc=5"
  },
  "Oscilar.com": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Outset": {
-  "amount": "$30M",
-  "checked_at": "2026-11-22",
-  "date": "2025-12-11",
-  "headline": "Outset Secures $30M to Expand AI Customer Experience Platform",
-  "round": "Series B",
-  "round_est": true,
-  "round_text": "",
+  "amount": "$80M",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-03",
+  "headline": "AI Customer Interview Platform Outset Raises $80M Series C",
+  "round": "Series C+",
+  "round_est": false,
+  "round_text": "Series C",
   "team_size": 120,
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmhKV1FMb3JXTWNLSVlYTVEtZkFaLWR2LWNNRmNzdWY5eVByVnpGNkZ4c2ZGOVM5aTZQSUkweEJrbDFDY0RVVlRQVUhmYnRKZzJkMU5FdFE1MHZLUzJmSGE5enp4ajdSR010dlp6b1JVSEhZdHNUMmFTeWRWb0phTGQta3cwaS0tWTBGZnZURHZ0YTF3RU5PMEFIZEVaZw?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLaU1fYXBDTkdnNEFnZXFvWHJMbzZpdXNNdGVXYTQ1RWZUUTB2elc4QWJKdk1MUlJUUmFIY1dTWXRUQXM5RzNtdTZFT3VicVlVNUxZ?oc=5",
   "yc_batch": "Summer 2023",
   "yc_stage": "Growth"
  },
  "Overview": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 40,
   "yc_batch": "Winter 2019",
   "yc_stage": "Growth"
  },
  "Pantograph": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Parallel": {
   "amount": "$100M",
@@ -1480,7 +1494,7 @@
  },
  "People.ai": {
   "amount": "$100M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2021-08-17",
   "headline": "People.ai Secures $100M In Series D Funding",
   "round": "Series C+",
@@ -1493,7 +1507,7 @@
  },
  "PermitFlow": {
   "amount": "$54M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-12-09",
   "headline": "PermitFlow Raises $54M to Cut Permit Approval Times from Months to Days",
   "round": "Series B",
@@ -1505,14 +1519,14 @@
   "yc_stage": "Growth"
  },
  "Perplexity": {
-  "amount": "$1.5B",
-  "checked_at": "2026-11-22",
-  "date": "2025-09-11",
-  "headline": "Perplexity AI Raises $1.5B in Total, Now Valued at $20B",
+  "amount": "$35B",
+  "checked_at": "2026-12-22",
+  "date": "2026-12-14",
+  "headline": "Perplexity Closes $35B Round as Nvidia Takes Substantial Stake",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sZWJzQnVrUjRuMEduYUxTYWxvalFLeWZFTF85eUJ3ZUU5am9GVEZNbFRqUXRMbGtMZzBGYzRuc29PRmp5aXpxeHdvbTJZdmROME82TWRUblFmS29DcHlOdUFUSEZqU092Tks5aVZlNmxSWm9fOTlxcFlB?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DYUNGTzdrQW9sU3l4MnJlVzdzRjJwZV9RUXBUcUdQalV1dm9ycWt2N0dpVmpSb2hrb3lUeGtzT3gzRDh2RmVkMG8tWjNSZmhzSTI0cG5nYm5KdWNwN3VQZjM1QkdGOHdudjhzYldfUnBtQTBfUGc?oc=5"
  },
  "Pharos": {
   "amount": "$5M",
@@ -1529,7 +1543,7 @@
  },
  "PhysicsX": {
   "amount": "$300M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-19",
   "headline": "PhysicsX raises $300 million at $2.4 billion valuation: How this London AI startup is revolutionising engineering",
   "round": "Series C+",
@@ -1539,22 +1553,22 @@
  },
  "Pickle Robot": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
-  "date": "2024-11-20",
-  "headline": "Pickle Robot closes $50 million in Series B funding",
+  "checked_at": "2026-12-22",
+  "date": "2024-11-21",
+  "headline": "Pickle Robot secures $50M Series B, orders for over 30 unloading systems",
   "round": "Series B",
   "round_est": false,
   "round_text": "Series B",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pZ1ZiUDNzMHA0d0sxamhIOE9hdFNRZlhSb3FoMnVhOVhYUUNGUzZmMFF4YjI0cUF6YTZYR1VRQUZiNjNPMzcwTmV1WXNteDVLcGdvRzhaMnJzX0o3eFJBQTVWT0M0RE5oT2d5UXg0ZzUzTHhKOU5ocUJWX0R2UGc?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYWxoMkJZYS1HMWU0bHdxQmwxZWhTMHhFdEZsVmo4aEJVR3ZWclZlU3FNWU5CcEZaQV9PVjRtWnVqWm9jeDkxczlqQ3k0cjVYR2QwUzY4dUxNSjFQMXpLV1BZVXdSMk1wVkhKcHFfS3FETkEtSmdHekRBZTZwTzVtX2VLNERSTE1DNW1HTHNkemp1azRqTTY4UXlaeTFmSjRCVjd3VQ?oc=5"
  },
  "PicnicAI": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 100,
   "yc_batch": "Summer 2014",
   "yc_stage": "Growth"
  },
  "Pivot Robotics": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 10,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
@@ -1567,7 +1581,7 @@
  },
  "PointOne": {
   "amount": "$16M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-24",
   "headline": "Legal Timekeeping Startup PointOne Raises $16M in Series A Funding",
   "round": "Series A",
@@ -1589,14 +1603,14 @@
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGU5d0M3Mjh3Wk9GbkgwdEtJZkx2SDlGVVNrdTdseS1PeGctSWhieXFSaWUzZWtpVkEzQnd3RGpJMXRENllGa21ISkdPdTB2ZDl5WEFOcEdfdmw0cWg5bG1zcno4WE96c0FuYkdoZXI5WmhicE9nSERDdlRKSWoyUGQycU9ZN015RnUzZlBfZ2RhYUxKbFRvemluLUdmbmF4NVlwTDNRUW5TYjZNclJNcy12MkhJNkZrdkZfVVZoSzZBSU1HczJCYkVlY3BVTWJ4M0dDYmxUa3E3Zw?oc=5"
  },
  "Popl": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 60,
   "yc_batch": "Winter 2021",
   "yc_stage": "Early"
  },
  "Prior Labs": {
   "amount": "€9M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-02-05",
   "headline": "Prior Labs raises €9 million for foundation models for spreadsheets and databases - EU-Startups",
   "round": "Seed",
@@ -1606,7 +1620,7 @@
  },
  "Prodigal": {
   "amount": "$12M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2021-07-22",
   "headline": "Prodigal Raises $12M to Give Lenders Actionable Insights, Streamline Their Operations Using AI",
   "round": "Series A",
@@ -1619,7 +1633,7 @@
  },
  "Promise": {
   "amount": "$25M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2022-02-24",
   "headline": "Tech Platform Promise Raises $25M in Series B",
   "round": "Series B",
@@ -1631,11 +1645,11 @@
   "yc_stage": "Growth"
  },
  "Prompt Health": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Prosper AI": {
   "amount": "$30M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-24",
   "headline": "Prosper AI Raises $30 Mn in Series A to Expand Healthcare AI Operations Platform",
   "round": "Series A",
@@ -1650,23 +1664,23 @@
   "checked_at": "2026-12-02"
  },
  "Pump.co": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 75,
   "yc_batch": "Summer 2022",
   "yc_stage": "Early"
  },
  "Quadrature": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Qventus": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 230,
   "yc_batch": "Winter 2015",
   "yc_stage": "Growth"
  },
  "RADAR": {
   "amount": "$170M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-19",
   "headline": "RADAR Raises $170M as it Brings Physical Retail Into the AI Era",
   "round": "Series C+",
@@ -1689,7 +1703,7 @@
  },
  "Radical AI": {
   "amount": "$55M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-07-22",
   "headline": "Radical AI Lands $55 million To Apply AI To Materials Science",
   "round": "Series B",
@@ -1699,7 +1713,7 @@
  },
  "Radical Numerics": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-15",
   "headline": "Radical Numerics Raises $50M in Seed Funding",
   "round": "Seed",
@@ -1709,7 +1723,7 @@
  },
  "Raindrop": {
   "amount": "$35M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-17",
   "headline": "Raindrop raises $35M Series A to catch AI agents going rogue",
   "round": "Series A",
@@ -1724,20 +1738,20 @@
   "checked_at": "2026-11-28"
  },
  "Reacher": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 10,
   "yc_batch": "Summer 2025",
   "yc_stage": "Early"
  },
  "Ready": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 75,
   "yc_batch": "Summer 2020",
   "yc_stage": "Early"
  },
  "Rebar": {
   "amount": "$14M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-11",
   "headline": "Rebar Closes $14M Series A Led by Prudence to Rapidly Scale its AI Platform for HVAC, Electrical and Plumbing Industries",
   "round": "Series A",
@@ -1747,7 +1761,7 @@
  },
  "Recall.ai": {
   "amount": "$38M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-09-05",
   "headline": "Recall.ai lands $38M to unlock spoken data at scale",
   "round": "Series B",
@@ -1772,13 +1786,13 @@
   "yc_stage": "Growth"
  },
  "Relling": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "yc_batch": "Summer 2025",
   "yc_stage": "Early"
  },
  "Replit": {
   "amount": "$400M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-01",
   "headline": "Replit raises $400M as AI coding shifts from “editor” to “agent”",
   "round": "Series C+",
@@ -1787,13 +1801,13 @@
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQlBaY3c1ZVU1STE5b2NielVhXzhqMXdfODE1RWNvNWRDdlBMY05xb0lCRjRRek9OV2VxOF9sUXVQUEUzZUN5UnRCZjlxUGN2RTNFeHJyT28yeDlJYnZ4ZU85RzlReVJmM3pwUDlBc3ZSX1dHaGJHUHI1bXJvaEg5cTlhNjBOVFVDWlkteUJoRXhOWXBwa3d1WTFaTVdzV19sS1JpbExIdw?oc=5"
  },
  "Replo": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 20,
   "yc_batch": "Summer 2021",
   "yc_stage": "Early"
  },
  "Retell AI": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 50,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
@@ -1806,7 +1820,7 @@
  },
  "Roboflow": {
   "amount": "$40M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-11-19",
   "headline": "Vision AI training and deployment startup Roboflow raises $40M",
   "round": "Series B",
@@ -1818,11 +1832,11 @@
   "yc_stage": "Growth"
  },
  "Robotics and AI Institute": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Rollstack": {
   "amount": "$11M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-10-21",
   "headline": "Rollstack Raises $11M Series A to Automate Your Presentations with AI",
   "round": "Series A",
@@ -1835,7 +1849,7 @@
  },
  "Runway": {
   "amount": "$315M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-10",
   "headline": "AI video startup Runway raises $315M at $5.3B valuation, eyes more capable world models",
   "round": "Series C+",
@@ -1845,7 +1859,7 @@
  },
  "SalesPatriot": {
   "amount": "$5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-30",
   "headline": "Polish-American startup SalesPatriot secures $5M to expand AI-driven defense procurement platform",
   "round": "Seed",
@@ -1858,7 +1872,7 @@
  },
  "Salient": {
   "amount": "$60M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-08-01",
   "headline": "Salient raises $60m to automate loan servicing with AI",
   "round": "Series B",
@@ -1877,7 +1891,7 @@
  },
  "Scale AI": {
   "amount": "$1B",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-05-21",
   "headline": "Scale AI Raises $1B In Accel-Led Round; Hits $13.8B Valuation",
   "round": "Series C+",
@@ -1900,7 +1914,7 @@
  },
  "Second Nature": {
   "amount": "$22M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-17",
   "headline": "Second Nature raises $22M for its AI sales training platform",
   "round": "Series A",
@@ -1910,7 +1924,7 @@
  },
  "Seeq": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2024-08-06",
   "headline": "Industrial analytics startup Seeq lands $50M to continue its growth",
   "round": "Series B",
@@ -1920,7 +1934,7 @@
  },
  "Shepherd": {
   "amount": "$42M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-03-25",
   "headline": "Shepherd raises $42m in Series B round for insurance platform",
   "round": "Series B",
@@ -1933,65 +1947,65 @@
  },
  "Shield AI": {
   "amount": "$2.5B",
-  "checked_at": "2026-11-22",
-  "date": "2026-11-06",
-  "headline": "Shield AI Raises $2.5B to Buy Echodyne for $5.3B",
+  "checked_at": "2026-12-22",
+  "date": "2026-11-09",
+  "headline": "Shield raises $2.5 billion to finance major Echodyne acquisition",
   "round": "Series C+",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjJJeDdsenV2YVM0OUNzVWRJbC16c1V4RFlvRWhnNlgwRmpCYUlzcGZ0MmNubVBQNnZVOHl3VE9OdVZRa0NxVE5TU25vSHBUVGdSdVJjMzVFajlpMUYyRThxbzN0TFVXdktzR1BLZElJU0JrT0hjcnNZbnRGaUJwNDh4dkdXUQ?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5T01lVzZUdWQzRGduMDc3dENaWURoOXpRX3Z0b3JxeWdtUi03aFNQRDIyVGVSVGR4LVoyUTJLbTVEN19JNUd2Uk9SWm92SG94b05wTjVwYk5vZXppQ0NyTjNHV3ByWldSZnQzSk1VSWRSdHZzTTZYTg?oc=5"
  },
  "Short Story": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 120,
   "yc_batch": "Summer 2019",
   "yc_stage": "Growth"
  },
  "Sierra": {
-  "amount": "$950M",
-  "checked_at": "2026-11-22",
-  "date": "2026-05-05",
-  "headline": "Sierra raises $950M at $15B as AI customer agents move to the enterprise mainstream",
+  "amount": "$1.75B",
+  "checked_at": "2026-12-22",
+  "date": "2026-11-30",
+  "headline": "AI platform Sierra raises $1.75 bn in Series F, doubling its valuation to $30 bn",
   "round": "Series C+",
-  "round_est": true,
-  "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTdjZkJuX0RWXzlHbk9FSEJhaTU0UXpCc3ZGVlA2Tk5NNmZ0SlhPZ2hxYlpzZmhjb3VVbzAxbHkzTkNRSmo4WnBTdkZXaVhyMURkUHpoRkRrWFNYQmNEWkstTmhPSlpoWWMxYzM0V3ByblNwWDZELUo2TVFjMEtURWoydDNoVnVMcXBkSTNNZ0M4TE9fakJnNXVUR04wT3pvMXVQc2NqUXk5V2R5M19TQXlVbUprQQ?oc=5"
+  "round_est": false,
+  "round_text": "Series F",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IcFQ2dEZJLWY1dThOV1I0X3B1U3JpMTJsek9jeFpCYTZDTmpkdkpoQnk4cmNKMGl6R0o0eWFWVzR4M3V0VzBzQ0h3aENtdHFDLU9mcTc1TjQ0WTJHYXdzU25CY1NDSHE5a19UMkhmUEcwNy0zbnMxcnk0TGU?oc=5"
  },
  "Sieve": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 34,
   "yc_batch": "Winter 2022",
   "yc_stage": "Growth"
  },
  "Sift": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "yc_batch": "Summer 2011",
   "yc_stage": "Growth"
  },
  "Signal 1 AI": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Sim": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 10,
   "yc_batch": "Spring 2025",
   "yc_stage": "Early"
  },
  "Simple AI": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 11,
   "yc_batch": "Summer 2024",
   "yc_stage": "Early"
  },
  "Skyways": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 33,
   "yc_batch": "Summer 2017",
   "yc_stage": "Growth"
  },
  "Slope": {
   "amount": "$30M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-04-11",
   "headline": "B2B payments platform Slope secures $30m funding to build out AI tools",
   "round": "Series B",
@@ -2010,7 +2024,7 @@
  },
  "Sola": {
   "amount": "$35M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-09-04",
   "headline": "Sola Raises $35M to Ramp Up Its AI-based Cybersecurity Tooling",
   "round": "Series B",
@@ -2026,7 +2040,7 @@
  },
  "Sourcegraph": {
   "amount": "$23M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2020-03-03",
   "headline": "Sourcegraph Raises $23M in Series B Funding Round",
   "round": "Series B",
@@ -2035,20 +2049,20 @@
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3U0MktfekxPeVZ4N1VfOURfQVpMUDJDSGdQZDFXcUhDR3NpdDBNRnpiTUlkMGEwX0J3bG1Ub0xCWXRkdmdzaE81bE1GdExwMkpkdGxkVmVfN2tCSkRoaGx3ZWRFdXZrZFFBRGNzTm1IcFoycHNSQnEweVlXSmFaMmhJcjRnOTVGTEgzelhn?oc=5"
  },
  "Speak": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 40,
   "yc_batch": "Winter 2017",
   "yc_stage": "Growth"
  },
  "Spellbrush": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 30,
   "yc_batch": "Winter 2018",
   "yc_stage": "Growth"
  },
  "Sphere": {
   "amount": "$21M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-18",
   "headline": "Sphere lands $21M Series A for AI tax compliance automation",
   "round": "Series A",
@@ -2061,7 +2075,7 @@
  },
  "Starbridge": {
   "amount": "$42M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-24",
   "headline": "Procurement AI Tech Provider Starbridge Raises $42M",
   "round": "Series B",
@@ -2073,7 +2087,7 @@
   "checked_at": "2026-11-28"
  },
  "Strada": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 16,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
@@ -2089,10 +2103,10 @@
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkVHSVpqdzlUZlIySWpXaUNsbUVyZkJLZHM3eUVrbHhiTC1IYlgzdHdXeEl3VlZwRVQwRkp0Qm02OWRqbHloeDFoR0dqU0hCalBXVndSYmtzRTJVUi1aa0oxLVVFbmkwMHZPdFRkdU9ubUI0T0U4ZXJkNGJ1ZlZseVdfel9JVVlsUDJkVmxfdVBETVVzczd0MWFtZWRkM2xQdnY1UmJvUnp2ck8w?oc=5"
  },
  "Strix": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Subsets": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 18,
   "yc_batch": "Summer 2023",
   "yc_stage": "Early"
@@ -2104,11 +2118,11 @@
   "yc_stage": "Early"
  },
  "Tabula Bio": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Taktile": {
   "amount": "$110M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-26",
   "headline": "Taktile raises $110M for AI finance platform — plus 7 more NYC VC deals to know",
   "round": "Series C+",
@@ -2121,7 +2135,7 @@
  },
  "Tamarind Bio": {
   "amount": "$13.6M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-24",
   "headline": "Tamarind Bio Secures $13.6M Series A to Make AI More Accessible for Biology - Genetic Engineering and Biotechnology News",
   "round": "Series A",
@@ -2134,7 +2148,7 @@
  },
  "Tandem Health": {
   "amount": "£75M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-21",
   "headline": "AI firm Tandem Health raises £75m in Series B funding",
   "round": "Series B",
@@ -2144,7 +2158,7 @@
  },
  "Tavus": {
   "amount": "$40M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-11-13",
   "headline": "Tavus raises $40 million to ‘teach AI to think like humans’",
   "round": "Series B",
@@ -2156,7 +2170,7 @@
   "yc_stage": "Growth"
  },
  "Tekton Dynamics": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 3,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
@@ -2173,7 +2187,7 @@
  },
  "Terra AI": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-07",
   "headline": "Terra AI Raises $20 Million Series A To Accelerate Critical Mineral And Energy Exploration",
   "round": "Series A",
@@ -2182,7 +2196,7 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1padVBGQ1hLYndJb3pNTm85MWpldnAxU1FwWHhKS3dkLUYtSFM3TE5pclExY1JRTW5BSWtnOWdwWk5qQXpna1pRang5a25YYW9DWnN3dUI2LUk2UkltUFViMlF3aWFXdGRNdmRLc21IOTYzUFlTdERPc05IVGRVYTRSa2d6d04tTWM5NUQ5V0JST01hOGxwSjJOa3REQ05WWFZIUlJPSzNNcDVFUUHSAbMBQVVfeXFMTW84aTB6MTdib0pwMnIzcDJXSUFSbVg2N0F6SVV0YTlHRE5VTUVrZVlGdEUwVmllODBYaGRWTEJPSXhtU1VXQk53WFRDN3E3QzF5X3JwT2lhZ0RHNkk3ak52VDlONHNid1NSTWZSaXRkWVNLb2QzSE4ta0k3bjFBNDgyelhGckFZcldNZEYzZGpWQTJ1NTRlR1FZUlpOMkEtbWs1YVVEY3JwQW1zMFRuYVU2Sk0?oc=5"
  },
  "Tether": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Tint": {
   "amount": "$600,000",
@@ -2199,26 +2213,26 @@
  },
  "Together AI": {
   "amount": "$800M",
-  "checked_at": "2026-11-22",
-  "date": "2026-07-03",
-  "headline": "Together AI raises $800 million Series C at $8.3 billion valuation",
+  "checked_at": "2026-12-22",
+  "date": "2026-07-30",
+  "headline": "Together AI raises $800 million at an $8.3 billion valuation as enterprises abandon closed AI models",
   "round": "Series C+",
-  "round_est": false,
-  "round_text": "Series C",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xR0dUZ1MySThTcy1VNGIxbmdhbWdMMGVSU3JUNllEbHdLLWdQV3VVQ3I2eXlIT3pNSHNybExDQld2VW9CMW1ab2xhT091ZlBPUmtLaG15TnF0WUg5Q25BVElyMHVvdkxpa1dkem1NRE5QSVZFM3k3RkxPSEs?oc=5"
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTURuNEZoVjcwU1dqMENVekE2REM1d2ZvUnNkSE1aUS1OTzZIVHNXMnRSc0VNb2diTHdjODQ2NFF3OW1fMkk1R2M0MThKS0h5YWRYVGVCSnN1X3hZTlNPOTZTMjBnZkNJZHl6MlZqTU1LZEMzcTR6SUczTGtWeThKUWlKd0dZNHZIdTlhYmtnRUVXU01ZS1JoX1UtRXh6VEo1RzNrc3pQc3FDSXJ4RFFtOVBfb0FlZ3NVdGlzanFCWWxhUVE?oc=5"
  },
  "Trace Labs": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Tuesday Labs": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 7,
   "yc_batch": "Winter 2024",
   "yc_stage": "Early"
  },
  "TypeSafe AI": {
   "amount": "$870M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-10-13",
   "headline": "TypeSafe AI Raises $870M for Jev: Decision Model That Never Generates Text",
   "round": "Series C+",
@@ -2227,20 +2241,20 @@
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUV9fRWhscW9KTDU3QVZCVHdoS3VlY0J6Yk9xSDJkQjMyQ04zRWJTN1N2VmQ1dU5MRll5bkhrLTRMSHpUdGhFNFRQamdIcDRjRWN5cWF0TmpkNkt2TmlsWGg3aFdfMjZyT2lpN1ZrNDczX3h4NnpiRlo2RXMwaktTUzBwdG9reGtBRUxsWmNyT0toaXBBbHYzNGsyaFNQWVFuTEtIM2UwWVhKNFZ1OGJjYkkzRzAwNDN1YWwwektDVHY?oc=5"
  },
  "Uplane": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 26,
   "yc_batch": "Fall 2025",
   "yc_stage": "Early"
  },
  "Usul": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 15,
   "yc_batch": "Summer 2024",
   "yc_stage": "Early"
  },
  "Vapi": {
   "amount": "$50M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-05-17",
   "headline": "Vapi closes $50M Series B as voice AI agents hit 1 billion calls",
   "round": "Series B",
@@ -2278,21 +2292,21 @@
   "yc_stage": "Early"
  },
  "VergeSense": {
-  "amount": "$12M",
-  "checked_at": "2026-11-22",
-  "date": "2020-12-22",
-  "headline": "VergeSense raises $12M Series B for its workplace analytics service",
+  "amount": "$60M",
+  "checked_at": "2026-12-22",
+  "date": "2021-11-08",
+  "headline": "VergeSense secures $60M to help businesses monitor office usage during the pandemic",
   "round": "Series B",
-  "round_est": false,
-  "round_text": "Series B",
+  "round_est": true,
+  "round_text": "",
   "team_size": 70,
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRElMRHNvWk9NMjhrSTJYbUxRLVBaem5ydV9OOTBhQXdLWGRxdTh1bUYzWEhaZFFmNTJud0xKYVVTVlNKSGR0c1Etam1uZFV4WkhxWV8zWEpZdVhmUU5JTklLMDNrWGlHNjF1c2ktdnhVWV9TaTRERUtBWk11b1NhaXVjWjM1Ukw2Ql9ucjdPWVc2UzdhWFk5dHZ0TFpPX0FmVXlJ?oc=5",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemc5QnQ3Vmx6NHFXMGNFOHctU1B6cm91TXQ0ay1HYm9FcExpMmJwVE8ycDBNUlZ6eno2VVdPYTlkZG5mN2JvbzVTdGdiQWZkajJDeFFwTG1TZlpMU3JtdEJVd3FBMng4Si1sZDh0SlNLYkFYRHAydmdEU2tscVRRYUtTSl9fbF9CUk1WTTBBNlVrZFNIa1pUOHdGWFNwMExYOFlhYXk1TVdGTkZaMFJrdDczZUQyZw?oc=5",
   "yc_batch": "Summer 2017",
   "yc_stage": "Growth"
  },
  "Veritus": {
   "amount": "$10.1M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-02-11",
   "headline": "Veritus Secures $10.1M Seed Round to Deploy AI Agents Across Consumer Lending",
   "round": "Seed",
@@ -2305,7 +2319,7 @@
  },
  "Weave": {
   "amount": "$13.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-07-29",
   "headline": "Weave raises $13.5M Series A to measure whether AI coding spend pays off",
   "round": "Series A",
@@ -2318,7 +2332,7 @@
  },
  "Weave Bio": {
   "amount": "$20M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-16",
   "headline": "Weave Bio Secures $20M Series A Funding to Enhance Its AI-Native Regulatory Platform",
   "round": "Series A",
@@ -2333,17 +2347,17 @@
   "yc_stage": "Growth"
  },
  "WireScreen": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "Within": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 128,
   "yc_batch": "Summer 2018",
   "yc_stage": "Growth"
  },
  "WorkHero": {
   "amount": "$5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-10-27",
   "headline": "WorkHero Raises $5M Seed Round to Advance Its AI-Powered Back Office Platform for Small HVAC Contractors",
   "round": "Seed",
@@ -2353,7 +2367,7 @@
  },
  "Zeit AI": {
   "amount": "$5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-09-04",
   "headline": "Zeit AI Raises $5M in Seed Funding",
   "round": "Seed",
@@ -2365,14 +2379,14 @@
   "yc_stage": "Early"
  },
  "Zensors": {
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "team_size": 12,
   "yc_batch": "Summer 2021",
   "yc_stage": "Early"
  },
  "akeno": {
   "amount": "€4.5M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2025-05-15",
   "headline": "German AI startup akeno raises €4.5 million to automate production planning - EU-Startups",
   "round": "Seed",
@@ -2381,17 +2395,24 @@
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYWJGQV9sSnhENGVtWEJqMHZkaDB6Y0NubDd2V2M3cGF0Tmt4bV8xOUV0UlVnTEdwTlpJcE9sQk9NRDJDcDF4dGpfVWMtUFl4OGZBNTdEclhiX1Q5dmRqQ3djVUpWTjNqRnJuZ1N5NGZ0TXcyTDFMY3hPVXRUQ1IzSDdaQjhaRmRUX2NDS2xRbDZMdlVHU0FPb1dVYXYxODJFQXBOZjRBeUdCWUZJQ1lhSndn?oc=5"
  },
  "ando.work": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "authzed": {
-  "checked_at": "2026-11-22",
+  "amount": "$12M",
+  "checked_at": "2026-12-22",
+  "date": "2024-06-27",
+  "headline": "Permissions management startup AuthZed raises $12M to accelerate its strategic expansion",
+  "round": "Series A",
+  "round_est": true,
+  "round_text": "",
   "team_size": 31,
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDMyaEtPUl91bmZVSklNTGlLUkpDN0VoMmt6SmFFajdPZTViNU42c0tYLWFySXl4U2pLa1loczE4blpXbm9CUmMteHJWbHB0V1FxV1A5ekxKWEpLcjIzWEpoOF9ocm95VlBONUtvSFRaYTlPS3Y4UUpOT1UzUzVQOWlCYWdSQVZCNVhRdjFGVDVpOXlJd3M2bkQ5ZkdsOWVPSkhqdEZpbG5DTzMtSktuRkFQMzhaMTlt?oc=5",
   "yc_batch": "Winter 2021",
   "yc_stage": "Growth"
  },
  "fal": {
   "amount": "$1.3B",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-11-04",
   "headline": "Fal raises $1.3B Series F at $16B: How two engineers turned a pivot into an AI media giant",
   "round": "Series C+",
@@ -2401,7 +2422,7 @@
  },
  "fractile.ai": {
   "amount": "$720M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-11-11",
   "headline": "Fractile Lands $720M to Challenge Nvidia in AI Chip Race",
   "round": "Series C+",
@@ -2410,11 +2431,11 @@
   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzViWmpjTGhvbk1nZFo3VmM0Vk5RdXJZVTVvT09Jbm4tWkp4NEFBWWI4U1NoY2l6QkJLSjVQRnRFX19ySHFsTmstWTkyNFhNMWRnd2xTNEhLcUw0UC0tRFdUZWRkX2p2QzBoRlVTMm5aNlhSWEVtX0N3bWxxNzRJdnJDeExISXhzbUsxX2xCcERvZw?oc=5"
  },
  "neoshare": {
-  "checked_at": "2026-11-22"
+  "checked_at": "2026-12-22"
  },
  "xdof": {
   "amount": "$70M",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-12-22",
   "date": "2026-06-17",
   "headline": "XDOF raises $70M to build the data pipelines for training robots",
   "round": "Series B",
