@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:19:50.444421+00:00",
+ "updated_at": "2026-12-26T18:05:35.259209+00:00",
  "companies": [
   {
    "name": "OpenAI",
@@ -22,7 +22,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0FjRnJvRWlLTW1qLW8tTHVCak1pa0pWb1kwR3h4MzRzRVBjM3ZyMHFPaWNEX0hYbEVxNFFqV3RFc3c3UkJsQXFVNEs5VDJPMWg4RHR4TzU3dE5UVlNJM3BDT1Rxa2JiNms5SW91bm1ybzRLNzNHT1pxVlZNM1FDU3pxZF9NaVg5cUw0Rk43VG12QUdWTkNzbWozZkRRRUJBakZRZEhiZjNhdUQzR3luMjR5cw?oc=5",
    "open_roles": 878,
    "eng_roles": 510,
-   "new_7d": 38,
+   "new_7d": 21,
    "new_30d": 229,
    "remote_roles": 638,
    "sample_eng_roles": [
@@ -52,7 +52,7 @@
      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Databricks",
@@ -75,8 +75,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5",
    "open_roles": 719,
    "eng_roles": 447,
-   "new_7d": 20,
-   "new_30d": 112,
+   "new_7d": 19,
+   "new_30d": 109,
    "remote_roles": 70,
    "sample_eng_roles": [
     {
@@ -105,7 +105,7 @@
      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Anthropic",
@@ -126,10 +126,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0RWhyOGlkanlGeGcyWUV3WHFoQl9rMXQxWkxoVEh4N3pGX2pwTUliclVpeWY5TW12VFNsQWhrV1p0ai1oQ2VrNnViWE1TVHdyeDRoZEtaazEzdUtKeHVOVmp3aEV6NkZscnlscDl0TVgwVDQ?oc=5",
-   "open_roles": 736,
+   "open_roles": 738,
    "eng_roles": 345,
-   "new_7d": 39,
-   "new_30d": 232,
+   "new_7d": 33,
+   "new_30d": 234,
    "remote_roles": 62,
    "sample_eng_roles": [
     {
@@ -158,7 +158,7 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 2
   },
   {
    "name": "Cloudflare",
@@ -181,8 +181,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TmhrWTUzRlV0RnRNeVRtOW5xemMweHByLVRvLVlReUhnMzRDSkYyUnNiMTM3X2VNcFQ1RmdxYlhsRkNkZVJ1Skt1MGZhX25xR3RWTFRuUndvOFhKNWNfckVMRjZZRHZHZVlnaE1hNUNBM2l1MFE?oc=5",
    "open_roles": 542,
    "eng_roles": 271,
-   "new_7d": 22,
-   "new_30d": 170,
+   "new_7d": 19,
+   "new_30d": 158,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -211,7 +211,7 @@
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8506859?gh_jid=8506859"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Harvey",
@@ -234,8 +234,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oeGh3RjNjY3lBT19GbFhiMmYzb1RPUUVZQVA2OEtDVG1rYTJMRmo3Y012cmp2R2UzaXZqU1RPeUpxVlli?oc=5",
    "open_roles": 329,
    "eng_roles": 151,
-   "new_7d": 40,
-   "new_30d": 114,
+   "new_7d": 37,
+   "new_30d": 112,
    "remote_roles": 327,
    "sample_eng_roles": [
     {
@@ -287,8 +287,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1M0NFBnVlduVGVNV2ZEblpOa2ItQno3LTFqZjRLcmRycWZjRDRKTzBxcTdmdm9taFpzQmRVa2o5eEhJSzdGLVRycS1vODRDRUhsZDlHSGtjd3RJSG1Oam00UEo4NmpIVzJleDJKd3JHMi1vdHdfeVdkLXQtUTJpd1Iza2xHbS1WVWd1UDA2UEtFU0NUeGZxMWNfOW8?oc=5",
    "open_roles": 289,
    "eng_roles": 131,
-   "new_7d": 15,
-   "new_30d": 84,
+   "new_7d": 14,
+   "new_30d": 82,
    "remote_roles": 104,
    "sample_eng_roles": [
     {
@@ -334,7 +334,7 @@
    "open_roles": 195,
    "eng_roles": 88,
    "new_7d": 5,
-   "new_30d": 55,
+   "new_30d": 51,
    "remote_roles": 193,
    "sample_eng_roles": [
     {
@@ -386,7 +386,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IcFQ2dEZJLWY1dThOV1I0X3B1U3JpMTJsek9jeFpCYTZDTmpkdkpoQnk4cmNKMGl6R0o0eWFWVzR4M3V0VzBzQ0h3aENtdHFDLU9mcTc1TjQ0WTJHYXdzU25CY1NDSHE5a19UMkhmUEcwNy0zbnMxcnk0TGU?oc=5",
    "open_roles": 195,
    "eng_roles": 82,
-   "new_7d": 5,
+   "new_7d": 4,
    "new_30d": 24,
    "remote_roles": 23,
    "sample_eng_roles": [
@@ -443,7 +443,7 @@
    "open_roles": 145,
    "eng_roles": 72,
    "new_7d": 1,
-   "new_30d": 16,
+   "new_30d": 15,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -495,8 +495,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DYUNGTzdrQW9sU3l4MnJlVzdzRjJwZV9RUXBUcUdQalV1dm9ycWt2N0dpVmpSb2hrb3lUeGtzT3gzRDh2RmVkMG8tWjNSZmhzSTI0cG5nYm5KdWNwN3VQZjM1QkdGOHdudjhzYldfUnBtQTBfUGc?oc=5",
    "open_roles": 152,
    "eng_roles": 66,
-   "new_7d": 4,
-   "new_30d": 33,
+   "new_7d": 3,
+   "new_30d": 29,
    "remote_roles": 73,
    "sample_eng_roles": [
     {
@@ -548,7 +548,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3BGSU53ZDVPemRjaHVGbk9BYW81dDc2OUs4TXdqMkRKZHlJZkxXckk5MzJNUlFwTUlXUno3cTY0cG9Ybnl5UFJIdnZtV0FxRF9IQkRxcmlGYWQ5c3VnS09TRmd0NWNoS1BCNndBZzJLSkRPNmdXLUlMT3dvcmU0UUtoenRJeXczQ0tnbTgxNml5OU9QLVQ3c2l6QQ?oc=5",
    "open_roles": 118,
    "eng_roles": 62,
-   "new_7d": 10,
+   "new_7d": 9,
    "new_30d": 22,
    "remote_roles": 116,
    "sample_eng_roles": [
@@ -578,7 +578,7 @@
      "url": "https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Together AI",
@@ -657,13 +657,13 @@
    "yc_stage": "Early",
    "open_roles": 141,
    "eng_roles": 51,
-   "new_7d": 15,
-   "new_30d": 59,
+   "new_7d": 11,
+   "new_30d": 58,
    "remote_roles": 131,
    "sample_eng_roles": [
     {
      "title": "Senior Software Engineer, North Foundation",
-     "location": "Berlin; London; United Kingdom; Europe",
+     "location": "Berlin; Germany",
      "url": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3"
     },
     {
@@ -687,7 +687,7 @@
      "url": "https://jobs.ashbyhq.com/cohere/a93438a6-e299-4c39-b603-9143f283989f"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Overview",
@@ -707,7 +707,7 @@
    "open_roles": 60,
    "eng_roles": 51,
    "new_7d": 11,
-   "new_30d": 21,
+   "new_30d": 18,
    "remote_roles": 44,
    "sample_eng_roles": [
     {
@@ -812,7 +812,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjF4QkdVdUZ1VE5uYTVCOUpZWkNPb0Q0QlNYU0p4Vnk2YkE0dGNXNHBpanJtVmxEbEFiWGdDU3pFNFlNN1FNUnVHZWt2SjdxRzBBSmtFajJOdWo5dnJVMUFxbVQ3Y3REZ1VZZm0tZDRwbkhockxVbFdpTTFNVkZUMWRMaV9SN1JiRGVtYk5MZGdTVlVKM0M3R0kwS1N5UzRtcXE4eTdUTXBaUGZCelA1OHRkUmczRkYtS21IQjAxdG0yakhj?oc=5",
    "open_roles": 97,
    "eng_roles": 45,
-   "new_7d": 7,
+   "new_7d": 5,
    "new_30d": 15,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -972,7 +972,7 @@
    "open_roles": 87,
    "eng_roles": 39,
    "new_7d": 1,
-   "new_30d": 14,
+   "new_30d": 13,
    "remote_roles": 14,
    "sample_eng_roles": [
     {
@@ -1047,7 +1047,7 @@
      "url": "https://jobs.smartrecruiters.com/CERN/744000167687871"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Cognite",
@@ -1153,7 +1153,7 @@
      "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
     }
    ],
-   "delta_since_last": -3
+   "delta_since_last": 0
   },
   {
    "name": "PhysicsX",
@@ -1321,7 +1321,7 @@
    "notes": "via hn",
    "open_roles": 33,
    "eng_roles": 29,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 25,
    "remote_roles": 16,
    "sample_eng_roles": [
@@ -1374,7 +1374,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZRTF3TXhUSjlpUWo2N0ZBM2ZZWFhCOFVablBFbVpWMVFWMlVabjNnMDBkemd1MzBrYV9PLUVpTkxRTGc3SkFUbUVzV0NHU1VCSS04?oc=5",
    "open_roles": 73,
    "eng_roles": 28,
-   "new_7d": 8,
+   "new_7d": 3,
    "new_30d": 23,
    "remote_roles": 2,
    "sample_eng_roles": [
@@ -1758,7 +1758,7 @@
    "open_roles": 33,
    "eng_roles": 16,
    "new_7d": 0,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 30,
    "sample_eng_roles": [
     {
@@ -2065,7 +2065,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUt3WVROLWt6b295NWx1WWZFcDhETHdza0JhSWthcnpJMnRsRGFxZHBKUmd2ZWlQZWpNcUxFaTlhWWVuSWdETGVNNGNwR0NiUUtxVlZGSmNKN3EwVmlMLTloZlNSRV9RaUU4UzJhT2cyUEFqSDQ1R19rNG9SX2VmOXJYQm84NzF5ZzRCX0R4dDJkQjl4bnBGbVI4ZjZ3bWxaTTlWd3Rtc2ZfNmllbWs4MmhHRkZvQk5TQ2c?oc=5",
    "open_roles": 30,
    "eng_roles": 14,
-   "new_7d": 4,
+   "new_7d": 3,
    "new_30d": 6,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -2095,7 +2095,7 @@
      "url": "https://jobs.ashbyhq.com/prior-labs/885bf4f6-e68c-4fc5-8385-e8d3615093fe"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Seeq",
@@ -2164,7 +2164,7 @@
    "notes": "via hn",
    "open_roles": 21,
    "eng_roles": 14,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 2,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -2217,7 +2217,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU044ek1Rb0xBSGFza2lxNkd1X054STlmcnVVRDFLMEtLc2dEV01iR3YxOFBTSllaNUNiQ2dIeEh6a3c3d0gxNHNPTjFrTWlBNEJNelhiYXhwWnZhd3hhYzk0VjRQZ3NRVEVBRWZqVkdhN2dDMDRBdHFqdHpqZ1RIZjZ4Uzc3dE9mUENKN0hPaEtleEYzRENhdA?oc=5",
    "open_roles": 22,
    "eng_roles": 14,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 4,
    "remote_roles": 12,
    "sample_eng_roles": [
@@ -2468,7 +2468,7 @@
      "url": "https://jobs.ashbyhq.com/reducto/1a0a37f5-acdc-4ad5-8d17-aaf29456c3df"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Confido",
@@ -2656,7 +2656,7 @@
    "funding_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUYwRFA1cXJySEsxdmg5WmlwaDNkMTJrWHJCWjNZSjdMUlNQOEVPOTlCQS13bV9QeHVlVHQyZlc1TEV6M0dnLVhOSnhZeVlNSlpHZ1UyN0xZTU5ydTlCdTk3elJPOTlKOFY0M0FYNzJwMS0yWV9GMnRRMEFKdW5aSTdKa2F0LTNPNkdnbg?oc=5",
    "open_roles": 18,
    "eng_roles": 11,
-   "new_7d": 3,
+   "new_7d": 2,
    "new_30d": 5,
    "remote_roles": 13,
    "sample_eng_roles": [
@@ -2702,7 +2702,7 @@
    "notes": "via hn",
    "open_roles": 20,
    "eng_roles": 10,
-   "new_7d": 3,
+   "new_7d": 1,
    "new_30d": 10,
    "remote_roles": 19,
    "sample_eng_roles": [
@@ -2756,7 +2756,7 @@
    "open_roles": 21,
    "eng_roles": 10,
    "new_7d": 0,
-   "new_30d": 7,
+   "new_30d": 6,
    "remote_roles": 8,
    "sample_eng_roles": [
     {
@@ -3118,7 +3118,7 @@
    "open_roles": 28,
    "eng_roles": 9,
    "new_7d": 2,
-   "new_30d": 10,
+   "new_30d": 8,
    "remote_roles": 21,
    "sample_eng_roles": [
     {
@@ -3276,7 +3276,7 @@
    "open_roles": 19,
    "eng_roles": 8,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -3375,7 +3375,7 @@
    "open_roles": 30,
    "eng_roles": 8,
    "new_7d": 0,
-   "new_30d": 17,
+   "new_30d": 16,
    "remote_roles": 5,
    "sample_eng_roles": [
     {
@@ -3585,10 +3585,10 @@
    "team_size": 34,
    "yc_batch": "Winter 2022",
    "yc_stage": "Growth",
-   "open_roles": 37,
+   "open_roles": 38,
    "eng_roles": 8,
    "new_7d": 14,
-   "new_30d": 21,
+   "new_30d": 22,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -3617,7 +3617,7 @@
      "url": "https://jobs.ashbyhq.com/sieve/35f1be09-921a-4a3c-a393-9f0a4a1a74cf"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Metriport",
@@ -4005,7 +4005,7 @@
    "yc_stage": "Early",
    "open_roles": 24,
    "eng_roles": 7,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 6,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -4492,7 +4492,7 @@
      "url": "https://jobs.ashbyhq.com/krakentech/af680464-1ab0-48fd-bcb9-18e8b7023808"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Radical Numerics",
@@ -4622,7 +4622,7 @@
    "open_roles": 28,
    "eng_roles": 6,
    "new_7d": 0,
-   "new_30d": 7,
+   "new_30d": 6,
    "remote_roles": 27,
    "sample_eng_roles": [
     {
@@ -5152,7 +5152,7 @@
    "open_roles": 20,
    "eng_roles": 5,
    "new_7d": 3,
-   "new_30d": 9,
+   "new_30d": 8,
    "remote_roles": 6,
    "sample_eng_roles": [
     {
@@ -6569,7 +6569,7 @@
    "yc_stage": "Growth",
    "open_roles": 22,
    "eng_roles": 4,
-   "new_7d": 2,
+   "new_7d": 1,
    "new_30d": 5,
    "remote_roles": 1,
    "sample_eng_roles": [
@@ -7161,7 +7161,7 @@
      "url": "https://jobs.ashbyhq.com/nowadays/59e6f83e-e0e2-4d03-a2f7-fbf5276cccef"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Rebar",
@@ -7438,7 +7438,7 @@
    "yc_stage": "Early",
    "open_roles": 6,
    "eng_roles": 3,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 2,
    "remote_roles": 6,
    "sample_eng_roles": [
@@ -7569,7 +7569,7 @@
    "yc_stage": "Early",
    "open_roles": 8,
    "eng_roles": 3,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 2,
    "remote_roles": 0,
    "sample_eng_roles": [
@@ -7956,7 +7956,7 @@
    "open_roles": 7,
    "eng_roles": 3,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -8910,7 +8910,7 @@
    "open_roles": 9,
    "eng_roles": 2,
    "new_7d": 1,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -9149,7 +9149,7 @@
    "open_roles": 8,
    "eng_roles": 2,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 8,
    "sample_eng_roles": [
     {
@@ -9546,7 +9546,7 @@
    "yc_stage": "Early",
    "open_roles": 3,
    "eng_roles": 2,
-   "new_7d": 3,
+   "new_7d": 1,
    "new_30d": 3,
    "remote_roles": 1,
    "sample_eng_roles": [
@@ -10805,7 +10805,7 @@
    "yc_stage": "Growth",
    "open_roles": 3,
    "eng_roles": 0,
-   "new_7d": 1,
+   "new_7d": 0,
    "new_30d": 3,
    "remote_roles": 3,
    "sample_eng_roles": [],
@@ -10982,7 +10982,7 @@
    "new_30d": 0,
    "remote_roles": 0,
    "sample_eng_roles": [],
-   "delta_since_last": -2
+   "delta_since_last": 0
   },
   {
    "name": "Subsets",
