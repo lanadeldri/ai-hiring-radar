@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T18:05:35.259209+00:00",
+ "updated_at": "2026-12-27T18:29:12.581338+00:00",
  "companies": [
   {
    "name": "OpenAI",
@@ -20,11 +20,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0FjRnJvRWlLTW1qLW8tTHVCak1pa0pWb1kwR3h4MzRzRVBjM3ZyMHFPaWNEX0hYbEVxNFFqV3RFc3c3UkJsQXFVNEs5VDJPMWg4RHR4TzU3dE5UVlNJM3BDT1Rxa2JiNms5SW91bm1ybzRLNzNHT1pxVlZNM1FDU3pxZF9NaVg5cUw0Rk43VG12QUdWTkNzbWozZkRRRUJBakZRZEhiZjNhdUQzR3luMjR5cw?oc=5",
-   "open_roles": 878,
+   "open_roles": 877,
    "eng_roles": 510,
    "new_7d": 21,
-   "new_30d": 229,
-   "remote_roles": 638,
+   "new_30d": 228,
+   "remote_roles": 637,
    "sample_eng_roles": [
     {
      "title": "Research Program Manager & Partnerships, RL Capabilities",
@@ -52,7 +52,7 @@
      "url": "https://jobs.ashbyhq.com/openai/0c3aa73b-88a5-4d1d-bdab-aea49e214b95"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Databricks",
@@ -73,10 +73,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1VPTGxfYWFzVjIwVkl0WFV1R09MdW1YeTkyYmtCWktRS1RPUHhycnQzdWVUNC14amdRMnFWTk5pamkzSTR3RU5udlM2dHcyOHlBajJBTlJTMHkycTFxVVluaUxMZTUzRkRZODRHQmlma1E5Sm5kYXVNVXRoMTdwWGFBaThJUlpwdnhscjBxLUZUYzIyVkg4eHAzYU96NHdhc2tnd0t4dWZtSUFtbDRzajNfMEIxTC1vNEpiUWhBM180d3Vv?oc=5",
-   "open_roles": 719,
-   "eng_roles": 447,
+   "open_roles": 716,
+   "eng_roles": 444,
    "new_7d": 19,
-   "new_30d": 109,
+   "new_30d": 100,
    "remote_roles": 70,
    "sample_eng_roles": [
     {
@@ -105,7 +105,7 @@
      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -3
   },
   {
    "name": "Anthropic",
@@ -127,11 +127,16 @@
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0RWhyOGlkanlGeGcyWUV3WHFoQl9rMXQxWkxoVEh4N3pGX2pwTUliclVpeWY5TW12VFNsQWhrV1p0ai1oQ2VrNnViWE1TVHdyeDRoZEtaazEzdUtKeHVOVmp3aEV6NkZscnlscDl0TVgwVDQ?oc=5",
    "open_roles": 738,
-   "eng_roles": 345,
-   "new_7d": 33,
-   "new_30d": 234,
+   "eng_roles": 346,
+   "new_7d": 34,
+   "new_30d": 235,
    "remote_roles": 62,
    "sample_eng_roles": [
+    {
+     "title": "Compute & Infrastructure Counsel, Hardware",
+     "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+    },
     {
      "title": "Commercial Counsel, Forward Deployed Engineering (FDE)",
      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
@@ -151,14 +156,9 @@
      "title": "Community Platform & Analytics Architect",
      "location": "San Francisco, CA | New York City, NY",
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
-    },
-    {
-     "title": "Applied AI Architect, Healthcare & Life Sciences",
-     "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
-     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Cloudflare",
@@ -179,10 +179,10 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5TmhrWTUzRlV0RnRNeVRtOW5xemMweHByLVRvLVlReUhnMzRDSkYyUnNiMTM3X2VNcFQ1RmdxYlhsRkNkZVJ1Skt1MGZhX25xR3RWTFRuUndvOFhKNWNfckVMRjZZRHZHZVlnaE1hNUNBM2l1MFE?oc=5",
-   "open_roles": 542,
+   "open_roles": 540,
    "eng_roles": 271,
    "new_7d": 19,
-   "new_30d": 158,
+   "new_30d": 154,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -211,7 +211,7 @@
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8506859?gh_jid=8506859"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -2
   },
   {
    "name": "Harvey",
@@ -235,7 +235,7 @@
    "open_roles": 329,
    "eng_roles": 151,
    "new_7d": 37,
-   "new_30d": 112,
+   "new_30d": 111,
    "remote_roles": 327,
    "sample_eng_roles": [
     {
@@ -288,7 +288,7 @@
    "open_roles": 289,
    "eng_roles": 131,
    "new_7d": 14,
-   "new_30d": 82,
+   "new_30d": 79,
    "remote_roles": 104,
    "sample_eng_roles": [
     {
@@ -440,12 +440,17 @@
    "funding_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mOHZsUWZqNXhIb0VkZzhMZmZhaVVRS1NsUXlCOUc0RjFLYnhwaFpDUnhTSERwZFJXNUkwSFltcUtFLXpyVjdUUDRfT1Z0X2lGWXg4OXUtZjltUkZNZ2hCaVFqSWNFUUlWd0FLWkVLUE1Uc19pR1ZXc3VSMUQ?oc=5",
    "yc_batch": "Summer 2016",
    "yc_stage": "Growth",
-   "open_roles": 145,
-   "eng_roles": 72,
-   "new_7d": 1,
-   "new_30d": 15,
+   "open_roles": 150,
+   "eng_roles": 73,
+   "new_7d": 6,
+   "new_30d": 20,
    "remote_roles": 0,
    "sample_eng_roles": [
+    {
+     "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence",
+     "location": "San Francisco, CA; New York, NY",
+     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005"
+    },
     {
      "title": "Senior Full-Stack Software Engineer (Defense), GPS",
      "location": "Doha, Qatar ",
@@ -465,14 +470,9 @@
      "title": "Senior Engineering Manager, Kuwait",
      "location": "Kuwait City, Kuwait",
      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4753437005"
-    },
-    {
-     "title": "Senior Applied AI Engineer",
-     "location": "Kuwait City, Kuwait",
-     "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751149005"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 5
   },
   {
    "name": "Perplexity",
@@ -493,11 +493,11 @@
    "funding_round_est": true,
    "funding_round_text": "",
    "funding_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DYUNGTzdrQW9sU3l4MnJlVzdzRjJwZV9RUXBUcUdQalV1dm9ycWt2N0dpVmpSb2hrb3lUeGtzT3gzRDh2RmVkMG8tWjNSZmhzSTI0cG5nYm5KdWNwN3VQZjM1QkdGOHdudjhzYldfUnBtQTBfUGc?oc=5",
-   "open_roles": 152,
+   "open_roles": 153,
    "eng_roles": 66,
-   "new_7d": 3,
-   "new_30d": 29,
-   "remote_roles": 73,
+   "new_7d": 4,
+   "new_30d": 30,
+   "remote_roles": 74,
    "sample_eng_roles": [
     {
      "title": "Member of Technical Staff (Detection & Response Engineer)",
@@ -525,7 +525,7 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": 1
   },
   {
    "name": "Baseten",
@@ -658,7 +658,7 @@
    "open_roles": 141,
    "eng_roles": 51,
    "new_7d": 11,
-   "new_30d": 58,
+   "new_30d": 57,
    "remote_roles": 131,
    "sample_eng_roles": [
     {
@@ -707,7 +707,7 @@
    "open_roles": 60,
    "eng_roles": 51,
    "new_7d": 11,
-   "new_30d": 18,
+   "new_30d": 17,
    "remote_roles": 44,
    "sample_eng_roles": [
     {
@@ -1018,7 +1018,7 @@
    "open_roles": 92,
    "eng_roles": 38,
    "new_7d": 7,
-   "new_30d": 68,
+   "new_30d": 65,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -1322,7 +1322,7 @@
    "open_roles": 33,
    "eng_roles": 29,
    "new_7d": 1,
-   "new_30d": 25,
+   "new_30d": 21,
    "remote_roles": 16,
    "sample_eng_roles": [
     {
@@ -2209,12 +2209,12 @@
    "hq": "",
    "notes": "via hn",
    "funding_amount": "$60M",
-   "funding_date": "2025-01-30",
-   "funding_headline": "Rad AI raises $60M in Series C to bring generative AI to radiology",
+   "funding_date": "2025-03-11",
+   "funding_headline": "Rad AI Closes $60M Series C to Further Solidify Leadership in Healthcare Generative AI",
    "funding_round": "Series C+",
    "funding_round_est": false,
    "funding_round_text": "Series C",
-   "funding_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU044ek1Rb0xBSGFza2lxNkd1X054STlmcnVVRDFLMEtLc2dEV01iR3YxOFBTSllaNUNiQ2dIeEh6a3c3d0gxNHNPTjFrTWlBNEJNelhiYXhwWnZhd3hhYzk0VjRQZ3NRVEVBRWZqVkdhN2dDMDRBdHFqdHpqZ1RIZjZ4Uzc3dE9mUENKN0hPaEtleEYzRENhdA?oc=5",
+   "funding_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUg5UFlZdWNISjhQRnlSZjdLR3k3cGZlXzAzNzl4NjFsdDJPd0hTbkhoSmNHU2U4MDJuWFA5LXUyVEFSbGx3eVp4aFVOd0V3TnEwdldXakhEX2VpTDRHbFdON2hHdXl1UWp4Mm8xbllpQm8wOWJRaFFBZ0loREJTVnY4TGY4cGJGYkxqek5SWmlaa3g2aEhUTC01dXZlQnNKU2RNSFNzcWtsNDNLNUFPb1dCa21hZ05UYmdyOXJnbU1kTHB3X2xkb19qbw?oc=5",
    "open_roles": 22,
    "eng_roles": 14,
    "new_7d": 0,
@@ -3617,7 +3617,7 @@
      "url": "https://jobs.ashbyhq.com/sieve/35f1be09-921a-4a3c-a393-9f0a4a1a74cf"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Metriport",
@@ -4619,11 +4619,11 @@
    "funding_round_est": false,
    "funding_round_text": "Series B",
    "funding_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM21YNXFrdEtlYjRoOTh4XzVvTUhnMG5NWUJXTkhHSXNZSVgyUDgzUEVhRHFwaDh2OE5XbnllTFM1ZzhBM0cyeUJRT2djMkFYVWJ3RTd4bjdqMWRpaHNIZDNMZEpkUlFuelpMbGZ5eEtjdzZHVVBrdVBwQVR6U0J4VGJTSnhmNDkxUGtudzVvaVlLVFRkbHdBOFBfRUtyaHhSZzVwSng1UTBETjBkazln?oc=5",
-   "open_roles": 28,
+   "open_roles": 27,
    "eng_roles": 6,
    "new_7d": 0,
    "new_30d": 6,
-   "remote_roles": 27,
+   "remote_roles": 26,
    "sample_eng_roles": [
     {
      "title": "GTM & Growth Engineer",
@@ -4651,7 +4651,7 @@
      "url": "https://jobs.ashbyhq.com/cosuno/564a3a0b-4748-493c-84ba-d8625913bf85"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Mashgin",
@@ -5151,7 +5151,7 @@
    "yc_stage": "Growth",
    "open_roles": 20,
    "eng_roles": 5,
-   "new_7d": 3,
+   "new_7d": 1,
    "new_30d": 8,
    "remote_roles": 6,
    "sample_eng_roles": [
@@ -5913,7 +5913,7 @@
    "open_roles": 11,
    "eng_roles": 5,
    "new_7d": 0,
-   "new_30d": 5,
+   "new_30d": 2,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -7864,7 +7864,7 @@
    "open_roles": 23,
    "eng_roles": 3,
    "new_7d": 0,
-   "new_30d": 6,
+   "new_30d": 4,
    "remote_roles": 9,
    "sample_eng_roles": [
     {
@@ -7907,11 +7907,11 @@
    "funding_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRWFMNEF4anZwT2lPX2kwMUhaRzhHN2Z4eS1POVRPODlJLWt5dVVHZEtLSjYyQWI1SFFoUmZPa0FzQnQ2empRdDRxcE1FYjdqbzBwLXU5Q21NX21aSDZlN2t2Wi0tMTRnX1h5M2V1akhwUWpSZW04aTYtek8wbFRXS280UXlzVEd4blhoVzZyTmlLdUpaOEJLaDMxMkQtZ3dWRTFZVlhqY0U2YkxBcVZKdXAyZ2c?oc=5",
    "yc_batch": "Summer 2024",
    "yc_stage": "Growth",
-   "open_roles": 12,
+   "open_roles": 11,
    "eng_roles": 3,
    "new_7d": 2,
-   "new_30d": 4,
-   "remote_roles": 12,
+   "new_30d": 3,
+   "remote_roles": 11,
    "sample_eng_roles": [
     {
      "title": "Staff Backend Engineer (Remote)",
@@ -7929,7 +7929,7 @@
      "url": "https://jobs.ashbyhq.com/firstwork/ad796d5f-45c2-4a00-af64-d766f78212cb"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Zeit AI",
@@ -8679,6 +8679,44 @@
    "delta_since_last": 0
   },
   {
+   "name": "Weave Bio",
+   "website": "https://weave.bio",
+   "ats": "greenhouse",
+   "slug": "weave",
+   "board_url": "https://job-boards.greenhouse.io/weave",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "",
+   "hq": "",
+   "notes": "via hn",
+   "funding_amount": "$20M",
+   "funding_date": "2025-10-16",
+   "funding_headline": "Weave Bio Secures $20M Series A Funding to Enhance Its AI-Native Regulatory Platform",
+   "funding_round": "Series A",
+   "funding_round_est": false,
+   "funding_round_text": "Series A",
+   "funding_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUVxMEpiNzRkX2doZ3ltMHpKZWFMLWFtdHVFNTNybmlsYWh6dFE1UzlsSUZJT0VQUktMUmNUVUVnQmRqOEFTWW9pZUhMNlNLOWFrTWNoU1UyX051OU55LTJIVFhOZUEyaTFVS0lMNW5MZVZKVGNKeElEaV9KLXJCNlRUbkJBOWh0OWFjLVRZbkFCRlBwRThTcjhLU2RFN05SOUlVeEoyblQ4dmJLUnpOMlp6bXpuUXk3bHZCQXBhNE5vbTNOc0psRXM5ZWdLSkpoaGxEa1pKSzlhckk?oc=5",
+   "open_roles": 2,
+   "eng_roles": 2,
+   "new_7d": 2,
+   "new_30d": 2,
+   "remote_roles": 0,
+   "sample_eng_roles": [
+    {
+     "title": "Staff Software Engineer",
+     "location": "San Francisco Bay Area, CA",
+     "url": "https://job-boards.greenhouse.io/weave/jobs/4469087009"
+    },
+    {
+     "title": "Senior Software Engineer",
+     "location": "San Francisco Bay Area, CA",
+     "url": "https://job-boards.greenhouse.io/weave/jobs/4569070009"
+    }
+   ],
+   "delta_since_last": 2
+  },
+  {
    "name": "BIT Capital",
    "website": "https://bitcap.com",
    "ats": "personio",
@@ -8693,7 +8731,7 @@
    "open_roles": 3,
    "eng_roles": 2,
    "new_7d": 0,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -10514,7 +10552,7 @@
    "open_roles": 8,
    "eng_roles": 0,
    "new_7d": 0,
-   "new_30d": 7,
+   "new_30d": 5,
    "remote_roles": 8,
    "sample_eng_roles": [],
    "delta_since_last": 0
@@ -10578,33 +10616,6 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
-   "open_roles": 0,
-   "eng_roles": 0,
-   "new_7d": 0,
-   "new_30d": 0,
-   "remote_roles": 0,
-   "sample_eng_roles": [],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Weave Bio",
-   "website": "https://weave.bio",
-   "ats": "greenhouse",
-   "slug": "weave",
-   "board_url": "https://job-boards.greenhouse.io/weave",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "",
-   "hq": "",
-   "notes": "via hn",
-   "funding_amount": "$20M",
-   "funding_date": "2025-10-16",
-   "funding_headline": "Weave Bio Secures $20M Series A Funding to Enhance Its AI-Native Regulatory Platform",
-   "funding_round": "Series A",
-   "funding_round_est": false,
-   "funding_round_text": "Series A",
-   "funding_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUVxMEpiNzRkX2doZ3ltMHpKZWFMLWFtdHVFNTNybmlsYWh6dFE1UzlsSUZJT0VQUktMUmNUVUVnQmRqOEFTWW9pZUhMNlNLOWFrTWNoU1UyX051OU55LTJIVFhOZUEyaTFVS0lMNW5MZVZKVGNKeElEaV9KLXJCNlRUbkJBOWh0OWFjLVRZbkFCRlBwRThTcjhLU2RFN05SOUlVeEoyblQ4dmJLUnpOMlp6bXpuUXk3bHZCQXBhNE5vbTNOc0psRXM5ZWdLSkpoaGxEa1pKSzlhckk?oc=5",
    "open_roles": 0,
    "eng_roles": 0,
    "new_7d": 0,
