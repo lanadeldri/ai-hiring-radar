@@ -1,10 +1,6 @@
 {
  "Anthropic": [
   {
-   "date": "2026-10-28",
-   "open_roles": 678
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 671
   },
@@ -239,13 +235,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 737
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 735
   }
  ],
  "OpenAI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 808
-  },
   {
    "date": "2026-10-29",
    "open_roles": 813
@@ -481,6 +477,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 874
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 875
   }
  ],
  "Cursor (Anysphere)": [
@@ -646,10 +646,6 @@
   }
  ],
  "Perplexity": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 133
-  },
   {
    "date": "2026-10-29",
    "open_roles": 134
@@ -885,13 +881,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 153
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 153
   }
  ],
  "ElevenLabs": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 156
-  },
   {
    "date": "2026-10-29",
    "open_roles": 157
@@ -1127,13 +1123,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 67
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 67
   }
  ],
  "Cohere": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 118
-  },
   {
    "date": "2026-10-29",
    "open_roles": 121
@@ -1369,13 +1365,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 140
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 139
   }
  ],
  "Mistral AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 227
-  },
   {
    "date": "2026-10-29",
    "open_roles": 230
@@ -1611,13 +1607,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 290
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 291
   }
  ],
  "Scale AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 170
-  },
   {
    "date": "2026-10-29",
    "open_roles": 169
@@ -1853,13 +1849,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 151
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 152
   }
  ],
  "Databricks": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 895
-  },
   {
    "date": "2026-10-29",
    "open_roles": 907
@@ -2095,13 +2091,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 689
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 683
   }
  ],
  "Glean": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 134
-  },
   {
    "date": "2026-10-29",
    "open_roles": 133
@@ -2337,13 +2333,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 112
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 112
   }
  ],
  "Harvey": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 369
-  },
   {
    "date": "2026-10-29",
    "open_roles": 374
@@ -2579,13 +2575,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 324
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 325
   }
  ],
  "Sierra": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 213
-  },
   {
    "date": "2026-10-29",
    "open_roles": 214
@@ -2821,13 +2817,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 195
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 196
   }
  ],
  "Decagon": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 133
-  },
   {
    "date": "2026-10-29",
    "open_roles": 133
@@ -3063,13 +3059,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 86
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 86
   }
  ],
  "Replit": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
   {
    "date": "2026-10-29",
    "open_roles": 33
@@ -3305,13 +3301,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 31
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 31
   }
  ],
  "Modal": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 43
-  },
   {
    "date": "2026-10-29",
    "open_roles": 43
@@ -3547,13 +3543,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 73
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 73
   }
  ],
  "Baseten": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 105
-  },
   {
    "date": "2026-10-29",
    "open_roles": 104
@@ -3789,13 +3785,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 116
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 116
   }
  ],
  "Together AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 87
-  },
   {
    "date": "2026-10-29",
    "open_roles": 86
@@ -4031,13 +4027,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 84
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 84
   }
  ],
  "LangChain": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 100
-  },
   {
    "date": "2026-10-29",
    "open_roles": 100
@@ -4273,13 +4269,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 100
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 100
   }
  ],
  "Runway": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 47
-  },
   {
    "date": "2026-10-29",
    "open_roles": 47
@@ -4515,13 +4511,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 22
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 22
   }
  ],
  "Bland AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 15
-  },
   {
    "date": "2026-10-29",
    "open_roles": 16
@@ -4757,13 +4753,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 14
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 14
   }
  ],
  "Shepherd": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 25
-  },
   {
    "date": "2026-10-29",
    "open_roles": 25
@@ -4999,6 +4995,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 23
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 23
   }
  ],
  "Checkly": [
@@ -5026,10 +5026,6 @@
   }
  ],
  "Shield AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 657
-  },
   {
    "date": "2026-10-29",
    "open_roles": 653
@@ -5265,13 +5261,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 0
   }
  ],
  "Beacon AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
   {
    "date": "2026-10-29",
    "open_roles": 17
@@ -5506,15 +5502,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 17
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 17
   }
  ],
  "Hedge": [
   {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 16
   },
@@ -5748,6 +5744,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 19
   }
  ],
@@ -5758,10 +5758,6 @@
   }
  ],
  "Tandem Health": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 76
-  },
   {
    "date": "2026-10-29",
    "open_roles": 77
@@ -5997,6 +5993,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 67
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 67
   }
  ],
  "Komodo Health": [
@@ -6006,10 +6006,6 @@
   }
  ],
  "Sourcegraph": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
   {
    "date": "2026-10-29",
    "open_roles": 7
@@ -6244,6 +6240,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
@@ -6261,10 +6261,6 @@
  ],
  "JUPUS": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -6498,15 +6494,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Rebar": [
   {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 12
   },
@@ -6740,15 +6736,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 10
   }
  ],
  "Prior Labs": [
   {
-   "date": "2026-10-28",
-   "open_roles": 22
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 22
   },
@@ -6983,13 +6979,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 30
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 30
   }
  ],
  "Kraken Tech": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 63
-  },
   {
    "date": "2026-10-29",
    "open_roles": 64
@@ -7225,6 +7221,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 41
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 42
   }
  ],
  "Footprint": [
@@ -7240,10 +7240,6 @@
   }
  ],
  "Close": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
   {
    "date": "2026-10-29",
    "open_roles": 6
@@ -7478,6 +7474,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
@@ -7495,10 +7495,6 @@
  ],
  "Mastra": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -7732,15 +7728,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Ojin": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -7975,13 +7971,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Seeq": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 28
-  },
   {
    "date": "2026-10-29",
    "open_roles": 28
@@ -8217,13 +8213,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 28
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 27
   }
  ],
  "Fig": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
   {
    "date": "2026-10-29",
    "open_roles": 2
@@ -8459,13 +8455,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Tether": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 248
-  },
   {
    "date": "2026-10-29",
    "open_roles": 248
@@ -8701,13 +8697,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 194
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 194
   }
  ],
  "neoshare": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
   {
    "date": "2026-10-29",
    "open_roles": 7
@@ -8942,15 +8938,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 0
   }
  ],
  "TypeSafe AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 15
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 15
   },
@@ -9184,15 +9180,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 19
   }
  ],
  "Mach9": [
   {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 17
   },
@@ -9427,14 +9423,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 23
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 23
   }
  ],
  "Attendi": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -9669,14 +9665,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 2
   }
  ],
  "Starbridge": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -9910,15 +9906,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "WorkHero": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -10152,15 +10148,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Krea": [
   {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 12
   },
@@ -10395,13 +10391,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "Robotics and AI Institute": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
   {
    "date": "2026-10-29",
    "open_roles": 5
@@ -10636,6 +10632,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 0
   }
  ],
@@ -10667,10 +10667,6 @@
  ],
  "Deeter Analytics": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -10904,15 +10900,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Radical Numerics": [
   {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 17
   },
@@ -11146,15 +11142,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 18
   }
  ],
  "Aptura AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 39
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 39
   },
@@ -11389,13 +11385,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 49
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 49
   }
  ],
  "Gauss Labs": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
   {
    "date": "2026-10-29",
    "open_roles": 11
@@ -11631,13 +11627,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "Confido": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 38
-  },
   {
    "date": "2026-10-29",
    "open_roles": 38
@@ -11872,15 +11868,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 36
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 36
   }
  ],
  "Pantograph": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -12115,13 +12111,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 11
   }
  ],
  "Ai2 / Allen Institute for AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
   {
    "date": "2026-10-29",
    "open_roles": 16
@@ -12357,13 +12353,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 21
   }
  ],
  "WireScreen": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
   {
    "date": "2026-10-29",
    "open_roles": 10
@@ -12598,6 +12594,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
@@ -12632,10 +12632,6 @@
   }
  ],
  "Grafana Labs": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 131
-  },
   {
    "date": "2026-10-29",
    "open_roles": 129
@@ -12871,13 +12867,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 92
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 92
   }
  ],
  "Tabula Bio": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
   {
    "date": "2026-10-29",
    "open_roles": 4
@@ -13112,6 +13108,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
@@ -13247,10 +13247,6 @@
  ],
  "NODA AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 29
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 29
   },
@@ -13485,14 +13481,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 32
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 31
   }
  ],
  "Weave Bio": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -13726,15 +13722,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Oscilar.com": [
   {
-   "date": "2026-10-28",
-   "open_roles": 23
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 22
   },
@@ -13969,14 +13965,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 20
   }
  ],
  "BIT Capital": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -14210,15 +14206,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Kepler": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 11
   },
@@ -14452,15 +14448,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 11
   }
  ],
  "Blackshark AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -14694,6 +14690,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
@@ -14725,10 +14725,6 @@
  ],
  "Evertune AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -14962,15 +14958,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Foxglove": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -15205,13 +15201,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Alembic": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 14
-  },
   {
    "date": "2026-10-29",
    "open_roles": 14
@@ -15447,13 +15443,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 13
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 13
   }
  ],
  "Neo.Tax": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
   {
    "date": "2026-10-29",
    "open_roles": 4
@@ -15688,15 +15684,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Trace Labs": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -15930,15 +15926,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Aquabyte": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -16172,15 +16168,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Second Nature": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -16414,15 +16410,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Compa.AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -16656,15 +16652,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Neon Health": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -16898,15 +16894,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Strix": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -17141,13 +17137,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 8
   }
  ],
  "Cloudflare": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 459
-  },
   {
    "date": "2026-10-29",
    "open_roles": 461
@@ -17383,13 +17379,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 534
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 534
   }
  ],
  "Mercor": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 108
-  },
   {
    "date": "2026-10-29",
    "open_roles": 108
@@ -17625,13 +17621,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 97
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 98
   }
  ],
  "fal": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 46
-  },
   {
    "date": "2026-10-29",
    "open_roles": 45
@@ -17867,13 +17863,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 54
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 54
   }
  ],
  "AirOps": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 21
-  },
   {
    "date": "2026-10-29",
    "open_roles": 20
@@ -18109,6 +18105,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Rad AI Multiple roles": [
@@ -18138,10 +18138,6 @@
   }
  ],
  "PhysicsX": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 39
-  },
   {
    "date": "2026-10-29",
    "open_roles": 40
@@ -18377,13 +18373,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 42
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 42
   }
  ],
  "Akur8": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
   {
    "date": "2026-10-29",
    "open_roles": 7
@@ -18619,13 +18615,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 15
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 15
   }
  ],
  "Nuance Labs": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
   {
    "date": "2026-10-29",
    "open_roles": 6
@@ -18860,15 +18856,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Quadrature": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -19102,15 +19098,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "ando.work": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -19344,15 +19340,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Matterworks.ai": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -19587,13 +19583,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 2
   }
  ],
  "Onos Health": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 9
-  },
   {
    "date": "2026-10-29",
    "open_roles": 9
@@ -19828,6 +19824,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
@@ -19859,10 +19859,6 @@
  ],
  "Mubit": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -20096,15 +20092,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 10
   }
  ],
  "Prosper AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -20339,14 +20335,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 21
   }
  ],
  "Flux.ai": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -20581,13 +20577,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 0
   }
  ],
  "Cognite": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 54
-  },
   {
    "date": "2026-10-29",
    "open_roles": 53
@@ -20823,13 +20819,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 62
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 62
   }
  ],
  "akeno": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
   {
    "date": "2026-10-29",
    "open_roles": 4
@@ -21064,15 +21060,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Signal 1 AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -21307,13 +21303,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 10
   }
  ],
  "LiveEO": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 22
-  },
   {
    "date": "2026-10-29",
    "open_roles": 22
@@ -21549,13 +21545,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 21
   }
  ],
  "Fanvue": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
   {
    "date": "2026-10-29",
    "open_roles": 10
@@ -21791,6 +21787,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Cleric": [
@@ -21880,10 +21880,6 @@
   }
  ],
  "Lightning AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 50
-  },
   {
    "date": "2026-10-29",
    "open_roles": 50
@@ -22119,13 +22115,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 51
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 51
   }
  ],
  "xdof": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 24
-  },
   {
    "date": "2026-10-29",
    "open_roles": 24
@@ -22361,13 +22357,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 30
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 30
   }
  ],
  "Coram.ai": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 42
-  },
   {
    "date": "2026-10-29",
    "open_roles": 43
@@ -22602,6 +22598,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 33
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 33
   }
  ],
@@ -22633,10 +22633,6 @@
  ],
  "Emergent AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 50
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 48
   },
@@ -22871,13 +22867,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 22
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 22
   }
  ],
  "AIRMO": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -23113,13 +23109,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 8
   }
  ],
  "Cosuno": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 23
-  },
   {
    "date": "2026-10-29",
    "open_roles": 23
@@ -23355,13 +23351,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 27
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 27
   }
  ],
  "Meticulous AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
   {
    "date": "2026-10-29",
    "open_roles": 6
@@ -23597,13 +23593,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Prompt Health": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 48
-  },
   {
    "date": "2026-10-29",
    "open_roles": 48
@@ -23839,13 +23835,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 42
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 42
   }
  ],
  "Juna AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
   {
    "date": "2026-10-29",
    "open_roles": 3
@@ -24081,13 +24077,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 4
   }
  ],
  "Pickle Robot": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 9
-  },
   {
    "date": "2026-10-29",
    "open_roles": 9
@@ -24323,13 +24319,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 14
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 14
   }
  ],
  "EnsoData": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
   {
    "date": "2026-10-29",
    "open_roles": 5
@@ -24564,15 +24560,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Legion Health": [
   {
-   "date": "2026-10-28",
-   "open_roles": 157
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 157
   },
@@ -24807,6 +24803,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 157
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 156
   }
  ],
  "Longshot Systems": [
@@ -25127,10 +25127,6 @@
  ],
  "Langdock": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -25364,15 +25360,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "IDinsight": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -25606,15 +25602,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 0
   }
  ],
  "Terra AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -25848,15 +25844,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "Mercanis": [
   {
-   "date": "2026-10-28",
-   "open_roles": 18
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 18
   },
@@ -26090,6 +26086,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 18
   }
  ],
@@ -26419,10 +26419,6 @@
  ],
  "RADAR": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -26656,15 +26652,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Qventus": [
   {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 18
   },
@@ -26898,15 +26894,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
  "Mashgin": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -27141,13 +27137,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 8
   }
  ],
  "Deepgram": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 80
-  },
   {
    "date": "2026-10-29",
    "open_roles": 80
@@ -27383,13 +27379,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 37
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 37
   }
  ],
  "Gecko Robotics": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 21
-  },
   {
    "date": "2026-10-29",
    "open_roles": 21
@@ -27624,6 +27620,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 22
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 22
   }
  ],
@@ -27655,10 +27655,6 @@
  ],
  "People.ai": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -27893,13 +27889,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 4
   }
  ],
  "Speak": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
   {
    "date": "2026-10-29",
    "open_roles": 33
@@ -28135,13 +28131,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 28
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 28
   }
  ],
  "Ambient.ai": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 25
-  },
   {
    "date": "2026-10-29",
    "open_roles": 25
@@ -28377,13 +28373,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 23
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 23
   }
  ],
  "Skyways": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 20
-  },
   {
    "date": "2026-10-29",
    "open_roles": 20
@@ -28619,13 +28615,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "VergeSense": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
   {
    "date": "2026-10-29",
    "open_roles": 1
@@ -28860,15 +28856,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "May Mobility": [
   {
-   "date": "2026-10-28",
-   "open_roles": 38
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 38
   },
@@ -29103,13 +29099,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 37
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 37
   }
  ],
  "AssemblyAI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 18
-  },
   {
    "date": "2026-10-29",
    "open_roles": 18
@@ -29345,13 +29341,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 22
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 22
   }
  ],
  "Spellbrush": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
   {
    "date": "2026-10-29",
    "open_roles": 10
@@ -29586,15 +29582,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 11
   }
  ],
  "Promise": [
   {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 12
   },
@@ -29828,15 +29824,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 10
   }
  ],
  "Within": [
   {
-   "date": "2026-10-28",
-   "open_roles": 20
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 20
   },
@@ -30070,15 +30066,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 22
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 22
   }
  ],
  "Inscribe": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -30312,15 +30308,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "JITX": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -30554,15 +30550,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Prodigal": [
   {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -30796,15 +30792,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
  "Mutiny": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -31039,13 +31035,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "Overview": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 63
-  },
   {
    "date": "2026-10-29",
    "open_roles": 63
@@ -31281,13 +31277,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 57
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 56
   }
  ],
  "Bunkerhill Health": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -31522,15 +31518,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "Ello": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -31765,14 +31761,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Recall.ai": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -32006,15 +32002,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Roboflow": [
   {
-   "date": "2026-10-28",
-   "open_roles": 36
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 36
   },
@@ -32248,15 +32244,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 38
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 38
   }
  ],
  "Datafold": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -32490,15 +32486,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Ready": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -32733,13 +32729,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Taktile": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
   {
    "date": "2026-10-29",
    "open_roles": 33
@@ -32975,13 +32971,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 46
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 46
   }
  ],
  "Glimpse": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -33217,13 +33213,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Fieldguide": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 46
-  },
   {
    "date": "2026-10-29",
    "open_roles": 46
@@ -33459,13 +33455,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 31
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 33
   }
  ],
  "Heron": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
   {
    "date": "2026-10-29",
    "open_roles": 3
@@ -33700,15 +33696,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "authzed": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -33942,15 +33938,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Humaans": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 11
   },
@@ -34184,15 +34180,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 12
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 12
   }
  ],
  "Vapi": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -34426,15 +34422,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Popl": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -34668,15 +34664,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "LiveFlow": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -34910,15 +34906,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Slope": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -35152,15 +35148,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Replo": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -35394,15 +35390,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Tavus": [
   {
-   "date": "2026-10-28",
-   "open_roles": 19
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 19
   },
@@ -35636,15 +35632,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 19
   }
  ],
  "OneSchema": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -35878,15 +35874,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Zensors": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -36120,15 +36116,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Agave": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 11
   },
@@ -36363,13 +36359,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Sieve": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
   {
    "date": "2026-10-29",
    "open_roles": 14
@@ -36605,13 +36601,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 39
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 39
   }
  ],
  "Flagright": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
   {
    "date": "2026-10-29",
    "open_roles": 11
@@ -36847,13 +36843,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Sphere": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
   {
    "date": "2026-10-29",
    "open_roles": 16
@@ -37089,13 +37085,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 16
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 15
   }
  ],
  "PermitFlow": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 40
-  },
   {
    "date": "2026-10-29",
    "open_roles": 39
@@ -37331,13 +37327,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "Cinder": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
   {
    "date": "2026-10-29",
    "open_roles": 10
@@ -37572,15 +37568,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
  "GovDash": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -37814,15 +37810,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Julius": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -38056,15 +38052,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Blee": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -38299,14 +38295,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Metriport": [
   {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 17
   },
@@ -38541,13 +38537,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 14
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 14
   }
  ],
  "Firecrawl": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
   {
    "date": "2026-10-29",
    "open_roles": 33
@@ -38783,13 +38779,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 15
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 15
   }
  ],
  "Oneleet": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
   {
    "date": "2026-10-29",
    "open_roles": 12
@@ -39025,13 +39021,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 8
   }
  ],
  "Pump.co": [
-  {
-   "date": "2026-10-26",
-   "open_roles": 18
-  },
   {
    "date": "2026-10-27",
    "open_roles": 18
@@ -39266,6 +39262,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 19
   }
  ],
@@ -39297,10 +39297,6 @@
  ],
  "Cambio": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -39534,15 +39530,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Axle": [
   {
-   "date": "2026-10-28",
-   "open_roles": 15
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 15
   },
@@ -39776,15 +39772,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Credal.ai": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -40018,6 +40014,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
@@ -40245,13 +40245,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Concourse": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
   {
    "date": "2026-10-29",
    "open_roles": 7
@@ -40486,15 +40486,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "Latent": [
   {
-   "date": "2026-10-28",
-   "open_roles": 26
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 26
   },
@@ -40729,14 +40729,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 19
   }
  ],
  "Salient": [
   {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -40971,13 +40971,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 14
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 14
   }
  ],
  "Cosine": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -41213,6 +41213,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "Variance": [
@@ -41419,13 +41423,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "LiteLLM": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 9
-  },
   {
    "date": "2026-10-29",
    "open_roles": 9
@@ -41661,13 +41665,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "Elyos AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
   {
    "date": "2026-10-29",
    "open_roles": 10
@@ -41902,15 +41906,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Casca": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -42144,15 +42148,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Subsets": [
   {
-   "date": "2026-10-28",
-   "open_roles": 0
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 0
   },
@@ -42387,13 +42391,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 0
   }
  ],
  "Campfire": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 51
-  },
   {
    "date": "2026-10-29",
    "open_roles": 50
@@ -42629,13 +42633,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 41
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 41
   }
  ],
  "Outset": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
   {
    "date": "2026-10-29",
    "open_roles": 33
@@ -42870,15 +42874,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 31
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 31
   }
  ],
  "Decoda Health": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -43113,14 +43117,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Bretton AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -43354,15 +43358,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Sola": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -43596,15 +43600,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 10
   }
  ],
  "Strada": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -43838,15 +43842,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Giga": [
   {
-   "date": "2026-10-28",
-   "open_roles": 33
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 33
   },
@@ -44080,15 +44084,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 33
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 33
   }
  ],
  "Tekton Dynamics": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -44322,15 +44326,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Momentic": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -44564,15 +44568,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Tuesday Labs": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -44806,15 +44810,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
  "Alex": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -45048,15 +45052,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Garage": [
   {
-   "date": "2026-10-28",
-   "open_roles": 15
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 15
   },
@@ -45290,15 +45294,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 16
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 16
   }
  ],
  "Pivot Robotics": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -45532,15 +45536,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "PointOne": [
   {
-   "date": "2026-10-28",
-   "open_roles": 15
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 15
   },
@@ -45774,15 +45778,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 17
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 17
   }
  ],
  "Arini": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -46016,15 +46020,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Greenboard": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -46258,15 +46262,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Tamarind Bio": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -46500,15 +46504,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "OffDeal": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -46742,15 +46746,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Raindrop": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -46985,13 +46989,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Retell AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 28
-  },
   {
    "date": "2026-10-29",
    "open_roles": 26
@@ -47227,13 +47231,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 5
   }
  ],
  "Mem0": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
   {
    "date": "2026-10-29",
    "open_roles": 1
@@ -47469,13 +47473,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 2
   }
  ],
  "Codes Health": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
   {
    "date": "2026-10-29",
    "open_roles": 16
@@ -47711,6 +47715,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 21
   }
  ],
  "Wordware": [
@@ -47740,10 +47748,6 @@
   }
  ],
  "FirstWork": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
   {
    "date": "2026-10-29",
    "open_roles": 13
@@ -47979,13 +47983,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 11
   }
  ],
  "Clearly AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
   {
    "date": "2026-10-29",
    "open_roles": 2
@@ -48220,15 +48224,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 0
   }
  ],
  "Zeit AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -48462,15 +48466,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "Simple AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -48705,14 +48709,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "Usul": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -48947,13 +48951,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "CTGT": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
   {
    "date": "2026-10-29",
    "open_roles": 3
@@ -49189,13 +49193,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Abundant": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 9
-  },
   {
    "date": "2026-10-29",
    "open_roles": 9
@@ -49430,15 +49434,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Capy": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -49672,15 +49676,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
  "Innate": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -49914,15 +49918,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Laminar": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -50156,15 +50160,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Weave": [
   {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -50398,15 +50402,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 10
   }
  ],
  "SalesPatriot": [
   {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 8
   },
@@ -50641,13 +50645,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Harper": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 36
-  },
   {
    "date": "2026-10-29",
    "open_roles": 36
@@ -50883,14 +50887,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 41
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 41
   }
  ],
  "AfterQuery": [
   {
-   "date": "2026-10-28",
-   "open_roles": 40
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 40
   },
@@ -51125,14 +51129,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 39
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 38
   }
  ],
  "Sim": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -51366,15 +51370,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Lucis": [
   {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -51608,15 +51612,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 7
   }
  ],
  "Eloquent AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 13
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 13
   },
@@ -51850,15 +51854,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 13
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 13
   }
  ],
  "Lapel": [
   {
-   "date": "2026-10-28",
-   "open_roles": 9
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 9
   },
@@ -52092,15 +52096,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Dedalus Labs": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -52334,15 +52338,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
  "Relling": [
   {
-   "date": "2026-10-28",
-   "open_roles": 12
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 12
   },
@@ -52577,14 +52581,14 @@
   {
    "date": "2026-12-29",
    "open_roles": 23
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 34
   }
  ],
  "Finto": [
   {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 7
   },
@@ -52819,13 +52823,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Reacher": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -53061,13 +53065,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 27
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "Interfere": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
   {
    "date": "2026-10-29",
    "open_roles": 5
@@ -53302,15 +53306,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Veritus": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -53544,15 +53548,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "F2": [
   {
-   "date": "2026-10-28",
-   "open_roles": 10
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 10
   },
@@ -53786,15 +53790,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 12
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 12
   }
  ],
  "Uplane": [
   {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 16
   },
@@ -54029,13 +54033,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 17
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 17
   }
  ],
  "Bolna AI": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 7
-  },
   {
    "date": "2026-10-29",
    "open_roles": 7
@@ -54271,13 +54275,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 12
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 12
   }
  ],
  "DiligenceSquared": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 8
-  },
   {
    "date": "2026-10-29",
    "open_roles": 8
@@ -54512,15 +54516,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 8
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 8
   }
  ],
  "Open": [
   {
-   "date": "2026-10-28",
-   "open_roles": 40
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 40
   },
@@ -54754,15 +54758,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 40
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 40
   }
  ],
  "Auctor": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 11
   },
@@ -54996,15 +55000,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 11
   }
  ],
  "Sift": [
   {
-   "date": "2026-10-28",
-   "open_roles": 5
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -55238,15 +55242,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "PicnicAI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 1
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 1
   },
@@ -55480,15 +55484,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
  "Short Story": [
   {
-   "date": "2026-10-28",
-   "open_roles": 17
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 17
   },
@@ -55722,15 +55726,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 18
   }
  ],
  "Blissway": [
   {
-   "date": "2026-10-28",
-   "open_roles": 11
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 11
   },
@@ -55964,15 +55968,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
  "Invert": [
   {
-   "date": "2026-10-28",
-   "open_roles": 6
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 6
   },
@@ -56206,15 +56210,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "FINNY AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 4
   },
@@ -56448,6 +56452,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
@@ -56539,10 +56547,6 @@
  ],
  "Scribd": [
   {
-   "date": "2026-10-28",
-   "open_roles": 22
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 22
   },
@@ -56776,15 +56780,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 18
   }
  ],
  "Rad AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 22
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 22
   },
@@ -57018,15 +57022,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 21
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 21
   }
  ],
  "Teleskope": [
   {
-   "date": "2026-10-28",
-   "open_roles": 2
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 2
   },
@@ -57260,15 +57264,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 6
   }
  ],
  "Adora AI": [
   {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 5
   },
@@ -57502,15 +57506,15 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
  "Mithril": [
   {
-   "date": "2026-10-28",
-   "open_roles": 3
-  },
-  {
    "date": "2026-10-29",
    "open_roles": 3
   },
@@ -57745,13 +57749,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Member of Technical Staff": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 16
-  },
   {
    "date": "2026-10-29",
    "open_roles": 16
@@ -57987,13 +57991,13 @@
   {
    "date": "2026-12-29",
    "open_roles": 20
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 20
   }
  ],
  "Forward Deployed Engineers": [
-  {
-   "date": "2026-10-28",
-   "open_roles": 4
-  },
   {
    "date": "2026-10-29",
    "open_roles": 4
@@ -58228,6 +58232,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 3
   }
  ],
@@ -58467,6 +58475,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Steel.dev": [
@@ -58704,6 +58716,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
@@ -58943,6 +58959,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Vera Health": [
@@ -59181,6 +59201,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "CommodityAI": [
@@ -59411,6 +59435,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 4
   }
  ],
  "Tint": [
@@ -59620,6 +59648,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 0
   }
  ],
@@ -59831,6 +59863,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 38
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 38
   }
  ],
  "Pharos": [
@@ -60037,6 +60073,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 2
   }
  ],
  "3ive": [
@@ -60218,6 +60258,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 4
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 4
   }
  ],
@@ -60401,6 +60445,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 0
   }
  ],
  "Alternative Payments": [
@@ -60578,6 +60626,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 9
   }
  ],
@@ -60757,6 +60809,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 92
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 92
   }
  ],
  "Gigs": [
@@ -60911,6 +60967,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 20
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 20
   }
  ],
  "Litmus": [
@@ -61053,6 +61113,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "9 Mothers": [
@@ -61191,6 +61255,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "Podium": [
@@ -61320,6 +61388,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 72
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 72
   }
  ],
@@ -61451,6 +61523,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Nowadays": [
@@ -61581,6 +61657,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 8
   }
  ],
  "Swayable": [
@@ -61711,6 +61791,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 6
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 6
   }
  ],
  "Polaron": [
@@ -61820,6 +61904,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
@@ -61931,6 +62019,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 33
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 33
   }
  ],
  "Artificial Analysis": [
@@ -62036,6 +62128,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 18
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 18
   }
  ],
@@ -62143,6 +62239,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 1
   }
  ],
  "Somana": [
@@ -62249,6 +62349,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 10
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 10
   }
  ],
  "Ambral": [
@@ -62351,6 +62455,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 0
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 0
   }
  ],
  "Stride": [
@@ -62436,6 +62544,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ],
@@ -62523,6 +62635,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 9
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 9
   }
  ],
  "FleetWorks": [
@@ -62605,6 +62721,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 5
   }
  ],
  "Navi AI": [
@@ -62682,6 +62802,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 5
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 5
   }
  ],
@@ -62761,6 +62885,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 19
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 18
   }
  ],
  "Ohr": [
@@ -62814,6 +62942,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 11
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 11
   }
  ],
@@ -62869,6 +63001,10 @@
   {
    "date": "2026-12-29",
    "open_roles": 7
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 7
   }
  ],
  "dili": [
@@ -62894,6 +63030,10 @@
   },
   {
    "date": "2026-12-29",
+   "open_roles": 1
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 1
   }
  ],
@@ -62921,11 +63061,19 @@
   {
    "date": "2026-12-29",
    "open_roles": 3
+  },
+  {
+   "date": "2026-12-30",
+   "open_roles": 3
   }
  ],
  "Shasta Health": [
   {
    "date": "2026-12-29",
+   "open_roles": 2
+  },
+  {
+   "date": "2026-12-30",
    "open_roles": 2
   }
  ]
