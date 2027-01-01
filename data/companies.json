@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:34:38.413912+00:00",
+ "updated_at": "2027-01-01T20:52:18.380473+00:00",
  "companies": [
   {
    "name": "OpenAI",
@@ -22,8 +22,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0FjRnJvRWlLTW1qLW8tTHVCak1pa0pWb1kwR3h4MzRzRVBjM3ZyMHFPaWNEX0hYbEVxNFFqV3RFc3c3UkJsQXFVNEs5VDJPMWg4RHR4TzU3dE5UVlNJM3BDT1Rxa2JiNms5SW91bm1ybzRLNzNHT1pxVlZNM1FDU3pxZF9NaVg5cUw0Rk43VG12QUdWTkNzbWozZkRRRUJBakZRZEhiZjNhdUQzR3luMjR5cw?oc=5",
    "open_roles": 875,
    "eng_roles": 510,
-   "new_7d": 2,
-   "new_30d": 215,
+   "new_7d": 1,
+   "new_30d": 201,
    "remote_roles": 635,
    "sample_eng_roles": [
     {
@@ -76,7 +76,7 @@
    "open_roles": 683,
    "eng_roles": 427,
    "new_7d": 6,
-   "new_30d": 95,
+   "new_30d": 91,
    "remote_roles": 66,
    "sample_eng_roles": [
     {
@@ -129,7 +129,7 @@
    "open_roles": 736,
    "eng_roles": 346,
    "new_7d": 6,
-   "new_30d": 222,
+   "new_30d": 207,
    "remote_roles": 62,
    "sample_eng_roles": [
     {
@@ -158,7 +158,7 @@
      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Cloudflare",
@@ -182,7 +182,7 @@
    "open_roles": 531,
    "eng_roles": 266,
    "new_7d": 3,
-   "new_30d": 136,
+   "new_30d": 118,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -211,7 +211,7 @@
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821"
     }
    ],
-   "delta_since_last": -3
+   "delta_since_last": 0
   },
   {
    "name": "Harvey",
@@ -235,7 +235,7 @@
    "open_roles": 324,
    "eng_roles": 149,
    "new_7d": 7,
-   "new_30d": 106,
+   "new_30d": 103,
    "remote_roles": 322,
    "sample_eng_roles": [
     {
@@ -264,7 +264,7 @@
      "url": "https://jobs.ashbyhq.com/harvey/ec87ff51-18b7-4c47-8e17-056e214b3bf3"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Mistral AI",
@@ -288,7 +288,7 @@
    "open_roles": 293,
    "eng_roles": 133,
    "new_7d": 8,
-   "new_30d": 79,
+   "new_30d": 77,
    "remote_roles": 108,
    "sample_eng_roles": [
     {
@@ -317,7 +317,7 @@
      "url": "https://jobs.ashbyhq.com/mistral.ai/276bfc3a-8954-4158-843a-5cd38d35ec32"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Tether",
@@ -334,7 +334,7 @@
    "open_roles": 194,
    "eng_roles": 88,
    "new_7d": 0,
-   "new_30d": 44,
+   "new_30d": 36,
    "remote_roles": 192,
    "sample_eng_roles": [
     {
@@ -387,7 +387,7 @@
    "open_roles": 196,
    "eng_roles": 82,
    "new_7d": 1,
-   "new_30d": 23,
+   "new_30d": 22,
    "remote_roles": 23,
    "sample_eng_roles": [
     {
@@ -443,7 +443,7 @@
    "open_roles": 152,
    "eng_roles": 73,
    "new_7d": 6,
-   "new_30d": 18,
+   "new_30d": 17,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -525,7 +525,7 @@
      "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Baseten",
@@ -548,8 +548,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3BGSU53ZDVPemRjaHVGbk9BYW81dDc2OUs4TXdqMkRKZHlJZkxXckk5MzJNUlFwTUlXUno3cTY0cG9Ybnl5UFJIdnZtV0FxRF9IQkRxcmlGYWQ5c3VnS09TRmd0NWNoS1BCNndBZzJLSkRPNmdXLUlMT3dvcmU0UUtoenRJeXczQ0tnbTgxNml5OU9QLVQ3c2l6QQ?oc=5",
    "open_roles": 116,
    "eng_roles": 62,
-   "new_7d": 2,
-   "new_30d": 23,
+   "new_7d": 1,
+   "new_30d": 22,
    "remote_roles": 114,
    "sample_eng_roles": [
     {
@@ -658,7 +658,7 @@
    "open_roles": 139,
    "eng_roles": 51,
    "new_7d": 0,
-   "new_30d": 53,
+   "new_30d": 52,
    "remote_roles": 129,
    "sample_eng_roles": [
     {
@@ -685,59 +685,6 @@
      "title": "Senior Specialist, Developer Marketing",
      "location": "New York; Washington, DC; Toronto; Montreal",
      "url": "https://jobs.ashbyhq.com/cohere/a93438a6-e299-4c39-b603-9143f283989f"
-    }
-   ],
-   "delta_since_last": 0
-  },
-  {
-   "name": "Glean",
-   "website": "https://glean.com",
-   "ats": "greenhouse",
-   "slug": "gleanwork",
-   "board_url": "https://job-boards.greenhouse.io/gleanwork",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Enterprise AI",
-   "hq": "Palo Alto",
-   "notes": "",
-   "funding_amount": "$150M",
-   "funding_date": "2025-06-16",
-   "funding_headline": "Glean Raises $150M at $7.2B Valuation to Expand Global AI Work Platform",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHlRREx2OFhkTWJVUUxIY0pFM0lDd3RVTFdIRlNWbzBFQ0FPel9kSkg2QW1lRGNNVmF0RjlQN2pMUnQ2MXF1c1ZhLWdMR3hxaE1MVUNsQmZLanZBMzRFQ1UzeE13QmFBaE5qV3gwR0F3dkVidDBCbmxUZlJ1Wk1sRXRleFRjSVZTa3BNcjlCUkhDTXdHQU1V?oc=5",
-   "open_roles": 112,
-   "eng_roles": 47,
-   "new_7d": 2,
-   "new_30d": 21,
-   "remote_roles": 42,
-   "sample_eng_roles": [
-    {
-     "title": "Solutions Engineer, Canada",
-     "location": "Remote - Canada",
-     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765525005"
-    },
-    {
-     "title": "Strategic Solutions Engineer, East",
-     "location": "Remote - US",
-     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761392005"
-    },
-    {
-     "title": "Strategic Solutions Engineer, West",
-     "location": "Remote - US",
-     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005"
-    },
-    {
-     "title": "Technical Program Manager, LLM Infrastructure",
-     "location": "Mountain View, CA",
-     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005"
-    },
-    {
-     "title": "Strategic Solutions Engineer, West",
-     "location": "Mountain View, CA; San Francisco, CA",
-     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005"
     }
    ],
    "delta_since_last": 0
@@ -790,6 +737,59 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "Glean",
+   "website": "https://glean.com",
+   "ats": "greenhouse",
+   "slug": "gleanwork",
+   "board_url": "https://job-boards.greenhouse.io/gleanwork",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Enterprise AI",
+   "hq": "Palo Alto",
+   "notes": "",
+   "funding_amount": "$150M",
+   "funding_date": "2025-06-16",
+   "funding_headline": "Glean Raises $150M at $7.2B Valuation to Expand Global AI Work Platform",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHlRREx2OFhkTWJVUUxIY0pFM0lDd3RVTFdIRlNWbzBFQ0FPel9kSkg2QW1lRGNNVmF0RjlQN2pMUnQ2MXF1c1ZhLWdMR3hxaE1MVUNsQmZLanZBMzRFQ1UzeE13QmFBaE5qV3gwR0F3dkVidDBCbmxUZlJ1Wk1sRXRleFRjSVZTa3BNcjlCUkhDTXdHQU1V?oc=5",
+   "open_roles": 111,
+   "eng_roles": 46,
+   "new_7d": 2,
+   "new_30d": 20,
+   "remote_roles": 42,
+   "sample_eng_roles": [
+    {
+     "title": "Solutions Engineer, Canada",
+     "location": "Remote - Canada",
+     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765525005"
+    },
+    {
+     "title": "Strategic Solutions Engineer, East",
+     "location": "Remote - US",
+     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761392005"
+    },
+    {
+     "title": "Strategic Solutions Engineer, West",
+     "location": "Remote - US",
+     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005"
+    },
+    {
+     "title": "Technical Program Manager, LLM Infrastructure",
+     "location": "Mountain View, CA",
+     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005"
+    },
+    {
+     "title": "Strategic Solutions Engineer, West",
+     "location": "Mountain View, CA; San Francisco, CA",
+     "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005"
+    }
+   ],
+   "delta_since_last": -1
   },
   {
    "name": "Mercor",
@@ -866,7 +866,7 @@
    "open_roles": 100,
    "eng_roles": 41,
    "new_7d": 2,
-   "new_30d": 24,
+   "new_30d": 22,
    "remote_roles": 32,
    "sample_eng_roles": [
     {
@@ -1001,7 +1001,7 @@
      "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6295332004"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "CERN",
@@ -1018,7 +1018,7 @@
    "open_roles": 92,
    "eng_roles": 38,
    "new_7d": 0,
-   "new_30d": 62,
+   "new_30d": 60,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -1103,59 +1103,6 @@
    "delta_since_last": 0
   },
   {
-   "name": "ElevenLabs",
-   "website": "https://elevenlabs.io",
-   "ats": "ashby",
-   "slug": "elevenlabs",
-   "board_url": "https://jobs.ashbyhq.com/elevenlabs",
-   "stage": "",
-   "last_raise": "",
-   "last_raise_date": "",
-   "sector": "Voice AI",
-   "hq": "New York / London",
-   "notes": "",
-   "funding_amount": "$300M",
-   "funding_date": "2026-09-30",
-   "funding_headline": "ElevenLabs Closes $300M Employee Tender Offer at $22B Valuation",
-   "funding_round": "Series C+",
-   "funding_round_est": true,
-   "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZGbWFRbHV5Q0VzVXdJRHJjS3NraWtueVlFYjQzSGpWeEl1NXFCMnQ1VWtQb0ZDVk5SM0dmVEZ2aW9lQ0JrNlBybVBJc1RXOWVXY2Q2YUJabHBSejFfSDBuSTFNTnNfTlowS2Vsb0RGdEhlUDVxUkQ5Vl9oUnR2VFZyQmVNeGVjV1VB?oc=5",
-   "open_roles": 66,
-   "eng_roles": 32,
-   "new_7d": 4,
-   "new_30d": 16,
-   "remote_roles": 57,
-   "sample_eng_roles": [
-    {
-     "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-     "location": "Poland; Warsaw",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
-    },
-    {
-     "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
-     "location": "Poland; Warsaw",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
-    },
-    {
-     "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-     "location": "Remote; Ireland; Europe; United States; United Kingdom",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90"
-    },
-    {
-     "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-     "location": "Remote; Ireland; Europe; United States; United Kingdom",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0"
-    },
-    {
-     "title": "Data Engineer",
-     "location": "United Kingdom; Spain; Hungary; Bulgaria; Poland; Italy; Netherlands; France",
-     "url": "https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de"
-    }
-   ],
-   "delta_since_last": -1
-  },
-  {
    "name": "PhysicsX",
    "website": "https://physicsx.ai",
    "ats": "greenhouse",
@@ -1207,6 +1154,59 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "ElevenLabs",
+   "website": "https://elevenlabs.io",
+   "ats": "ashby",
+   "slug": "elevenlabs",
+   "board_url": "https://jobs.ashbyhq.com/elevenlabs",
+   "stage": "",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Voice AI",
+   "hq": "New York / London",
+   "notes": "",
+   "funding_amount": "$300M",
+   "funding_date": "2026-09-30",
+   "funding_headline": "ElevenLabs Closes $300M Employee Tender Offer at $22B Valuation",
+   "funding_round": "Series C+",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjZGbWFRbHV5Q0VzVXdJRHJjS3NraWtueVlFYjQzSGpWeEl1NXFCMnQ1VWtQb0ZDVk5SM0dmVEZ2aW9lQ0JrNlBybVBJc1RXOWVXY2Q2YUJabHBSejFfSDBuSTFNTnNfTlowS2Vsb0RGdEhlUDVxUkQ5Vl9oUnR2VFZyQmVNeGVjV1VB?oc=5",
+   "open_roles": 63,
+   "eng_roles": 30,
+   "new_7d": 4,
+   "new_30d": 14,
+   "remote_roles": 54,
+   "sample_eng_roles": [
+    {
+     "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+     "location": "Poland; Warsaw",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
+    },
+    {
+     "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+     "location": "Poland; Warsaw",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
+    },
+    {
+     "title": "Data Engineer",
+     "location": "United Kingdom; Spain; Hungary; Bulgaria; Poland; Italy; Netherlands; France",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de"
+    },
+    {
+     "title": "Full-Stack Engineer - Poland",
+     "location": "Poland; Warsaw",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/44f6bfc2-f5c3-45ff-98a2-229be504914b"
+    },
+    {
+     "title": "Safety Engineer (Backend Leaning)",
+     "location": "United Kingdom; Dublin; Spain; Hungary; New York; Poland; Warsaw; Zurich",
+     "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
+    }
+   ],
+   "delta_since_last": -3
   },
   {
    "name": "Aptura AI",
@@ -1276,7 +1276,7 @@
    "open_roles": 51,
    "eng_roles": 29,
    "new_7d": 0,
-   "new_30d": 14,
+   "new_30d": 13,
    "remote_roles": 12,
    "sample_eng_roles": [
     {
@@ -1319,10 +1319,17 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
+   "funding_amount": "$11.4M",
+   "funding_date": "2021-12-16",
+   "funding_headline": "Provectus lands $11.4m in funding round",
+   "funding_round": "Series A",
+   "funding_round_est": true,
+   "funding_round_text": "",
+   "funding_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnMtMzZTNk85NUtrdUljQnBUSm9zTmZYU21zYzlnTG9TYVpmMG5Ta0tUVWxrbFE0enlvQUtJTzl1TmJteDFIcVVkbC01dHpsb1BBZFg3TGdZMDlreHp6aWlVRTloQXRKd0pQdjNhSVY0bmx0cXhfaU04cEItWnJpM1JWVjFaN1FSVkpN?oc=5",
    "open_roles": 33,
    "eng_roles": 29,
    "new_7d": 0,
-   "new_30d": 21,
+   "new_30d": 8,
    "remote_roles": 16,
    "sample_eng_roles": [
     {
@@ -1375,7 +1382,7 @@
    "open_roles": 73,
    "eng_roles": 28,
    "new_7d": 0,
-   "new_30d": 22,
+   "new_30d": 21,
    "remote_roles": 2,
    "sample_eng_roles": [
     {
@@ -1697,7 +1704,7 @@
    "open_roles": 37,
    "eng_roles": 17,
    "new_7d": 1,
-   "new_30d": 6,
+   "new_30d": 5,
    "remote_roles": 31,
    "sample_eng_roles": [
     {
@@ -1782,7 +1789,7 @@
      "url": "https://jobs.ashbyhq.com/roboflow/bbcda2ca-5919-4aaa-b3c5-c2fd47c07172"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "AfterQuery",
@@ -1887,7 +1894,7 @@
      "url": "https://apply.workable.com/j/21D8B52D0E"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Beacon AI",
@@ -1960,7 +1967,7 @@
    "open_roles": 72,
    "eng_roles": 15,
    "new_7d": 0,
-   "new_30d": 13,
+   "new_30d": 12,
    "remote_roles": 18,
    "sample_eng_roles": [
     {
@@ -2012,8 +2019,8 @@
    "funding_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUt3WVROLWt6b295NWx1WWZFcDhETHdza0JhSWthcnpJMnRsRGFxZHBKUmd2ZWlQZWpNcUxFaTlhWWVuSWdETGVNNGNwR0NiUUtxVlZGSmNKN3EwVmlMLTloZlNSRV9RaUU4UzJhT2cyUEFqSDQ1R19rNG9SX2VmOXJYQm84NzF5ZzRCX0R4dDJkQjl4bnBGbVI4ZjZ3bWxaTTlWd3Rtc2ZfNmllbWs4MmhHRkZvQk5TQ2c?oc=5",
    "open_roles": 30,
    "eng_roles": 14,
-   "new_7d": 2,
-   "new_30d": 6,
+   "new_7d": 0,
+   "new_30d": 5,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -2066,7 +2073,7 @@
    "open_roles": 27,
    "eng_roles": 14,
    "new_7d": 0,
-   "new_30d": 3,
+   "new_30d": 2,
    "remote_roles": 27,
    "sample_eng_roles": [
     {
@@ -2359,7 +2366,7 @@
      "url": "https://jobs.ashbyhq.com/noda-ai/52fb7359-e574-40fe-8032-a7854fba2dd2"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Rad AI",
@@ -2383,7 +2390,7 @@
    "open_roles": 21,
    "eng_roles": 13,
    "new_7d": 0,
-   "new_30d": 3,
+   "new_30d": 2,
    "remote_roles": 12,
    "sample_eng_roles": [
     {
@@ -2439,7 +2446,7 @@
    "open_roles": 23,
    "eng_roles": 13,
    "new_7d": 0,
-   "new_30d": 12,
+   "new_30d": 10,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -2468,7 +2475,7 @@
      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765046005"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Giga",
@@ -2653,7 +2660,7 @@
    "open_roles": 19,
    "eng_roles": 12,
    "new_7d": 1,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -2682,7 +2689,7 @@
      "url": "https://jobs.lever.co/skyways/6134d23f-4568-4e32-b064-f0f9348f1f43"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Scribd",
@@ -2791,7 +2798,7 @@
      "url": "https://jobs.ashbyhq.com/fieldguide/1af06692-6e49-4e7c-bb5c-6a060d2d8eea"
     }
    ],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Sieve",
@@ -2840,7 +2847,7 @@
      "url": "https://jobs.ashbyhq.com/sieve/4f514a9a-d4b1-4c68-93cd-4efcc39190a5"
     }
    ],
-   "delta_since_last": 3
+   "delta_since_last": 0
   },
   {
    "name": "LiveEO",
@@ -3298,7 +3305,7 @@
      "url": "https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Eloquent AI",
@@ -3477,7 +3484,7 @@
    "open_roles": 30,
    "eng_roles": 8,
    "new_7d": 0,
-   "new_30d": 16,
+   "new_30d": 15,
    "remote_roles": 5,
    "sample_eng_roles": [
     {
@@ -3700,7 +3707,7 @@
    "open_roles": 31,
    "eng_roles": 8,
    "new_7d": 0,
-   "new_30d": 10,
+   "new_30d": 8,
    "remote_roles": 29,
    "sample_eng_roles": [
     {
@@ -3841,7 +3848,7 @@
    "open_roles": 10,
    "eng_roles": 8,
    "new_7d": 0,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -3926,7 +3933,7 @@
      "url": "https://jobs.ashbyhq.com/beparallel/1248dca4-80a6-4f52-9eae-9cf3f66ea00e"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Runway",
@@ -4161,7 +4168,7 @@
    "open_roles": 10,
    "eng_roles": 7,
    "new_7d": 0,
-   "new_30d": 10,
+   "new_30d": 1,
    "remote_roles": 7,
    "sample_eng_roles": [
     {
@@ -4951,7 +4958,7 @@
    "open_roles": 14,
    "eng_roles": 5,
    "new_7d": 1,
-   "new_30d": 4,
+   "new_30d": 2,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -5159,7 +5166,7 @@
    "open_roles": 9,
    "eng_roles": 5,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 9,
    "sample_eng_roles": [
     {
@@ -5511,7 +5518,7 @@
      "url": "https://jobs.ashbyhq.com/Blee/24010e52-d18f-49a9-bd95-2e5af8a05cb0"
     }
    ],
-   "delta_since_last": -2
+   "delta_since_last": 0
   },
   {
    "name": "Salient",
@@ -5538,7 +5545,7 @@
    "open_roles": 14,
    "eng_roles": 5,
    "new_7d": 0,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 1,
    "sample_eng_roles": [
     {
@@ -6279,7 +6286,7 @@
      "url": "https://jobs.ashbyhq.com/second-nature/88fc670b-d2ff-46a9-af53-280037931613"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Strix",
@@ -6575,7 +6582,7 @@
    "open_roles": 8,
    "eng_roles": 4,
    "new_7d": 1,
-   "new_30d": 2,
+   "new_30d": 1,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -6670,7 +6677,7 @@
    "open_roles": 19,
    "eng_roles": 4,
    "new_7d": 0,
-   "new_30d": 5,
+   "new_30d": 4,
    "remote_roles": 7,
    "sample_eng_roles": [
     {
@@ -7574,7 +7581,7 @@
      "url": "https://jobs.ashbyhq.com/Agave/986e328a-7d38-4092-a3ac-e54dcafe1287"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Cinder",
@@ -8062,10 +8069,10 @@
    "funding_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFpaMzRpZ1dKNE1BNFQ1SFgxb29HdlVFZDBJLU9leVowb3IyeVVaMHU3WHQ5ZUVmWHNVNnhWZ2ltZjhaUno0NXd2aHZHN0Z6WjgyS19JcWNyWHNHejdWN0Zub25sZmJUdXkxTTJaYktQdUl5LWk0dmRLU3kyRHBtY21kZF81LVdrYVlnTmo3MjZjUG5STThv?oc=5",
    "yc_batch": "Winter 2025",
    "yc_stage": "Growth",
-   "open_roles": 41,
+   "open_roles": 40,
    "eng_roles": 3,
-   "new_7d": 41,
-   "new_30d": 41,
+   "new_7d": 40,
+   "new_30d": 40,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -8084,7 +8091,7 @@
      "url": "https://jobs.ashbyhq.com/harperinsure/810bc715-bd3d-4783-9bed-dd3a72b79843"
     }
    ],
-   "delta_since_last": 0
+   "delta_since_last": -1
   },
   {
    "name": "Sim",
@@ -8478,6 +8485,45 @@
     }
    ],
    "delta_since_last": 0
+  },
+  {
+   "name": "FluxCap",
+   "website": "https://www.fluxcap.com/",
+   "ats": "ashby",
+   "slug": "fluxcap",
+   "board_url": "https://jobs.ashbyhq.com/fluxcap",
+   "stage": "YC Spring 2026",
+   "last_raise": "",
+   "last_raise_date": "",
+   "sector": "Legal",
+   "hq": "Washington, DC, USA",
+   "notes": "via yc",
+   "team_size": 13,
+   "yc_batch": "Spring 2026",
+   "yc_stage": "Early",
+   "open_roles": 5,
+   "eng_roles": 3,
+   "new_7d": 5,
+   "new_30d": 5,
+   "remote_roles": 5,
+   "sample_eng_roles": [
+    {
+     "title": "Legal Engineer",
+     "location": "New York City; Washington, DC",
+     "url": "https://jobs.ashbyhq.com/fluxcap/b126acdb-eb25-4674-bfb1-10ec06e0dd01"
+    },
+    {
+     "title": "Forward Deployed Software Engineer",
+     "location": "New York City",
+     "url": "https://jobs.ashbyhq.com/fluxcap/7a76e3ad-5eed-47d1-ba18-0d560befc56b"
+    },
+    {
+     "title": "Senior Software Engineer",
+     "location": "New York City; Washington, DC",
+     "url": "https://jobs.ashbyhq.com/fluxcap/b495ee6d-3361-4406-863e-c9e6bbb92bf8"
+    }
+   ],
+   "delta_since_last": null
   },
   {
    "name": "Hedge",
@@ -9320,7 +9366,7 @@
    "open_roles": 4,
    "eng_roles": 2,
    "new_7d": 0,
-   "new_30d": 1,
+   "new_30d": 0,
    "remote_roles": 0,
    "sample_eng_roles": [
     {
@@ -9367,7 +9413,7 @@
      "url": "https://jobs.ashbyhq.com/sift/45b22605-1abb-483e-8ef7-5ceaf04f5868"
     }
    ],
-   "delta_since_last": 1
+   "delta_since_last": 0
   },
   {
    "name": "Forward Deployed Engineers",
@@ -10222,7 +10268,7 @@
      "url": "https://jobs.ashbyhq.com/momentic/8380e2b0-5919-4be5-92ee-92cb5499c51a"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Mem0",
@@ -10399,13 +10445,13 @@
    "sector": "",
    "hq": "",
    "notes": "via hn",
-   "funding_amount": "€6.7M",
-   "funding_date": "2026-02-03",
-   "funding_headline": "London-based AI startup Polaron raises €6.7 million to build the “intelligence layer for materials science” - EU-Startups",
+   "funding_amount": "£6M",
+   "funding_date": "2026-02-04",
+   "funding_headline": "AI materials startup Polaron raises £6m",
    "funding_round": "Seed",
    "funding_round_est": true,
    "funding_round_text": "",
-   "funding_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGU5d0M3Mjh3Wk9GbkgwdEtJZkx2SDlGVVNrdTdseS1PeGctSWhieXFSaWUzZWtpVkEzQnd3RGpJMXRENllGa21ISkdPdTB2ZDl5WEFOcEdfdmw0cWg5bG1zcno4WE96c0FuYkdoZXI5WmhicE9nSERDdlRKSWoyUGQycU9ZN015RnUzZlBfZ2RhYUxKbFRvemluLUdmbmF4NVlwTDNRUW5TYjZNclJNcy12MkhJNkZrdkZfVVZoSzZBSU1HczJCYkVlY3BVTWJ4M0dDYmxUa3E3Zw?oc=5",
+   "funding_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ING5LbTlPc2RXaDhvNXpPUXZvOEdCRjA0TmJZY2cyRHNHUFpOVXBfZEdZYzNPZXJWQXVVekNqWWR6V3c5VmpGYm5CT1Y5T3ZUbl8xVDc0ZTZsNlc0aEc0LW5JTlBQVl9sMXdoUXZ6c0pzZ1c1R05hTzFWRnotdjQ?oc=5",
    "open_roles": 1,
    "eng_roles": 1,
    "new_7d": 0,
@@ -10505,7 +10551,7 @@
      "url": "https://jobs.ashbyhq.com/gather/04ca13fc-7c2b-4a26-9cb8-f3e0e8ab56bc"
     }
    ],
-   "delta_since_last": -1
+   "delta_since_last": 0
   },
   {
    "name": "Shield AI",
@@ -10997,7 +11043,7 @@
    "new_30d": 5,
    "remote_roles": 5,
    "sample_eng_roles": [],
-   "delta_since_last": 2
+   "delta_since_last": 0
   },
   {
    "name": "Subsets",

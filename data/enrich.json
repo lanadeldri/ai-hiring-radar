@@ -779,6 +779,12 @@
   "round_text": "",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRCOWF6ck1pUTZwWUFaS0pwWmprWkRlQnpjLUVCQmFEV3pnNXNocVJVTlRYRzIxSWxnVVQ3cjY4dHhUbXpCMEwzM1l5OXFHTm45LXpsT3lrYi1xWUcxVkQ4Z2tQSjlBZmpLVEh4SEVjU0NjbjJQZkxNU2dOSGlyRHUydzVsc0tmQUVxaEhJUTdTVWxBT3h2MkdQbzHSAaIBQVVfeXFMTzBpcEpackJja1pEMWFma0FvUXo2NnpmMXJEY2t4d1JEZm94RWJCRVEzREZIZWpOSndoQ3JHOEVRN0dsQXl4eTJzeEVpVFpJY2p4clM1U1hfOC1ZM0U3QjBON2JTS2lDWFc1cXJldWM5UFB1Q3M0RzJnRHJ2dVpDM0pCQnBWRXRKenhDS0NVREM4N2xmMmN3WmFoUWZLaVhST3lR?oc=5"
  },
+ "FluxCap": {
+  "checked_at": "2027-01-01",
+  "team_size": 13,
+  "yc_batch": "Spring 2026",
+  "yc_stage": "Early"
+ },
  "Forward Deployed Engineers": {
   "checked_at": "2026-12-27"
  },
@@ -1599,14 +1605,14 @@
   "yc_stage": "Early"
  },
  "Polaron": {
-  "amount": "€6.7M",
-  "checked_at": "2026-12-02",
-  "date": "2026-02-03",
-  "headline": "London-based AI startup Polaron raises €6.7 million to build the “intelligence layer for materials science” - EU-Startups",
+  "amount": "£6M",
+  "checked_at": "2027-01-01",
+  "date": "2026-02-04",
+  "headline": "AI materials startup Polaron raises £6m",
   "round": "Seed",
   "round_est": true,
   "round_text": "",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGU5d0M3Mjh3Wk9GbkgwdEtJZkx2SDlGVVNrdTdseS1PeGctSWhieXFSaWUzZWtpVkEzQnd3RGpJMXRENllGa21ISkdPdTB2ZDl5WEFOcEdfdmw0cWg5bG1zcno4WE96c0FuYkdoZXI5WmhicE9nSERDdlRKSWoyUGQycU9ZN015RnUzZlBfZ2RhYUxKbFRvemluLUdmbmF4NVlwTDNRUW5TYjZNclJNcy12MkhJNkZrdkZfVVZoSzZBSU1HczJCYkVlY3BVTWJ4M0dDYmxUa3E3Zw?oc=5"
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ING5LbTlPc2RXaDhvNXpPUXZvOEdCRjA0TmJZY2cyRHNHUFpOVXBfZEdZYzNPZXJWQXVVekNqWWR6V3c5VmpGYm5CT1Y5T3ZUbl8xVDc0ZTZsNlc0aEc0LW5JTlBQVl9sMXdoUXZ6c0pzZ1c1R05hTzFWRnotdjQ?oc=5"
  },
  "Popl": {
   "checked_at": "2026-12-22",
@@ -1667,7 +1673,14 @@
   "yc_stage": "Growth"
  },
  "Provectus": {
-  "checked_at": "2026-12-02"
+  "amount": "$11.4M",
+  "checked_at": "2027-01-01",
+  "date": "2021-12-16",
+  "headline": "Provectus lands $11.4m in funding round",
+  "round": "Series A",
+  "round_est": true,
+  "round_text": "",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnMtMzZTNk85NUtrdUljQnBUSm9zTmZYU21zYzlnTG9TYVpmMG5Ta0tUVWxrbFE0enlvQUtJTzl1TmJteDFIcVVkbC01dHpsb1BBZFg3TGdZMDlreHp6aWlVRTloQXRKd0pQdjNhSVY0bmx0cXhfaU04cEItWnJpM1JWVjFaN1FSVkpN?oc=5"
  },
  "Pump.co": {
   "checked_at": "2026-12-22",
